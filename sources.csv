@@ -1,0 +1,6 @@
+﻿source,sha256
+https://api.alquran.cloud/v1/quran/quran-uthmani,0df03e1d6da4fc8138208fec1688f2b416f0dd4ebbd514179f3e5e0fbaf4195f
+https://api.alquran.cloud/v1/quran/quran-simple-clean,e9f87186120851fbf1e04813a423076850e1b6b9ad769a797117dca623aad4af
+https://api.alquran.cloud/v1/quran/id.indonesian,18c2df1c57e5531f5d18fc418fabf4b76902c3d75b49b72acaefc11d50623fb5
+https://api.alquran.cloud/v1/quran/en.pickthall,e731d9bce22575faba22b1f3de21c18b647711c33de074b89fe8d6f8384b01c5
+https://raw.githubusercontent.com/thiagobodruk/bible/master/json/en_kjv.json,f627b3c24a617013a4514ab24b6dd1bb305b09af237994c018f74cb9c7e71f41

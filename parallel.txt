@@ -1,0 +1,46 @@
+PARALLEL 2:35,GEN2:16,GEN2:17 Adam dan larangan|Kedua teks memuat izin makan dan pengecualian satu pohon. Nama pohon dalam Kejadian tidak dipindahkan ke ayat Al-Qur’an.
+LIMIT 5:27,GEN4:3,GEN4:4 Anak Adam|Kejadian memberi nama dua anak. Al-Qur’an menyebut hubungan keluarga tanpa menyebut nama dalam ayat ini.
+PARALLEL 11:37,GEN6:14 Nuh dan bahtera|Perintah membangun bahtera merupakan titik temu. Spesifikasi Kejadian dipertahankan pada sumbernya.
+DIFFERENCE 11:43,GEN7:13 Keluarga Nuh|Ayat Al-Qur’an mengisahkan anak yang tenggelam. Kejadian menyebut tiga anak yang masuk. Nama anak yang tenggelam tidak disimpulkan.
+DIFFERENCE 11:44,GEN8:4 Tempat bahtera berlabuh|Kedua teks menyebut tempat berlabuh. Nama Judi dan pegunungan Ararat tidak disatukan sebagai satu koordinat.
+THEME 54:15,MAT24:37 Nuh sebagai peringatan|Kisah banjir dipakai sebagai peringatan dalam konteks berbeda.
+PARALLEL 11:71,GEN18:12,GEN18:14 Kabar anak bagi keluarga Ibrahim|Kabar anak dan usia lanjut muncul dalam kedua kisah. Detail urutan tetap per teks.
+LIMIT 37:102,GEN22:2 Anak dalam ujian Ibrahim|Kejadian menyebut Ishak. Ayat Al-Qur’an ini tidak menyebut nama putra. Identitas putra tidak diisi melalui transfer antarversi.
+PARALLEL 14:39,GEN16:15,GEN21:3 Ismail dan Ishaq|Kedua nama terkait anak Ibrahim. Narasi kelahiran berbeda tingkat perinciannya.
+PARALLEL 11:81,GEN19:17,GEN19:26 Keluarga Lut|Ada perintah meninggalkan tempat dan larangan menoleh. Teks tidak digabung menjadi urutan tunggal.
+LIMIT 3:93,GEN35:10 Nama Israel|Kejadian menghubungkan Yakub dengan nama Israel. QS 3:93 menyebut Israel tanpa menyebut nama Yakub di ayat tersebut.
+PARALLEL 12:4,GEN37:9 Mimpi Yusuf|Matahari, bulan, dan sebelas bintang muncul dalam kedua narasi.
+PARALLEL 12:18,GEN37:31 Baju Yusuf|Baju dan darah merupakan unsur bersama. Sumber darah dirinci di Kejadian.
+PARALLEL 12:36,GEN40:5 Dua orang di penjara|Dua penghuni penjara berkaitan dengan mimpi. Detail jabatan terikat pada teks.
+PARALLEL 12:43,GEN41:2,GEN41:5 Mimpi penguasa|Tujuh sapi dan tujuh bulir menjadi penanda cerita. Gelar penguasa dicatat menurut sumber.
+PARALLEL 12:90,GEN45:3 Yusuf mengungkap identitas|Kedua narasi memuat pengenalan diri kepada saudara.
+THEME 12:55,PSA105:21 Yusuf dan pengelolaan|Satu teks mencatat permintaan tanggung jawab. Mazmur menggambarkan jabatan yang diberikan.
+PARALLEL 28:7,EXO2:3 Musa ketika bayi|Keduanya memuat penempatan bayi di lingkungan sungai. Rincian wadah tidak dipukul rata.
+DIFFERENCE 28:9,EXO2:5,EXO2:10 Penerima bayi Musa|Al-Qur’an menampilkan istri Firaun yang memohon agar bayi dipertahankan. Keluaran menyebut putri Firaun. Dua tokoh tidak disatukan.
+LIMIT 28:23,EXO2:16 Keluarga Madyan|Dua perempuan di tempat air dan tujuh putri dalam teks Keluaran berlainan cakupan. Identitas ayah tidak otomatis Syuaib.
+PARALLEL 20:11,EXO3:4 Panggilan Musa|Panggilan nama Musa terletak dalam konteks api. Kata-kata dan rincian tempat tetap pada sumber masing-masing.
+PARALLEL 20:30,EXO4:14 Harun dan Musa|Keduanya menghubungkan Harun sebagai saudara Musa.
+PARALLEL 26:63,EXO14:21,PSA78:13 Penyeberangan laut|Pembelahan laut muncul di tiga sumber. Peran tongkat, tangan dan angin disimpan menurut teks.
+PARALLEL 2:60,EXO17:6,PSA78:15 Air dari batu|Tiga kesaksian bertema air dari batu. Jumlah mata air tidak diwariskan antarteks.
+DIFFERENCE 20:88,20:90,EXO32:4 Anak lembu|Rangkaian Al-Qur’an memuat Samiri dan peringatan Harun. Keluaran memberi peran pembuatan kepada Harun. Tanggung jawab tidak digabung.
+PARALLEL 2:57,EXO16:13,PSA105:40 Makanan dalam perjalanan|Puyuh dan pemberian makanan muncul pada rangkaian ketiga teks.
+THEME 17:55,PSA78:70 Daud|Pemberian Zabur dan pemilihan Daud adalah dua pernyataan berlainan. Tidak menetapkan penulis tiap mazmur.
+PARALLEL 27:23,MAT12:42 Ratu dan Sulaiman|Penyebutan penguasa perempuan dan ratu dari selatan dapat dibandingkan. Nama pribadi tidak diisi.
+LIMIT 37:142,MAT12:40 Yunus dan ikan|Dua teks memiliki motif ditelan makhluk laut. Durasi dalam Matius tidak dipindahkan ke Al-Qur’an.
+PARALLEL 19:7,LUK1:13 Kabar untuk Zakaria|Kabar kelahiran anak dan penamaan Yahya atau Yohanes. Padanan bahasa disimpan sebagai pemetaan.
+DIFFERENCE 19:10,LUK1:20 Tanda untuk Zakaria|Rumusan tiga malam dan batas sampai penggenapan kabar tetap berbeda di masing-masing teks.
+PARALLEL 3:45,LUK1:31 Kabar kelahiran Isa|Maryam mendapat kabar seorang anak bernama Isa atau Jesus. Pemetaan nama tidak menyamakan seluruh gelar.
+LIMIT 3:49,JHN11:43,JHN11:44 Menghidupkan orang mati|Satu ayat menyebut tanda umum dengan izin Allah. Yohanes menceritakan Lazarus. Tidak dipastikan sebagai satu kejadian.
+DIFFERENCE 4:157,JHN19:18 Penyaliban|Al-Qur’an menyangkal klaim membunuh dan menyalib dalam konteks ayat itu. Yohanes menuturkan penyaliban. Klaim tidak dilebur.
+THEME 3:185,PSA89:48,DEU34:5,JHN11:14 Kematian|Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+LIMIT 23:100,PSA49:15,LUK16:23 Sesudah kematian|Barzakh, kuasa kubur dan kisah orang kaya tidak diperlakukan sebagai tiga nama bagi satu tempat.
+THEME 39:68,JHN5:29 Kebangkitan|Kebangkitan sama-sama dibahas. Rincian tiupan bukan atribut setiap kitab.
+LIMIT 22:5,DEU32:39 Kuasa menghidupkan|Kuasa menghidupkan tidak otomatis menetapkan seluruh tahapan kebangkitan.
+THEME 18:47,MAT25:32 Pengumpulan|Dua teks membahas penghimpunan. Kriteria dan peserta masing-masing dicatat terpisah.
+THEME 21:47,PSA96:13,MAT12:36 Penghakiman|Keadilan, timbangan dan pertanggungjawaban perkataan tidak menjadi tiga penghakiman yang otomatis terpisah.
+THEME 39:71,39:73,MAT25:46 Balasan|Dua hasil dibahas. Rincian tempat dan istilah tidak disalin antarversi.
+THEME 6:38,GEN1:24 Hewan|Penciptaan hewan dan penghimpunan adalah dua proposisi berbeda.
+THEME 16:11,GEN1:11,PSA104:14,MAT6:28 Tanaman|Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda.
+THEME 2:97,LUK1:19 Jibril dan Gabriel|Keduanya muncul sebagai penyampai pesan. Penerima dan peristiwa berbeda.
+LIMIT 18:50,GEN3:1,MAT4:1 Iblis, ular dan penggoda|Tidak dibuat satu RID dari tiga penyebutan. Kejadian 3:1 menyebut ular.
+LIMIT 72:11,MRK5:2 Jin dan roh najis|Istilah tidak diperlakukan sebagai kelas yang identik.
