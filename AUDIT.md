@@ -45,3 +45,39 @@ WHERE reason = 'NO_SIGNAL' LIMIT 30;
 ## Audit Qorpus
 
 View chapter_verse menghubungkan setiap ref ke satu unit. View qorpus menghitung unit utuh dan memeriksa urutan 1 hingga N. View arc_context dan comparison_context menyimpan pasangan unik unit dan kelompok. Rentang yang melintasi batas pasal tetap memiliki semua pasal melalui arc_context. Verifikasi lokal memeriksa sidik teks setiap ayat terhadap scan. Verifikasi struktur dan kelengkapan tidak menggantikan pembacaan makna.
+
+## Versi 4 · Audit makna lintas empat kelompok
+
+Semua alamat dipertahankan. Acuan isi hanya Al-Qur’an, lima kitab Musa, Mazmur dan empat Injil kanonik dalam edisi yang dijelaskan di README. Tidak ada korpus tambahan, hadis, tafsir, kamus luar atau model terlatih yang disisipkan sebagai bukti. Pemetaan istilah dan catatan dalam bahasa Indonesia adalah hasil penyuntingan. Kode, skor dan tag merupakan alat navigasi.
+
+### Cara kerja
+
+1. Verifikasi edisi sumber dan struktur 540 unit. Teks per unit disusun dari ayat pertama sampai akhir sesuai urutan. Untuk perbandingan bahasa yang sama dipakai Pickthall dan KJV. Pembaca lokal tetap menyimpan Arab Uthmani, terjemahan Indonesia dan KJV. Sidik masukan per unit berada di semantic_unit.input_sha256.
+2. Setiap unit memiliki satu fokus editorial di anchors.txt. Periksa sumber melalui tautan unit utuh. Ada 53 jenis batas baca di lenses.txt. Satu jenis dapat diberlakukan pada beberapa fokus. View focus_review mengarahkan tiap unit ke ayat pembanding dari kelompok berbeda. Pembanding ini dipilih untuk memperlihatkan batas makna dan bukan bukti identitas.
+3. Bobot kata memakai frekuensi logaritmik dikali log((1+540)/(1+jumlah dokumen yang memuat kata)). Vektor dinormalisasi. Analisis semantik laten memakai 96 komponen utama dari matriks Gram seluruh unit. Istilah diproses sebagai huruf Inggris, sehingga nama lintas bahasa, kata ganti, negasi dan arah hubungan bisa hilang. Tidak ada ambang yang dapat menetapkan kebenaran. Masukan dalam bahasa Inggris membuat hasil sensitif terhadap pilihan terjemahan.
+4. Hanya satu urutan pasangan disimpan. Kunci bernomor a lebih kecil dari b. Dua unit dalam kelompok yang sama tidak masuk matriks. Skor kosinus disimpan sebagai bilangan bulat yang dikali 10.000 dan ditampilkan kembali sebagai desimal. Tidak ada penggabungan ayat berdasarkan skor. Nilai skor bisa sedikit berbeda menurut pustaka numerik.
+5. Tiap unit memiliki satu pilihan untuk setiap kelompok lain. Urutan prioritas ialah bukti khusus yang menghubungkan unit, topik fokus sama, kemudian jumlah dua kosinus. Kode unit memecahkan skor seri. Rekomendasi A ke B dan B ke A dapat muncul pada dua halaman. Tabel semantic_pair tetap menyimpan satu pasangan. Setiap pilihan menyebut fokus pembanding yang bisa berlainan dari ayat dalam bukti khusus.
+6. Tabel comparison dan witness memuat 46 catatan awal. semantic_boundary menambahkan 52 pembatasan yang disusun berdasarkan ayat, termasuk penelaahan kandidat dengan skor tertinggi. View semantic_evidence mengembangkan catatan ke pasangan alamat lintas kelompok. Hasilnya 130 pasangan unik dari 98 catatan. Hitung kelompok dengan COUNT(DISTINCT group_id). Catatan yang membahas satu peristiwa dari beberapa sisi tidak boleh dijumlahkan sebagai jumlah peristiwa.
+7. Pasangan yang hanya bertema sama atau memiliki kemiripan otomatis tetap terbuka. Tidak ada status lulus universal. Cakupan perhitungan 100 persen hanya berlaku untuk pembentukan pasangan lintas kelompok dan satu fokus tiap unit. Kesetaraan setiap proposisi dan setiap peristiwa tidak diperiksa secara individual.
+
+### Matriks dan reproduksi
+
+Berkas dist/pair_report.csv dihasilkan saat build. View pair_report di SQLite berisi data yang sama. Gunakan data/focus_review.csv dan data/semantic_evidence.csv untuk audit langsung tanpa instalasi. Setelah mengubah masukan, bangun kembali index.html dan salin snapshot publik dari dist. Jangan memasukkan berkas reader atau cache ke dalam repositori.
+
+```sql
+SELECT x.book, y.book, count(*) AS n
+FROM pair_report p
+JOIN unit_coverage x ON p.unit_a=x.unit
+JOIN unit_coverage y ON p.unit_b=y.unit
+GROUP BY 1,2;
+
+SELECT f.*,c.candidate,c.same_topic,c.evidenced
+FROM focus_review f JOIN cross_review c USING(unit)
+WHERE f.unit='QS 12';
+
+SELECT * FROM semantic_evidence
+WHERE left_ref='GEN 22:2' OR right_ref='GEN 22:2';
+
+SELECT * FROM cross_review
+WHERE same_topic=0 AND evidenced=0;
+```

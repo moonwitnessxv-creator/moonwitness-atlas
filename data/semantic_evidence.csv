@@ -1,0 +1,131 @@
+﻿group_id,left_ref,right_ref,kind,note
+C1,GEN 2:16,QS 2:35,PARALLEL,Kedua teks memuat izin makan dan pengecualian satu pohon. Nama pohon dalam Kejadian tidak dipindahkan ke ayat Al-Qur’an.
+C1,GEN 2:17,QS 2:35,PARALLEL,Kedua teks memuat izin makan dan pengecualian satu pohon. Nama pohon dalam Kejadian tidak dipindahkan ke ayat Al-Qur’an.
+C2,GEN 4:3,QS 5:27,LIMIT,Kejadian memberi nama dua anak. Al-Qur’an menyebut hubungan keluarga tanpa menyebut nama dalam ayat ini.
+C2,GEN 4:4,QS 5:27,LIMIT,Kejadian memberi nama dua anak. Al-Qur’an menyebut hubungan keluarga tanpa menyebut nama dalam ayat ini.
+C3,GEN 6:14,QS 11:37,PARALLEL,Perintah membangun bahtera merupakan titik temu. Spesifikasi Kejadian dipertahankan pada sumbernya.
+C4,GEN 7:13,QS 11:43,DIFFERENCE,Ayat Al-Qur’an mengisahkan anak yang tenggelam. Kejadian menyebut tiga anak yang masuk. Nama anak yang tenggelam tidak disimpulkan.
+C5,GEN 8:4,QS 11:44,DIFFERENCE,Kedua teks menyebut tempat berlabuh. Nama Judi dan pegunungan Ararat tidak disatukan sebagai satu koordinat.
+C6,MAT 24:37,QS 54:15,THEME,Kisah banjir dipakai sebagai peringatan dalam konteks berbeda.
+C7,GEN 18:12,QS 11:71,PARALLEL,Kabar anak dan usia lanjut muncul dalam kedua kisah. Detail urutan tetap per teks.
+C7,GEN 18:14,QS 11:71,PARALLEL,Kabar anak dan usia lanjut muncul dalam kedua kisah. Detail urutan tetap per teks.
+C8,GEN 22:2,QS 37:102,LIMIT,Kejadian menyebut Ishak. Ayat Al-Qur’an ini tidak menyebut nama putra. Identitas putra tidak diisi melalui transfer antarversi.
+C9,GEN 16:15,QS 14:39,PARALLEL,Kedua nama terkait anak Ibrahim. Narasi kelahiran berbeda tingkat perinciannya.
+C9,GEN 21:3,QS 14:39,PARALLEL,Kedua nama terkait anak Ibrahim. Narasi kelahiran berbeda tingkat perinciannya.
+C10,GEN 19:17,QS 11:81,PARALLEL,Ada perintah meninggalkan tempat dan larangan menoleh. Teks tidak digabung menjadi urutan tunggal.
+C10,GEN 19:26,QS 11:81,PARALLEL,Ada perintah meninggalkan tempat dan larangan menoleh. Teks tidak digabung menjadi urutan tunggal.
+C11,GEN 35:10,QS 3:93,LIMIT,Kejadian menghubungkan Yakub dengan nama Israel. QS 3:93 menyebut Israel tanpa menyebut nama Yakub di ayat tersebut.
+C12,GEN 37:9,QS 12:4,PARALLEL,"Matahari, bulan, dan sebelas bintang muncul dalam kedua narasi."
+C13,GEN 37:31,QS 12:18,PARALLEL,Baju dan darah merupakan unsur bersama. Sumber darah dirinci di Kejadian.
+C14,GEN 40:5,QS 12:36,PARALLEL,Dua penghuni penjara berkaitan dengan mimpi. Detail jabatan terikat pada teks.
+C15,GEN 41:2,QS 12:43,PARALLEL,Tujuh sapi dan tujuh bulir menjadi penanda cerita. Gelar penguasa dicatat menurut sumber.
+C15,GEN 41:5,QS 12:43,PARALLEL,Tujuh sapi dan tujuh bulir menjadi penanda cerita. Gelar penguasa dicatat menurut sumber.
+C16,GEN 45:3,QS 12:90,PARALLEL,Kedua narasi memuat pengenalan diri kepada saudara.
+C17,PSA 105:21,QS 12:55,THEME,Satu teks mencatat permintaan tanggung jawab. Mazmur menggambarkan jabatan yang diberikan.
+C18,EXO 2:3,QS 28:7,PARALLEL,Keduanya memuat penempatan bayi di lingkungan sungai. Rincian wadah tidak dipukul rata.
+C19,EXO 2:5,QS 28:9,DIFFERENCE,Al-Qur’an menampilkan istri Firaun yang memohon agar bayi dipertahankan. Keluaran menyebut putri Firaun. Dua tokoh tidak disatukan.
+C19,EXO 2:10,QS 28:9,DIFFERENCE,Al-Qur’an menampilkan istri Firaun yang memohon agar bayi dipertahankan. Keluaran menyebut putri Firaun. Dua tokoh tidak disatukan.
+C20,EXO 2:16,QS 28:23,LIMIT,Dua perempuan di tempat air dan tujuh putri dalam teks Keluaran berlainan cakupan. Identitas ayah tidak otomatis Syuaib.
+C21,EXO 3:4,QS 20:11,PARALLEL,Panggilan nama Musa terletak dalam konteks api. Kata-kata dan rincian tempat tetap pada sumber masing-masing.
+C22,EXO 4:14,QS 20:30,PARALLEL,Keduanya menghubungkan Harun sebagai saudara Musa.
+C23,EXO 14:21,PSA 78:13,PARALLEL,"Pembelahan laut muncul di tiga sumber. Peran tongkat, tangan dan angin disimpan menurut teks."
+C23,EXO 14:21,QS 26:63,PARALLEL,"Pembelahan laut muncul di tiga sumber. Peran tongkat, tangan dan angin disimpan menurut teks."
+C23,PSA 78:13,QS 26:63,PARALLEL,"Pembelahan laut muncul di tiga sumber. Peran tongkat, tangan dan angin disimpan menurut teks."
+C24,EXO 17:6,PSA 78:15,PARALLEL,Tiga kesaksian bertema air dari batu. Jumlah mata air tidak diwariskan antarteks.
+C24,EXO 17:6,QS 2:60,PARALLEL,Tiga kesaksian bertema air dari batu. Jumlah mata air tidak diwariskan antarteks.
+C24,PSA 78:15,QS 2:60,PARALLEL,Tiga kesaksian bertema air dari batu. Jumlah mata air tidak diwariskan antarteks.
+C25,EXO 32:4,QS 20:88,DIFFERENCE,Rangkaian Al-Qur’an memuat Samiri dan peringatan Harun. Keluaran memberi peran pembuatan kepada Harun. Tanggung jawab tidak digabung.
+C25,EXO 32:4,QS 20:90,DIFFERENCE,Rangkaian Al-Qur’an memuat Samiri dan peringatan Harun. Keluaran memberi peran pembuatan kepada Harun. Tanggung jawab tidak digabung.
+C26,EXO 16:13,PSA 105:40,PARALLEL,Puyuh dan pemberian makanan muncul pada rangkaian ketiga teks.
+C26,EXO 16:13,QS 2:57,PARALLEL,Puyuh dan pemberian makanan muncul pada rangkaian ketiga teks.
+C26,PSA 105:40,QS 2:57,PARALLEL,Puyuh dan pemberian makanan muncul pada rangkaian ketiga teks.
+C27,PSA 78:70,QS 17:55,THEME,Pemberian Zabur dan pemilihan Daud adalah dua pernyataan berlainan. Tidak menetapkan penulis tiap mazmur.
+C28,MAT 12:42,QS 27:23,PARALLEL,Penyebutan penguasa perempuan dan ratu dari selatan dapat dibandingkan. Nama pribadi tidak diisi.
+C29,MAT 12:40,QS 37:142,LIMIT,Dua teks memiliki motif ditelan makhluk laut. Durasi dalam Matius tidak dipindahkan ke Al-Qur’an.
+C30,LUK 1:13,QS 19:7,PARALLEL,Kabar kelahiran anak dan penamaan Yahya atau Yohanes. Padanan bahasa disimpan sebagai pemetaan.
+C31,LUK 1:20,QS 19:10,DIFFERENCE,Rumusan tiga malam dan batas sampai penggenapan kabar tetap berbeda di masing-masing teks.
+C32,LUK 1:31,QS 3:45,PARALLEL,Maryam mendapat kabar seorang anak bernama Isa atau Jesus. Pemetaan nama tidak menyamakan seluruh gelar.
+C33,JHN 11:43,QS 3:49,LIMIT,Satu ayat menyebut tanda umum dengan izin Allah. Yohanes menceritakan Lazarus. Tidak dipastikan sebagai satu kejadian.
+C33,JHN 11:44,QS 3:49,LIMIT,Satu ayat menyebut tanda umum dengan izin Allah. Yohanes menceritakan Lazarus. Tidak dipastikan sebagai satu kejadian.
+C34,JHN 19:18,QS 4:157,DIFFERENCE,Al-Qur’an menyangkal klaim membunuh dan menyalib dalam konteks ayat itu. Yohanes menuturkan penyaliban. Klaim tidak dilebur.
+C35,PSA 89:48,QS 3:185,THEME,Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+C35,DEU 34:5,JHN 11:14,THEME,Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+C35,DEU 34:5,PSA 89:48,THEME,Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+C35,DEU 34:5,QS 3:185,THEME,Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+C35,JHN 11:14,PSA 89:48,THEME,Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+C35,JHN 11:14,QS 3:185,THEME,Pernyataan umum dan contoh kematian individu mempunyai cakupan berbeda.
+C36,PSA 49:15,QS 23:100,LIMIT,"Barzakh, kuasa kubur dan kisah orang kaya tidak diperlakukan sebagai tiga nama bagi satu tempat."
+C36,LUK 16:23,PSA 49:15,LIMIT,"Barzakh, kuasa kubur dan kisah orang kaya tidak diperlakukan sebagai tiga nama bagi satu tempat."
+C36,LUK 16:23,QS 23:100,LIMIT,"Barzakh, kuasa kubur dan kisah orang kaya tidak diperlakukan sebagai tiga nama bagi satu tempat."
+C37,JHN 5:29,QS 39:68,THEME,Kebangkitan sama-sama dibahas. Rincian tiupan bukan atribut setiap kitab.
+C38,DEU 32:39,QS 22:5,LIMIT,Kuasa menghidupkan tidak otomatis menetapkan seluruh tahapan kebangkitan.
+C39,MAT 25:32,QS 18:47,THEME,Dua teks membahas penghimpunan. Kriteria dan peserta masing-masing dicatat terpisah.
+C40,PSA 96:13,QS 21:47,THEME,"Keadilan, timbangan dan pertanggungjawaban perkataan tidak menjadi tiga penghakiman yang otomatis terpisah."
+C40,MAT 12:36,PSA 96:13,THEME,"Keadilan, timbangan dan pertanggungjawaban perkataan tidak menjadi tiga penghakiman yang otomatis terpisah."
+C40,MAT 12:36,QS 21:47,THEME,"Keadilan, timbangan dan pertanggungjawaban perkataan tidak menjadi tiga penghakiman yang otomatis terpisah."
+C41,MAT 25:46,QS 39:71,THEME,Dua hasil dibahas. Rincian tempat dan istilah tidak disalin antarversi.
+C41,MAT 25:46,QS 39:73,THEME,Dua hasil dibahas. Rincian tempat dan istilah tidak disalin antarversi.
+C42,GEN 1:24,QS 6:38,THEME,Penciptaan hewan dan penghimpunan adalah dua proposisi berbeda.
+C43,GEN 1:11,MAT 6:28,THEME,"Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda."
+C43,GEN 1:11,PSA 104:14,THEME,"Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda."
+C43,GEN 1:11,QS 16:11,THEME,"Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda."
+C43,PSA 104:14,QS 16:11,THEME,"Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda."
+C43,MAT 6:28,PSA 104:14,THEME,"Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda."
+C43,MAT 6:28,QS 16:11,THEME,"Pertumbuhan, pangan dan perumpamaan bunga memiliki konteks berbeda."
+C44,LUK 1:19,QS 2:97,THEME,Keduanya muncul sebagai penyampai pesan. Penerima dan peristiwa berbeda.
+C45,GEN 3:1,MAT 4:1,LIMIT,Tidak dibuat satu RID dari tiga penyebutan. Kejadian 3:1 menyebut ular.
+C45,GEN 3:1,QS 18:50,LIMIT,Tidak dibuat satu RID dari tiga penyebutan. Kejadian 3:1 menyebut ular.
+C45,MAT 4:1,QS 18:50,LIMIT,Tidak dibuat satu RID dari tiga penyebutan. Kejadian 3:1 menyebut ular.
+C46,MRK 5:2,QS 72:11,LIMIT,Istilah tidak diperlakukan sebagai kelas yang identik.
+BNUM 10:2/QS 39:68,NUM 10:2,QS 39:68,LIMIT,Dua nafiri untuk mengatur perkemahan dan dua tiupan dalam gambaran kebangkitan tidak menunjuk satu kejadian.
+BMAT 24:31/NUM 10:2,MAT 24:31,NUM 10:2,LIMIT,Nafiri pertemuan perkemahan tidak disatukan dengan penghimpunan orang pilihan oleh malaikat.
+BPSA 107:3/QS 64:9,PSA 107:3,QS 64:9,LIMIT,Pengumpulan dari berbagai negeri adalah konteks pemulihan. Hari penghimpunan adalah konteks akhirat.
+BPSA 3:5/QS 36:51,PSA 3:5,QS 36:51,LIMIT,Terbangun dari tidur bukan bukti bahwa penutur sudah dibangkitkan dari kubur.
+BJHN 5:29/PSA 30:2,JHN 5:29,PSA 30:2,LIMIT,Pemulihan orang sakit tidak menjadi kebangkitan terakhir.
+BLUK 8:55/QS 39:68,LUK 8:55,QS 39:68,LIMIT,Kembalinya roh anak dalam satu kisah berbeda cakupan dengan tiupan dan kebangkitan.
+BGEN 5:24/QS 23:100,GEN 5:24,QS 23:100,LIMIT,Pengambilan Henokh tidak mengidentifikasi nama tempat atau mekanisme barzakh.
+BGEN 5:24/QS 19:56,GEN 5:24,QS 19:56,LIMIT,Tidak ada penyamaan nama Henokh dan Idris di dua ayat ini.
+BEXO 23:8/QS 21:47,EXO 23:8,QS 21:47,LIMIT,Larangan suap bagi manusia dan timbangan akhirat memiliki tema keadilan tetapi pelaku dan waktu berbeda.
+BDEU 19:15/QS 41:20,DEU 19:15,QS 41:20,LIMIT,Saksi perkara hukum dibedakan dari kesaksian anggota tubuh.
+BGEN 1:11/QS 55:68,GEN 1:11,QS 55:68,LIMIT,Tumbuhan dalam kisah penciptaan dan buah di taman bukan satu individu tumbuhan.
+BMAT 6:26/QS 6:38,MAT 6:26,QS 6:38,LIMIT,Burung sebagai pelajaran pemeliharaan tidak menentukan mekanisme hisab hewan.
+BPSA 124:7/QS 27:20,PSA 124:7,QS 27:20,LIMIT,Burung sebagai kiasan kelolosan tidak diberi RID hudhud.
+BGEN 3:1/PSA 58:5,GEN 3:1,PSA 58:5,LIMIT,Kiasan pemikat ular tidak mewarisi identitas ular dalam cerita taman.
+BPSA 29:7/QS 104:6,PSA 29:7,QS 104:6,LIMIT,Nyala api dalam puisi tentang kuasa tidak otomatis merujuk azab akhirat.
+BLEV 6:13/QS 66:6,LEV 6:13,QS 66:6,LIMIT,Api mezbah dan api dalam peringatan akhirat dipisahkan.
+BPSA 7:3/QS 67:2,PSA 7:3,QS 67:2,LIMIT,Pengandaian pemazmur tentang kesalahan diri tidak dicatat sebagai pengakuan perbuatan.
+BMAT 1:16/QS 12:4,MAT 1:16,QS 12:4,LIMIT,Yusuf yang terkait dengan Maryam tidak digabungkan dengan Yusuf dalam mimpi sebelas bintang.
+BLUK 5:10/QS 19:7,LUK 5:10,QS 19:7,LIMIT,Yohanes anak Zebedeus tidak dipetakan ke Yahya anak Zakaria.
+BPSA 84:7/QS 18:47,PSA 84:7,QS 18:47,LIMIT,Perjalanan ke Sion dibedakan dari penghimpunan pada hari akhir.
+BGEN 32:28/QS 2:47,GEN 32:28,QS 2:47,LIMIT,Israel sebagai nama seorang tokoh dibedakan dari penyebutan Bani Israil sebagai umat.
+BEXO 17:6/JHN 4:14,EXO 17:6,JHN 4:14,LIMIT,Air dalam gambaran hidup kekal tidak disatukan dengan air dari batu.
+BPSA 94:7/QS 58:7,PSA 94:7,QS 58:7,LIMIT,Ucapan orang fasik bahwa Tuhan tidak melihat tidak diperlakukan sebagai ajaran yang ditegaskan pemazmur.
+BPSA 89:48/QS 4:157,PSA 89:48,QS 4:157,LIMIT,Pernyataan umum mengenai mortalitas tidak membuktikan cara wafat individu tertentu.
+BDEU 18:18/QS 61:6,DEU 18:18,QS 61:6,LIMIT,Penyebutan nabi tanpa nama tidak cukup untuk menyamakan dua pemberitaan.
+BPSA 8:5/QS 35:1,PSA 8:5,QS 35:1,LIMIT,Perbandingan kedudukan manusia dengan malaikat tidak menjadikan manusia berjenis malaikat.
+BDEU 32:15/PSA 78:10,DEU 32:15,PSA 78:10,LIMIT,Ketidaksetiaan dibandingkan sebagai tema. Kemakmuran yang disebut dalam Ulangan bukan syarat umum semua pelanggaran perjanjian.
+BDEU 33:13/PSA 133:3,DEU 33:13,PSA 133:3,LIMIT,Embun pada berkat keturunan Yusuf dan perumpamaan kerukunan di Sion memiliki fungsi berbeda.
+BEXO 15:8/PSA 33:7,EXO 15:8,PSA 33:7,LIMIT,Gambaran air terkumpul muncul di kedua teks. Mazmur ini tidak menyebut Firaun dalam ayat tersebut.
+BDEU 33:2/PSA 68:17,DEU 33:2,PSA 68:17,LIMIT,Sinai menjadi rujukan bersama tanpa menggabungkan semua rincian penampakan.
+BDEU 9:16/PSA 106:19,DEU 9:16,PSA 106:19,LIMIT,Perbuatan membuat patung anak lembu dikenang di dua sumber. Jangan menghitungnya sebagai dua perbuatan hanya karena ada dua narasi.
+BDEU 25:1/MAT 5:44,DEU 25:1,MAT 5:44,LIMIT,Tugas hakim memutus sengketa dan sikap pribadi terhadap musuh mempunyai sasaran berbeda.
+BDEU 32:16/PSA 106:36,DEU 32:16,PSA 106:36,LIMIT,Penyembahan ilah lain dan jerat berhala memiliki tema berdekatan. Nama benda tidak dipindahkan.
+BGEN 19:24/LUK 17:29,GEN 19:24,LUK 17:29,LIMIT,Hujan api dan belerang saat Lot meninggalkan Sodom diceritakan lalu dirujuk kembali sebagai perbandingan.
+BDEU 6:7/PSA 119:11,DEU 6:7,PSA 119:11,LIMIT,Pengajaran kepada anak dan menyimpan firman di hati adalah dua tindakan berbeda.
+BGEN 39:12/QS 12:25,GEN 39:12,QS 12:25,LIMIT,Pakaian Yusuf muncul saat ia pergi. Letak sobekan hanya dinyatakan di salah satu ayat.
+BDEU 9:7/PSA 78:40,DEU 9:7,PSA 78:40,LIMIT,Perlawanan di padang gurun dikenang berulang. Kedua ayat tidak menetapkan jumlah insiden yang sama.
+BGEN 24:15/LUK 1:27,GEN 24:15,LUK 1:27,LIMIT,Ribka dan Maryam merupakan individu terpisah meskipun ada kemiripan kosakata narasi keluarga.
+BEXO 15:4/PSA 78:53,EXO 15:4,PSA 78:53,LIMIT,Musuh yang ditelan laut muncul di kedua bacaan. Nama Firaun di Keluaran tidak ditambahkan ke redaksi Mazmur.
+BEXO 2:2/LUK 1:57,EXO 2:2,LUK 1:57,LIMIT,Kelahiran anak laki-laki terjadi di dua keluarga. Kelahiran Musa dan Yohanes tidak dilebur.
+BEXO 2:2/LUK 2:7,EXO 2:2,LUK 2:7,LIMIT,Bayi yang disembunyikan dalam Keluaran dan bayi yang dibaringkan di palungan berbeda.
+BDEU 29:5/PSA 78:52,DEU 29:5,PSA 78:52,LIMIT,Pemeliharaan selama perjalanan di padang gurun tidak mengubah perumpamaan kawanan domba menjadi data hewan.
+BGEN 38:27/LUK 2:7,GEN 38:27,LUK 2:7,LIMIT,Persalinan kembar dan kelahiran anak sulung terjadi pada ibu yang berbeda.
+BGEN 42:8/QS 12:58,GEN 42:8,QS 12:58,LIMIT,Pola pengenalan searah sama pada pertemuan Yusuf dan saudaranya. Ini dua kesaksian atas motif narasi yang sama.
+BNUM 25:7/PSA 106:30,NUM 25:7,PSA 106:30,LIMIT,Pinehas tampil di kedua teks. Tindakan dan keterangan penghentian tulah dibaca dalam konteks masing-masing.
+BEXO 15:20/PSA 68:25,EXO 15:20,PSA 68:25,LIMIT,Perempuan yang memainkan alat musik tidak otomatis semuanya merujuk Miryam.
+BDEU 4:2/PSA 119:4,DEU 4:2,PSA 119:4,LIMIT,Larangan mengubah perintah dan anjuran menaatinya memiliki fungsi berlainan.
+BGEN 37:5/MAT 2:13,GEN 37:5,MAT 2:13,LIMIT,Nama Yusuf serta mimpi ada di kedua kisah. Penerima mimpi tentang pelarian ke Mesir bukan putra Yakub dalam kisah Kejadian.
+BPSA 115:4/QS 71:23,PSA 115:4,QS 71:23,LIMIT,Daftar sembahan dan uraian bahan berhala tidak membuktikan setiap benda dibuat dari bahan yang sama.
+BLUK 10:20/QS 45:28,LUK 10:20,QS 45:28,LIMIT,Catatan umat dibedakan dari gambaran nama yang tertulis di surga.
+BPSA 78:71/QS 38:26,PSA 78:71,QS 38:26,LIMIT,"Tugas memutuskan dengan adil dan gambaran menggembalakan umat mengacu pada kepemimpinan Daud, bukan dua identitas."
+BEXO 35:35/MAT 10:10,EXO 35:35,MAT 10:10,LIMIT,Keterampilan pekerja tidak sama dengan hak memperoleh makanan dalam rangka pengutusan.

@@ -1,0 +1,541 @@
+﻿unit,book,anchor,statement,topic,contrast_ref,caution
+QS 1,Quran,QS 1:4,Tuhan menguasai hari pembalasan,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 2,Quran,QS 2:30,Para malaikat mendengar rencana penempatan khalifah,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 3,Quran,QS 3:185,Setiap jiwa merasakan kematian,maut,DEU 34:5,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+QS 4,Quran,QS 4:157,Klaim penyaliban Isa disangkal,isa,JHN 1:14,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+QS 5,Quran,QS 5:110,Isa diingatkan tentang tanda dengan izin Allah,isa,JHN 1:14,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+QS 6,Quran,QS 6:38,Hewan dan burung disebut sebagai umat yang dihimpun,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+QS 7,Quran,QS 7:27,Anak Adam diperingatkan terhadap tipu daya setan,godaan,MAT 4:1,"Bedakan penggoda, penerima godaan dan tindakan yang mengikutinya. Nama tokoh tidak diwariskan berdasarkan peran."
+QS 8,Quran,QS 8:17,Tindakan melempar dikaitkan dengan pertolongan Allah,perang,PSA 74:7,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+QS 9,Quran,QS 9:40,Dua orang berada dalam gua,lindung,PSA 46:1,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+QS 10,Quran,QS 10:98,Iman kaum Yunus bermanfaat bagi mereka,yunus,MAT 12:40,"Bedakan pengalaman Yunus, respons kaumnya dan penggunaan kisah sebagai perbandingan."
+QS 11,Quran,QS 11:44,Air surut dan bahtera berlabuh,nuh,GEN 6:14,"Perintah membuat kapal, pelayaran dan berlabuh merupakan bagian berbeda. Jangan menambahkan koordinat."
+QS 12,Quran,QS 12:4,Yusuf menceritakan mimpi kepada ayahnya,yusuf,GEN 37:9,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+QS 13,Quran,QS 13:13,Guruh dan malaikat bertasbih,malaikat,PSA 34:7,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+QS 14,Quran,QS 14:39,Ismail dan Ishaq disebut dalam doa syukur,ibrahim,GEN 12:1,"Pisahkan panggilan, kelahiran dan ujian. Identifikasi anak hanya bila dinyatakan dalam konteks yang bersangkutan."
+QS 15,Quran,QS 15:27,Penciptaan jin dikaitkan dengan api,jin,MRK 5:2,Sebutan jin tidak otomatis sepadan dengan roh najis. Sifat kelompok tidak diwariskan kepada semua individu.
+QS 16,Quran,QS 16:11,Air menumbuhkan tanaman dan buah,tanaman,GEN 1:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+QS 17,Quran,QS 17:55,Daud menerima Zabur,daud,PSA 78:70,Penyebutan Daud tidak membuktikan bahwa seluruh Mazmur ditulis olehnya.
+QS 18,Quran,QS 18:50,Iblis disebut dari golongan jin,jin,MRK 5:2,Sebutan jin tidak otomatis sepadan dengan roh najis. Sifat kelompok tidak diwariskan kepada semua individu.
+QS 19,Quran,QS 19:30,Isa menyatakan penghambaan dan kenabian,isa,JHN 1:14,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+QS 20,Quran,QS 20:90,Harun memperingatkan kaum tentang ujian,harun,EXO 4:14,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+QS 21,Quran,QS 21:47,Timbangan pada hari kiamat ditegakkan dengan adil,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+QS 22,Quran,QS 22:5,Pertumbuhan manusia dan tanah menjadi bukti kebangkitan,bangkit,JHN 5:29,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+QS 23,Quran,QS 23:100,Ada batas sampai manusia dibangkitkan,batas,DEU 29:29,Pisahkan pernyataan eksplisit dari yang tidak dijelaskan. Ketiadaan rincian tidak membuktikan kesamaan tempat.
+QS 24,Quran,QS 24:41,Burung ikut bertasbih,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+QS 25,Quran,QS 25:12,Suara neraka digambarkan terdengar dari jauh,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+QS 26,Quran,QS 26:63,Musa diperintah memukul laut dengan tongkat,musa,EXO 3:4,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+QS 27,Quran,QS 27:18,Semut memperingatkan kelompoknya,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+QS 28,Quran,QS 28:7,Ibu Musa diarahkan untuk menyusui dan melindunginya,musa,EXO 3:4,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+QS 29,Quran,QS 29:14,Masa tinggal Nuh dan banjir disebut bersama,nuh,GEN 6:14,"Perintah membuat kapal, pelayaran dan berlabuh merupakan bagian berbeda. Jangan menambahkan koordinat."
+QS 30,Quran,QS 30:50,Hidupnya bumi menjadi tanda kuasa menghidupkan,bangkit,JHN 5:29,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+QS 31,Quran,QS 31:34,Pengetahuan tentang waktu kiamat ada pada Allah,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 32,Quran,QS 32:11,Malaikat maut diberi tugas,maut,DEU 34:5,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+QS 33,Quran,QS 33:40,Muhammad disebut utusan dan penutup para nabi,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+QS 34,Quran,QS 34:14,Kematian Sulaiman tersingkap melalui makhluk pemakan tongkat,maut,DEU 34:5,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+QS 35,Quran,QS 35:1,Malaikat digambarkan sebagai utusan bersayap,malaikat,PSA 34:7,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+QS 36,Quran,QS 36:51,Manusia keluar dari kubur setelah tiupan,bangkit,JHN 5:29,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+QS 37,Quran,QS 37:102,Ibrahim menceritakan mimpi kepada putra yang tidak dinamai,ibrahim,GEN 12:1,"Pisahkan panggilan, kelahiran dan ujian. Identifikasi anak hanya bila dinyatakan dalam konteks yang bersangkutan."
+QS 38,Quran,QS 38:26,Daud diperintah memutuskan dengan benar,daud,PSA 78:70,Penyebutan Daud tidak membuktikan bahwa seluruh Mazmur ditulis olehnya.
+QS 39,Quran,QS 39:68,Dua tiupan dibedakan dan pengecualian disebut,bangkit,JHN 5:29,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+QS 40,Quran,QS 40:46,Keluarga Firaun dan azab pada hari kiamat,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+QS 41,Quran,QS 41:20,Pendengaran penglihatan dan kulit menjadi saksi,saksi,DEU 19:15,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+QS 42,Quran,QS 42:29,Makhluk tersebar di langit dan bumi,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 43,Quran,QS 43:77,Seruan kepada Malik dan jawaban untuk tetap tinggal,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+QS 44,Quran,QS 44:56,Kematian pertama dibedakan dari keadaan berikutnya,maut,DEU 34:5,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+QS 45,Quran,QS 45:28,Setiap umat dipanggil kepada catatannya,catatan,LUK 10:20,"Bedakan pencatatan nama, catatan umat dan penerimaan kitab oleh individu."
+QS 46,Quran,QS 46:29,Sekelompok jin mendengar bacaan,jin,MRK 5:2,Sebutan jin tidak otomatis sepadan dengan roh najis. Sifat kelompok tidak diwariskan kepada semua individu.
+QS 47,Quran,QS 47:2,Keimanan pada yang diturunkan kepada Muhammad,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+QS 48,Quran,QS 48:29,Muhammad dan para pengikut disebut bersama,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+QS 49,Quran,QS 49:13,Keragaman bangsa dikaitkan dengan saling mengenal,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 50,Quran,QS 50:21,Tiap jiwa datang dengan penggiring dan saksi,saksi,DEU 19:15,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+QS 51,Quran,QS 51:56,Jin dan manusia disebut dalam tujuan beribadah,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+QS 52,Quran,QS 52:21,Orang beriman dan keturunan yang mengikuti dalam iman,keluarga,GEN 25:26,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+QS 53,Quran,QS 53:39,Usaha manusia dihubungkan dengan perolehannya,amal,PSA 15:2,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+QS 54,Quran,QS 54:17,Al-Qur’an dimudahkan untuk diambil pelajaran,kitab,DEU 4:2,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+QS 55,Quran,QS 55:68,Kurma dan delima dalam gambaran dua taman,tanaman,GEN 1:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+QS 56,Quran,QS 56:60,Kematian ditentukan di antara manusia,maut,DEU 34:5,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+QS 57,Quran,QS 57:3,Allah disebut Yang Awal dan Yang Akhir,tuhan,DEU 6:4,Pertahankan rumusan pengakuan tiap teks dan jangan memasukkan Allah dalam register makhluk.
+QS 58,Quran,QS 58:7,Allah mengetahui percakapan rahasia,saksi,DEU 19:15,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+QS 59,Quran,QS 59:21,Gunung yang tunduk adalah pengandaian,kitab,DEU 4:2,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+QS 60,Quran,QS 60:8,Kebaikan dan keadilan kepada pihak yang tidak memerangi,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+QS 61,Quran,QS 61:6,Isa mengabarkan utusan bernama Ahmad,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+QS 62,Quran,QS 62:2,Utusan membacakan ayat dan mengajar,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+QS 63,Quran,QS 63:11,Ajal tidak ditangguhkan ketika tiba,maut,DEU 34:5,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+QS 64,Quran,QS 64:9,Hari penghimpunan disebut,kumpul,NUM 10:2,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+QS 65,Quran,QS 65:12,Tujuh langit disebut dalam penciptaan,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 66,Quran,QS 66:6,Malaikat menjaga neraka dan menaati perintah,malaikat,PSA 34:7,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+QS 67,Quran,QS 67:2,Hidup dan mati berkaitan dengan ujian amal,ujian,JHN 9:3,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+QS 68,Quran,QS 68:48,Kisah penghuni ikan menjadi peringatan tentang kesabaran,yunus,MAT 12:40,"Bedakan pengalaman Yunus, respons kaumnya dan penggunaan kisah sebagai perbandingan."
+QS 69,Quran,QS 69:19,Penerima kitab di tangan kanan mengajak membaca,catatan,LUK 10:20,"Bedakan pencatatan nama, catatan umat dan penerimaan kitab oleh individu."
+QS 70,Quran,QS 70:4,Malaikat dan Ruh disebut dalam pendakian,malaikat,PSA 34:7,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+QS 71,Quran,QS 71:23,Kaum mempertahankan sejumlah sembahan,berhala,PSA 115:4,"Jangan isi bahan, nama atau pemilik berhala dari teks pembanding."
+QS 72,Quran,QS 72:11,Kelompok jin menyatakan keragaman jalan mereka,jin,MRK 5:2,Sebutan jin tidak otomatis sepadan dengan roh najis. Sifat kelompok tidak diwariskan kepada semua individu.
+QS 73,Quran,QS 73:20,Bacaan dan ibadah malam diberi keringanan,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+QS 74,Quran,QS 74:38,Setiap jiwa terikat pada perbuatannya,amal,PSA 15:2,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+QS 75,Quran,QS 75:4,Ujung jari dapat disusun kembali,bangkit,JHN 5:29,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+QS 76,Quran,QS 76:8,Makanan diberikan kepada yang miskin yatim dan tawanan,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+QS 77,Quran,QS 77:20,Manusia diingatkan kepada asal penciptaannya,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 78,Quran,QS 78:38,Ruh dan malaikat berdiri berbaris,malaikat,PSA 34:7,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+QS 79,Quran,QS 79:14,Manusia berada kembali di permukaan,bangkit,JHN 5:29,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+QS 80,Quran,QS 80:34,Seseorang lari dari saudaranya,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 81,Quran,QS 81:7,Jiwa-jiwa dipasangkan,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 82,Quran,QS 82:10,Penjaga mengawasi manusia,saksi,DEU 19:15,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+QS 83,Quran,QS 83:7,Catatan orang durhaka dikaitkan dengan Sijjin,catatan,LUK 10:20,"Bedakan pencatatan nama, catatan umat dan penerimaan kitab oleh individu."
+QS 84,Quran,QS 84:7,Kitab diberikan dari sisi kanan,catatan,LUK 10:20,"Bedakan pencatatan nama, catatan umat dan penerimaan kitab oleh individu."
+QS 85,Quran,QS 85:4,Para pembuat parit dikecam,aniaya,PSA 10:2,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+QS 86,Quran,QS 86:5,Manusia diajak memikirkan asal penciptaan,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 87,Quran,QS 87:17,Akhirat disebut lebih baik dan kekal,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 88,Quran,QS 88:17,Unta menjadi objek renungan penciptaan,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+QS 89,Quran,QS 89:27,Jiwa yang tenang disapa,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+QS 90,Quran,QS 90:13,Pembebasan dari perbudakan,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+QS 91,Quran,QS 91:14,Pelanggaran terhadap unta dan akibat bagi kaum,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+QS 92,Quran,QS 92:18,Pemberian harta berkaitan dengan penyucian,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+QS 93,Quran,QS 93:9,Larangan menindas anak yatim,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+QS 94,Quran,QS 94:5,Kesulitan disertai kemudahan,harap,PSA 39:7,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+QS 95,Quran,QS 95:4,Manusia diciptakan dalam bentuk yang baik,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 96,Quran,QS 96:2,Penciptaan manusia dari alaq,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+QS 97,Quran,QS 97:5,Kedamaian malam hingga fajar,damai,JHN 16:33,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+QS 98,Quran,QS 98:7,Orang beriman dan beramal baik dipuji,amal,PSA 15:2,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+QS 99,Quran,QS 99:7,Kebaikan sekecil zarah akan terlihat,amal,PSA 15:2,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+QS 100,Quran,QS 100:6,Manusia digambarkan ingkar terhadap Tuhan,syukur,PSA 106:1,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+QS 101,Quran,QS 101:5,Gunung diumpamakan seperti bulu berhamburan,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 102,Quran,QS 102:8,Manusia akan ditanya tentang kenikmatan,akhir,JHN 12:48,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+QS 103,Quran,QS 103:2,Kerugian manusia dijelaskan bersama pengecualian di ayat berikutnya,amal,PSA 15:2,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+QS 104,Quran,QS 104:6,Api yang dinyalakan,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+QS 105,Quran,QS 105:3,Burung datang berkelompok,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+QS 106,Quran,QS 106:4,Makanan dan keamanan diberikan,pangan,EXO 16:15,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+QS 107,Quran,QS 107:1,Pertanyaan mengenai pendusta agama,amal,PSA 15:2,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+QS 108,Quran,QS 108:2,Perintah salat dan berkurban,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+QS 109,Quran,QS 109:6,Pembedaan pengamalan agama,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+QS 110,Quran,QS 110:3,Pujian dan permohonan ampun,ampun,PSA 51:1,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+QS 111,Quran,QS 111:1,Kecaman terhadap Abu Lahab,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+QS 112,Quran,QS 112:1,Keesaan Allah,tuhan,DEU 6:4,Pertahankan rumusan pengakuan tiap teks dan jangan memasukkan Allah dalam register makhluk.
+QS 113,Quran,QS 113:2,Perlindungan dari keburukan ciptaan,lindung,PSA 46:1,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+QS 114,Quran,QS 114:6,Jin dan manusia disebut dalam penutup tentang bisikan,godaan,MAT 4:1,"Bedakan penggoda, penerima godaan dan tindakan yang mengikutinya. Nama tokoh tidak diwariskan berdasarkan peran."
+GEN 1,Taurat,GEN 1:27,Penciptaan laki-laki dan perempuan,cipta,QS 49:13,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+GEN 2,Taurat,GEN 2:7,Manusia dibentuk dari debu dan diberi napas,cipta,QS 49:13,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+GEN 3,Taurat,GEN 3:19,Manusia kembali menjadi debu,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+GEN 4,Taurat,GEN 4:8,Kain membunuh Habel,aniaya,PSA 10:2,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+GEN 5,Taurat,GEN 5:24,Henokh diambil Allah tanpa rincian tujuan,batas,QS 23:100,Pisahkan pernyataan eksplisit dari yang tidak dijelaskan. Ketiadaan rincian tidak membuktikan kesamaan tempat.
+GEN 6,Taurat,GEN 6:14,Perintah pembuatan bahtera,nuh,QS 11:44,"Perintah membuat kapal, pelayaran dan berlabuh merupakan bagian berbeda. Jangan menambahkan koordinat."
+GEN 7,Taurat,GEN 7:13,Keluarga Nuh masuk ke bahtera,nuh,QS 11:44,"Perintah membuat kapal, pelayaran dan berlabuh merupakan bagian berbeda. Jangan menambahkan koordinat."
+GEN 8,Taurat,GEN 8:4,Bahtera berhenti di pegunungan Ararat,nuh,QS 11:44,"Perintah membuat kapal, pelayaran dan berlabuh merupakan bagian berbeda. Jangan menambahkan koordinat."
+GEN 9,Taurat,GEN 9:13,Pelangi sebagai tanda perjanjian,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+GEN 10,Taurat,GEN 10:32,Bangsa-bangsa menurut keluarga anak Nuh,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 11,Taurat,GEN 11:9,Kekacauan bahasa dikaitkan dengan Babel,bahasa,PSA 120:2,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+GEN 12,Taurat,GEN 12:1,Abram diperintah meninggalkan negeri,ibrahim,QS 14:39,"Pisahkan panggilan, kelahiran dan ujian. Identifikasi anak hanya bila dinyatakan dalam konteks yang bersangkutan."
+GEN 13,Taurat,GEN 13:9,Abram menawarkan pemisahan wilayah,damai,JHN 16:33,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+GEN 14,Taurat,GEN 14:18,Melkisedek membawa roti dan anggur,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+GEN 15,Taurat,GEN 15:6,Kepercayaan Abram diperhitungkan sebagai kebenaran,iman,JHN 20:29,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+GEN 16,Taurat,GEN 16:15,Hagar melahirkan Ismael,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 17,Taurat,GEN 17:5,Nama Abram diganti Abraham,identitas,LUK 5:10,Nama sama bukan bukti satu orang. Pakai nasab atau hubungan nama yang eksplisit.
+GEN 18,Taurat,GEN 18:14,Kelahiran anak Sara dijanjikan,ibrahim,QS 14:39,"Pisahkan panggilan, kelahiran dan ujian. Identifikasi anak hanya bila dinyatakan dalam konteks yang bersangkutan."
+GEN 19,Taurat,GEN 19:26,Istri Lot menoleh dan menjadi tiang garam,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+GEN 20,Taurat,GEN 20:7,Abraham disebut nabi yang dapat mendoakan,rasul,QS 33:40,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+GEN 21,Taurat,GEN 21:3,Abraham menamai anak Sara Ishak,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 22,Taurat,GEN 22:2,Ishak dinamai dalam perintah pengujian,ibrahim,QS 14:39,"Pisahkan panggilan, kelahiran dan ujian. Identifikasi anak hanya bila dinyatakan dalam konteks yang bersangkutan."
+GEN 23,Taurat,GEN 23:19,Abraham menguburkan Sara,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+GEN 24,Taurat,GEN 24:67,Ishak menikahi Ribka,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 25,Taurat,GEN 25:26,Kelahiran Yakub menyusul Esau,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 26,Taurat,GEN 26:12,Ishak menabur dan memperoleh hasil,tanaman,QS 16:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+GEN 27,Taurat,GEN 27:35,Pengambilan berkat Esau disebut sebagai tipu daya,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 28,Taurat,GEN 28:12,Yakub memimpikan tangga dan malaikat,malaikat,QS 35:1,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+GEN 29,Taurat,GEN 29:20,Yakub bekerja tujuh tahun demi Rahel,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 30,Taurat,GEN 30:24,Penamaan Yusuf,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 31,Taurat,GEN 31:52,Tugu menjadi saksi batas perjanjian,saksi,QS 41:20,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+GEN 32,Taurat,GEN 32:28,Nama Israel diberikan kepada Yakub,identitas,LUK 5:10,Nama sama bukan bukti satu orang. Pakai nasab atau hubungan nama yang eksplisit.
+GEN 33,Taurat,GEN 33:4,Esau memeluk Yakub,damai,JHN 16:33,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+GEN 34,Taurat,GEN 34:25,Simeon dan Lewi menyerang kota,perang,PSA 74:7,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+GEN 35,Taurat,GEN 35:10,Pemberian nama Israel ditegaskan kembali,identitas,LUK 5:10,Nama sama bukan bukti satu orang. Pakai nasab atau hubungan nama yang eksplisit.
+GEN 36,Taurat,GEN 36:1,Silsilah Esau dikaitkan dengan Edom,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 37,Taurat,GEN 37:9,Mimpi kedua Yusuf memuat sebelas bintang,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+GEN 38,Taurat,GEN 38:26,Yehuda mengakui Tamar lebih benar,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+GEN 39,Taurat,GEN 39:12,Yusuf meninggalkan pakaiannya dan melarikan diri,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+GEN 40,Taurat,GEN 40:8,Yusuf mengaitkan penafsiran mimpi dengan Allah,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+GEN 41,Taurat,GEN 41:41,Firaun memberi Yusuf kuasa atas Mesir,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+GEN 42,Taurat,GEN 42:8,Yusuf mengenali saudaranya tetapi tidak sebaliknya,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+GEN 43,Taurat,GEN 43:34,Benyamin menerima bagian makanan lebih besar,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+GEN 44,Taurat,GEN 44:33,Yehuda menawarkan dirinya mengganti anak itu,belas,MAT 5:44,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+GEN 45,Taurat,GEN 45:3,Yusuf mengungkapkan identitas,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+GEN 46,Taurat,GEN 46:4,Penyertaan dalam perjalanan ke Mesir dijanjikan,lindung,PSA 46:1,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+GEN 47,Taurat,GEN 47:9,Yakub menyampaikan usianya kepada Firaun,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 48,Taurat,GEN 48:14,Israel meletakkan tangan kanan pada Efraim,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+GEN 49,Taurat,GEN 49:33,Yakub meninggal setelah memberi pesan,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+GEN 50,Taurat,GEN 50:20,Maksud jahat dibedakan dari hasil yang menjaga kehidupan,yusuf,QS 12:4,"Gunakan relasi ayah, saudara dan konteks mimpi untuk membedakan Yusuf dari tokoh senama."
+EXO 1,Taurat,EXO 1:22,Firaun memerintahkan pembuangan anak laki-laki ke sungai,aniaya,PSA 10:2,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+EXO 2,Taurat,EXO 2:5,Putri Firaun melihat keranjang,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+EXO 3,Taurat,EXO 3:4,Musa dipanggil dari semak,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+EXO 4,Taurat,EXO 4:14,Harun disebut saudara Musa,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+EXO 5,Taurat,EXO 5:2,Firaun menolak perintah membiarkan Israel pergi,kuasa,JHN 18:36,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+EXO 6,Taurat,EXO 6:6,Janji pembebasan dari kerja paksa,bebas,PSA 126:1,"Bedakan pembebasan hukum, berakhirnya tawanan, dan pemulihan komunitas."
+EXO 7,Taurat,EXO 7:12,Tongkat Harun menelan tongkat yang lain,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+EXO 8,Taurat,EXO 8:19,Para ahli mengakui tanda kuasa Allah,tanda,JHN 2:11,"Periksa pelaku, saksi dan fungsi tanda. Kesamaan istilah tidak berarti kejadian yang sama."
+EXO 9,Taurat,EXO 9:16,Firaun dikaitkan dengan penampakan kuasa,kuasa,JHN 18:36,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+EXO 10,Taurat,EXO 10:13,Angin membawa belalang,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+EXO 11,Taurat,EXO 11:5,Peringatan kematian anak sulung,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+EXO 12,Taurat,EXO 12:13,Darah sebagai tanda di rumah,lindung,PSA 46:1,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+EXO 13,Taurat,EXO 13:21,Tiang awan dan api menuntun perjalanan,jalan,PSA 142:3,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+EXO 14,Taurat,EXO 14:21,Laut tersibak setelah Musa mengulurkan tangan,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+EXO 15,Taurat,EXO 15:20,Miryam disebut nabi perempuan dan saudara Harun,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+EXO 16,Taurat,EXO 16:15,Musa menjelaskan pemberian makanan,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+EXO 17,Taurat,EXO 17:6,Air dari batu di Horeb,air,JHN 4:14,Bedakan air untuk kebutuhan tubuh dari air sebagai gambaran kehidupan.
+EXO 18,Taurat,EXO 18:21,Pemilihan pemimpin yang menolak suap,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+EXO 19,Taurat,EXO 19:6,Umat dipanggil menjadi bangsa kudus,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+EXO 20,Taurat,EXO 20:13,Larangan membunuh,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+EXO 21,Taurat,EXO 21:2,Ketentuan tahun ketujuh bagi hamba Ibrani,bebas,PSA 126:1,"Bedakan pembebasan hukum, berakhirnya tawanan, dan pemulihan komunitas."
+EXO 22,Taurat,EXO 22:22,Larangan menindas janda dan yatim,belas,MAT 5:44,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+EXO 23,Taurat,EXO 23:8,Suap merusak keputusan,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+EXO 24,Taurat,EXO 24:8,Darah dipakai dalam pengikatan perjanjian,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+EXO 25,Taurat,EXO 25:40,Pola perlengkapan ditunjukkan di gunung,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+EXO 26,Taurat,EXO 26:33,Tabir memisahkan ruang kudus,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+EXO 27,Taurat,EXO 27:20,Minyak zaitun untuk pelita,tanaman,QS 16:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+EXO 28,Taurat,EXO 28:1,Harun dan anaknya dipilih menjadi imam,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+EXO 29,Taurat,EXO 29:44,Pengudusan kemah mezbah serta imam,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+EXO 30,Taurat,EXO 30:10,Pendamaian tahunan pada mezbah,ampun,PSA 51:1,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+EXO 31,Taurat,EXO 31:3,Roh Allah dikaitkan dengan keterampilan,jiwa,MAT 10:28,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+EXO 32,Taurat,EXO 32:4,Harun membuat bentuk anak lembu,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+EXO 33,Taurat,EXO 33:18,Musa meminta diperlihatkan kemuliaan,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+EXO 34,Taurat,EXO 34:28,Empat puluh hari di gunung dan loh perjanjian,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+EXO 35,Taurat,EXO 35:35,Keterampilan mengukir dan menenun,kerja,MAT 10:10,"Bedakan pekerjaan, keahlian, hak atas pemberian dan sumber nafkah."
+EXO 36,Taurat,EXO 36:8,Pengerjaan tirai kemah,kerja,MAT 10:10,"Bedakan pekerjaan, keahlian, hak atas pemberian dan sumber nafkah."
+EXO 37,Taurat,EXO 37:1,Bezaleel membuat tabut,kerja,MAT 10:10,"Bedakan pekerjaan, keahlian, hak atas pemberian dan sumber nafkah."
+EXO 38,Taurat,EXO 38:8,Bejana tembaga dibuat dari cermin,kerja,MAT 10:10,"Bedakan pekerjaan, keahlian, hak atas pemberian dan sumber nafkah."
+EXO 39,Taurat,EXO 39:43,Musa memeriksa dan memberkati hasil pekerjaan,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+EXO 40,Taurat,EXO 40:34,Awan menutup kemah,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+LEV 1,Taurat,LEV 1:3,Syarat ternak untuk persembahan bakaran,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+LEV 2,Taurat,LEV 2:1,Tepung dan minyak untuk persembahan,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+LEV 3,Taurat,LEV 3:17,Larangan mengonsumsi lemak dan darah,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+LEV 4,Taurat,LEV 4:20,Imam mengadakan pendamaian bagi umat,ampun,PSA 51:1,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+LEV 5,Taurat,LEV 5:5,Perintah mengakui kesalahan tertentu,ampun,PSA 51:1,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+LEV 6,Taurat,LEV 6:13,Api mezbah dijaga tetap menyala,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+LEV 7,Taurat,LEV 7:26,Larangan mengonsumsi darah burung dan hewan,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+LEV 8,Taurat,LEV 8:12,Pengurapan Harun,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+LEV 9,Taurat,LEV 9:24,Api menghabiskan persembahan,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+LEV 10,Taurat,LEV 10:2,Kematian akibat api dalam kisah putra Harun,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+LEV 11,Taurat,LEV 11:7,Babi dinyatakan tidak tahir dalam aturan pangan,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+LEV 12,Taurat,LEV 12:2,Ketentuan setelah melahirkan anak laki-laki,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+LEV 13,Taurat,LEV 13:3,Pemeriksaan kulit oleh imam,aturan,MAT 15:11,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+LEV 14,Taurat,LEV 14:7,Percikan dan pernyataan tahir,aturan,MAT 15:11,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+LEV 15,Taurat,LEV 15:31,Kenajisan dan tempat kudus dibedakan,aturan,MAT 15:11,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+LEV 16,Taurat,LEV 16:21,Harun menyatakan kesalahan umat atas kambing hidup,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+LEV 17,Taurat,LEV 17:11,Nyawa tubuh dikaitkan dengan darah,jiwa,MAT 10:28,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+LEV 18,Taurat,LEV 18:5,Ketaatan terhadap ketetapan dikaitkan dengan hidup,aturan,MAT 15:11,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+LEV 19,Taurat,LEV 19:18,Larangan membalas dendam dan perintah mengasihi sesama,belas,MAT 5:44,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+LEV 20,Taurat,LEV 20:26,Pemisahan umat untuk kekudusan,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+LEV 21,Taurat,LEV 21:1,Ketentuan imam berkaitan dengan kematian,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+LEV 22,Taurat,LEV 22:32,Larangan menajiskan nama kudus,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+LEV 23,Taurat,LEV 23:22,Sisa panen bagi orang miskin dan pendatang,belas,MAT 5:44,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+LEV 24,Taurat,LEV 24:22,Satu ketentuan bagi pendatang dan penduduk,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+LEV 25,Taurat,LEV 25:10,Pembebasan pada tahun kelima puluh,bebas,PSA 126:1,"Bedakan pembebasan hukum, berakhirnya tawanan, dan pemulihan komunitas."
+LEV 26,Taurat,LEV 26:12,Penyertaan Allah di tengah umat,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+LEV 27,Taurat,LEV 27:30,Persepuluhan hasil tanah dan buah pohon,tanaman,QS 16:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+NUM 1,Taurat,NUM 1:46,Jumlah peserta pendataan awal,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+NUM 2,Taurat,NUM 2:2,Perkemahan menurut panji keluarga,jalan,PSA 142:3,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+NUM 3,Taurat,NUM 3:12,Orang Lewi sebagai pengganti anak sulung,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+NUM 4,Taurat,NUM 4:15,Ketentuan membawa benda kudus,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+NUM 5,Taurat,NUM 5:6,Pelanggaran terhadap sesama dikaitkan dengan kesalahan,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+NUM 6,Taurat,NUM 6:24,Permohonan berkat dan perlindungan,doa,PSA 5:2,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+NUM 7,Taurat,NUM 7:89,Musa mendengar suara dari atas tutup tabut,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+NUM 8,Taurat,NUM 8:2,Harun diberi petunjuk menyalakan pelita,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+NUM 9,Taurat,NUM 9:17,Awan menandai waktu berangkat,jalan,PSA 142:3,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+NUM 10,Taurat,NUM 10:2,Dua nafiri untuk menghimpun umat di dunia,kumpul,QS 64:9,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+NUM 11,Taurat,NUM 11:31,Angin membawa burung puyuh,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+NUM 12,Taurat,NUM 12:10,Miryam terkena penyakit kulit,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+NUM 13,Taurat,NUM 13:23,Pengintai membawa buah anggur,tanaman,QS 16:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+NUM 14,Taurat,NUM 14:34,Hari pengintaian dihubungkan dengan tahun pengembaraan,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+NUM 15,Taurat,NUM 15:39,Jumbai sebagai pengingat perintah,aturan,MAT 15:11,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+NUM 16,Taurat,NUM 16:32,Bumi menelan keluarga dan pengikut Korah,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+NUM 17,Taurat,NUM 17:8,Tongkat Harun berbunga dan berbuah,harun,QS 20:90,"Hubungan saudara, tugas imam dan peran dalam peristiwa harus diuji terpisah per sumber."
+NUM 18,Taurat,NUM 18:21,Persepuluhan bagi pelayanan Lewi,kerja,MAT 10:10,"Bedakan pekerjaan, keahlian, hak atas pemberian dan sumber nafkah."
+NUM 19,Taurat,NUM 19:2,Ketentuan lembu betina merah,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+NUM 20,Taurat,NUM 20:12,Musa dan Harun tidak akan membawa umat memasuki negeri,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+NUM 21,Taurat,NUM 21:9,Musa membuat ular tembaga,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+NUM 22,Taurat,NUM 22:28,Keledai berbicara kepada Bileam,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+NUM 23,Taurat,NUM 23:19,Allah dibedakan dari manusia yang berdusta,tuhan,QS 112:1,Pertahankan rumusan pengakuan tiap teks dan jangan memasukkan Allah dalam register makhluk.
+NUM 24,Taurat,NUM 24:17,Bintang dan tongkat kerajaan dalam nubuat,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+NUM 25,Taurat,NUM 25:8,Tindakan Pinehas dan berhentinya tulah,perang,PSA 74:7,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+NUM 26,Taurat,NUM 26:65,Pengecualian bagi Kaleb dan Yosua,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+NUM 27,Taurat,NUM 27:18,Musa diperintahkan memilih Yosua,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+NUM 28,Taurat,NUM 28:2,Waktu persembahan ditetapkan,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+NUM 29,Taurat,NUM 29:1,Pertemuan ibadah pada bulan ketujuh,kumpul,QS 64:9,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+NUM 30,Taurat,NUM 30:2,Kewajiban memenuhi nazar,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+NUM 31,Taurat,NUM 31:16,Nasihat Bileam dikaitkan dengan pelanggaran,godaan,MAT 4:1,"Bedakan penggoda, penerima godaan dan tindakan yang mengikutinya. Nama tokoh tidak diwariskan berdasarkan peran."
+NUM 32,Taurat,NUM 32:5,Permintaan tanah di seberang Yordan,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+NUM 33,Taurat,NUM 33:2,Musa mencatat tahap perjalanan,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+NUM 34,Taurat,NUM 34:7,Penetapan batas utara,jalan,PSA 142:3,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+NUM 35,Taurat,NUM 35:2,Kota untuk orang Lewi,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+NUM 36,Taurat,NUM 36:6,Pernikahan putri Zelafehad dan warisan suku,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+DEU 1,Taurat,DEU 1:17,Hakim harus mendengar perkara tanpa memihak,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+DEU 2,Taurat,DEU 2:7,Penyertaan selama perjalanan padang gurun,lindung,PSA 46:1,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+DEU 3,Taurat,DEU 3:27,Musa boleh memandang tetapi tidak menyeberang,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+DEU 4,Taurat,DEU 4:2,Larangan menambah dan mengurangi perintah,kitab,PSA 19:7,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+DEU 5,Taurat,DEU 5:16,Perintah menghormati ayah dan ibu,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+DEU 6,Taurat,DEU 6:4,Israel diperintahkan mendengar pengakuan keesaan,tuhan,QS 112:1,Pertahankan rumusan pengakuan tiap teks dan jangan memasukkan Allah dalam register makhluk.
+DEU 7,Taurat,DEU 7:9,Kesetiaan pada perjanjian,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+DEU 8,Taurat,DEU 8:3,Manna dan pelajaran bahwa manusia tidak hanya hidup dari roti,pangan,MAT 4:4,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+DEU 9,Taurat,DEU 9:17,Musa memecahkan kedua loh,musa,QS 26:63,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+DEU 10,Taurat,DEU 10:18,Hak yatim janda serta pendatang,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+DEU 11,Taurat,DEU 11:14,Hujan dan hasil panen,tanaman,QS 16:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+DEU 12,Taurat,DEU 12:23,Larangan memakan darah terkait kehidupan,jiwa,MAT 10:28,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+DEU 13,Taurat,DEU 13:3,Peringatan agar tidak mengikuti pengajak kepada sembahan lain,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+DEU 14,Taurat,DEU 14:1,Larangan melukai diri dalam perkabungan,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+DEU 15,Taurat,DEU 15:11,Tangan terbuka bagi sesama yang kekurangan,belas,MAT 5:44,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+DEU 16,Taurat,DEU 16:20,Perintah mengejar keadilan,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+DEU 17,Taurat,DEU 17:18,Raja membuat salinan hukum,kitab,PSA 19:7,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+DEU 18,Taurat,DEU 18:18,Janji seorang nabi tanpa nama pribadi di ayat ini,rasul,QS 33:40,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+DEU 19,Taurat,DEU 19:15,Satu saksi tidak cukup bagi perkara hukum,saksi,QS 41:20,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+DEU 20,Taurat,DEU 20:19,Perlindungan pohon pangan saat pengepungan,tanaman,QS 16:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+DEU 21,Taurat,DEU 21:23,Penguburan sebelum malam dalam kasus khusus,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+DEU 22,Taurat,DEU 22:6,Perlakuan terhadap induk burung di sarang,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+DEU 23,Taurat,DEU 23:15,Larangan mengembalikan hamba yang melarikan diri,bebas,PSA 126:1,"Bedakan pembebasan hukum, berakhirnya tawanan, dan pemulihan komunitas."
+DEU 24,Taurat,DEU 24:17,Hak pendatang dan yatim dilindungi,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+DEU 25,Taurat,DEU 25:4,Larangan memberangus lembu yang mengirik,hewan,QS 6:38,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+DEU 26,Taurat,DEU 26:5,Pengakuan asal keluarga yang pergi ke Mesir,keluarga,MRK 3:35,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+DEU 27,Taurat,DEU 27:19,Kecaman terhadap pemutarbalikan hak kelompok rentan,adil,QS 21:47,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+DEU 28,Taurat,DEU 28:2,Berkat dikaitkan dengan ketaatan,janji,PSA 132:3,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+DEU 29,Taurat,DEU 29:29,Perkara tersembunyi dibedakan dari yang dinyatakan,batas,QS 23:100,Pisahkan pernyataan eksplisit dari yang tidak dijelaskan. Ketiadaan rincian tidak membuktikan kesamaan tempat.
+DEU 30,Taurat,DEU 30:19,Langit dan bumi dipanggil sebagai saksi pilihan hidup,saksi,QS 41:20,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+DEU 31,Taurat,DEU 31:8,Jaminan penyertaan dan perintah tidak takut,lindung,PSA 46:1,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+DEU 32,Taurat,DEU 32:39,Kuasa mematikan dan menghidupkan,kuasa,JHN 18:36,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+DEU 33,Taurat,DEU 33:4,Hukum Musa sebagai warisan umat,kitab,PSA 19:7,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+DEU 34,Taurat,DEU 34:5,Musa wafat di Moab,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+MAT 1,Injil,MAT 1:21,Perintah memberi nama Jesus dan tugas penyelamatan,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+MAT 2,Injil,MAT 2:11,Para pengunjung membawa persembahan,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+MAT 3,Injil,MAT 3:16,Pembaptisan Jesus dan turunnya Roh,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+MAT 4,Injil,MAT 4:4,Jawaban terhadap godaan tentang roti,pangan,EXO 16:15,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+MAT 5,Injil,MAT 5:44,Perintah mengasihi musuh,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+MAT 6,Injil,MAT 6:26,Burung sebagai contoh pemeliharaan,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+MAT 7,Injil,MAT 7:12,Perlakuan yang dikehendaki dari sesama,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+MAT 8,Injil,MAT 8:27,Para saksi heran atas angin dan laut yang patuh,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+MAT 9,Injil,MAT 9:25,Anak perempuan bangun setelah tangannya dipegang,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+MAT 10,Injil,MAT 10:28,Kemampuan membunuh tubuh dibedakan dari jiwa,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+MAT 11,Injil,MAT 11:11,Penilaian terhadap Yohanes Pembaptis,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+MAT 12,Injil,MAT 12:40,Tanda Yunus dan perbandingan tiga hari,yunus,QS 10:98,"Bedakan pengalaman Yunus, respons kaumnya dan penggunaan kisah sebagai perbandingan."
+MAT 13,Injil,MAT 13:49,Pemisahan oleh malaikat pada akhir zaman,malaikat,QS 35:1,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+MAT 14,Injil,MAT 14:10,Yohanes dipenggal di penjara,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+MAT 15,Injil,MAT 15:11,Yang keluar dari mulut dikaitkan dengan kenajisan,aturan,NUM 15:39,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+MAT 16,Injil,MAT 16:27,Pembalasan menurut perbuatan disertai malaikat,balasan,NUM 14:34,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+MAT 17,Injil,MAT 17:3,Musa dan Elia berbicara dengan Jesus,musa,EXO 3:4,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+MAT 18,Injil,MAT 18:10,Peringatan tentang anak kecil dan malaikat mereka,malaikat,QS 35:1,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+MAT 19,Injil,MAT 19:14,Anak-anak tidak boleh dihalangi datang,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+MAT 20,Injil,MAT 20:28,Pelayanan dan penyerahan nyawa,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+MAT 21,Injil,MAT 21:9,Seruan orang banyak saat memasuki kota,ibadah,PSA 100:2,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+MAT 22,Injil,MAT 22:30,Perkawinan dan keadaan sesudah kebangkitan,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+MAT 23,Injil,MAT 23:37,Yerusalem ditegur karena perlakuan terhadap para nabi,aniaya,PSA 10:2,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+MAT 24,Injil,MAT 24:31,Malaikat menghimpun orang pilihan,kumpul,NUM 10:2,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+MAT 25,Injil,MAT 25:46,Hukuman kekal dan kehidupan kekal,balasan,NUM 14:34,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+MAT 26,Injil,MAT 26:39,Permohonan dan penyerahan kehendak,doa,PSA 5:2,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+MAT 27,Injil,MAT 27:50,Matius menuturkan wafat Jesus,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+MAT 28,Injil,MAT 28:6,Pernyataan kebangkitan di makam,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+MRK 1,Injil,MRK 1:11,Suara dari langit saat pembaptisan,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+MRK 2,Injil,MRK 2:5,Pengampunan dinyatakan kepada orang lumpuh,ampun,PSA 51:1,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+MRK 3,Injil,MRK 3:35,Hubungan keluarga sebagai gambaran ketaatan,keluarga,GEN 25:26,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+MRK 4,Injil,MRK 4:39,Angin dan laut menjadi tenang,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+MRK 5,Injil,MRK 5:41,Anak perempuan diperintah bangun,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+MRK 6,Injil,MRK 6:27,Perintah eksekusi Yohanes,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+MRK 7,Injil,MRK 7:15,Kenajisan dikaitkan dengan yang keluar dari manusia,aturan,NUM 15:39,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+MRK 8,Injil,MRK 8:36,Perolehan dunia dibandingkan dengan kehilangan jiwa,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+MRK 9,Injil,MRK 9:4,Elia dan Musa tampil bersama,musa,EXO 3:4,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+MRK 10,Injil,MRK 10:14,Anak-anak diizinkan datang,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+MRK 11,Injil,MRK 11:24,Permohonan dikaitkan dengan kepercayaan,doa,PSA 5:2,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+MRK 12,Injil,MRK 12:25,Keadaan perkawinan setelah bangkit,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+MRK 13,Injil,MRK 13:27,Pengumpulan orang pilihan oleh malaikat,kumpul,NUM 10:2,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+MRK 14,Injil,MRK 14:36,Penyerahan kehendak dalam doa,doa,PSA 5:2,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+MRK 15,Injil,MRK 15:37,Markus menuturkan wafat Jesus,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+MRK 16,Injil,MRK 16:6,Pengumuman kebangkitan Jesus,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+LUK 1,Injil,LUK 1:13,Malaikat menyampaikan kabar anak kepada Zakharia,malaikat,QS 35:1,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+LUK 2,Injil,LUK 2:7,Kelahiran dan pembaringan anak sulung,keluarga,GEN 25:26,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+LUK 3,Injil,LUK 3:22,Roh turun dalam rupa seperti merpati,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+LUK 4,Injil,LUK 4:27,Elisa dan penyembuhan Naaman,rasul,DEU 18:18,Pembedaan tugas dan nama mencegah identifikasi utusan yang tidak disebut namanya.
+LUK 5,Injil,LUK 5:10,Yohanes anak Zebedeus dibedakan dari Pembaptis,identitas,GEN 35:10,Nama sama bukan bukti satu orang. Pakai nasab atau hubungan nama yang eksplisit.
+LUK 6,Injil,LUK 6:31,Perintah memperlakukan orang lain sebagaimana diri ingin diperlakukan,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+LUK 7,Injil,LUK 7:14,Perintah bangun kepada pemuda yang diusung,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+LUK 8,Injil,LUK 8:55,Kembalinya roh dan bangunnya anak,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+LUK 9,Injil,LUK 9:30,Musa serta Elia berbicara dengan Jesus,musa,EXO 3:4,"Nama Musa dapat berulang dalam episode berbeda. Cocokkan tempat, lawan bicara dan tindakan sebelum menyatukan episode."
+LUK 10,Injil,LUK 10:33,Orang Samaria tergerak oleh belas kasih,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+LUK 11,Injil,LUK 11:32,Penduduk Niniwe dalam pembicaraan tentang penghakiman,akhir,QS 31:34,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+LUK 12,Injil,LUK 12:20,Nyawa diminta kembali dalam perumpamaan orang kaya,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+LUK 13,Injil,LUK 13:29,Kedatangan dari empat penjuru dalam gambaran kerajaan,kumpul,NUM 10:2,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+LUK 14,Injil,LUK 14:14,Balasan pada kebangkitan orang benar,balasan,NUM 14:34,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+LUK 15,Injil,LUK 15:7,Sukacita atas pertobatan,ampun,PSA 51:1,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+LUK 16,Injil,LUK 16:23,Kisah orang kaya yang melihat Abraham dari jauh,batas,DEU 29:29,Pisahkan pernyataan eksplisit dari yang tidak dijelaskan. Ketiadaan rincian tidak membuktikan kesamaan tempat.
+LUK 17,Injil,LUK 17:28,Masa Lot dipakai sebagai perbandingan,akhir,QS 31:34,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+LUK 18,Injil,LUK 18:14,Kerendahan hati dibedakan dari meninggikan diri,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+LUK 19,Injil,LUK 19:10,Pencarian dan penyelamatan yang hilang,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+LUK 20,Injil,LUK 20:36,Tidak mati lagi dalam uraian kebangkitan,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+LUK 21,Injil,LUK 21:27,Kedatangan Anak Manusia dalam awan,akhir,QS 31:34,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+LUK 22,Injil,LUK 22:42,Penyerahan kehendak dalam doa,doa,PSA 5:2,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+LUK 23,Injil,LUK 23:43,Janji firdaus kepada orang yang berbicara dengan Jesus,balasan,NUM 14:34,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+LUK 24,Injil,LUK 24:6,Pernyataan kebangkitan,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+JHN 1,Injil,JHN 1:14,Firman menjadi daging dalam prolog Yohanes,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+JHN 2,Injil,JHN 2:11,Tanda di Kana,tanda,EXO 8:19,"Periksa pelaku, saksi dan fungsi tanda. Kesamaan istilah tidak berarti kejadian yang sama."
+JHN 3,Injil,JHN 3:16,Iman dikaitkan dengan kehidupan kekal,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+JHN 4,Injil,JHN 4:14,Air dipakai sebagai gambaran hidup kekal,air,EXO 17:6,Bedakan air untuk kebutuhan tubuh dari air sebagai gambaran kehidupan.
+JHN 5,Injil,JHN 5:29,Kebangkitan hidup dan penghakiman,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+JHN 6,Injil,JHN 6:40,Janji dibangkitkan pada hari terakhir,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+JHN 7,Injil,JHN 7:38,Air hidup dalam gambaran iman,air,EXO 17:6,Bedakan air untuk kebutuhan tubuh dari air sebagai gambaran kehidupan.
+JHN 8,Injil,JHN 8:12,Cahaya sebagai gambaran peran Jesus,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+JHN 9,Injil,JHN 9:3,Kebutaan tidak dipersalahkan kepada dosa orang itu atau orang tuanya,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+JHN 10,Injil,JHN 10:11,Gembala dan domba sebagai gambaran pengorbanan,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+JHN 11,Injil,JHN 11:25,Jesus berbicara mengenai kebangkitan dan hidup,bangkit,QS 39:68,Bedakan subjek tunggal dari kebangkitan umum. Rincian tiupan dan waktu tetap milik sumber yang menyatakannya.
+JHN 12,Injil,JHN 12:48,Perkataan sebagai dasar penghakiman hari terakhir,akhir,QS 31:34,"Pisahkan tanda, waktu, dan dasar penghakiman. Urutan rinci tidak disimpulkan dari satu rujukan."
+JHN 13,Injil,JHN 13:34,Perintah saling mengasihi,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+JHN 14,Injil,JHN 14:2,Tempat tinggal dalam rumah Bapa,harap,PSA 39:7,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+JHN 15,Injil,JHN 15:12,Perintah mengasihi dengan mengikuti teladan,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+JHN 16,Injil,JHN 16:33,Damai di tengah kesusahan,damai,PSA 72:3,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+JHN 17,Injil,JHN 17:3,Hidup kekal dikaitkan dengan pengenalan akan Allah dan utusan,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+JHN 18,Injil,JHN 18:36,Kerajaan dibedakan dari kekuasaan dunia,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+JHN 19,Injil,JHN 19:18,Yohanes menuturkan penyaliban,isa,QS 19:30,"Perlakukan gelar, ucapan langsung dan uraian narator menurut sumbernya. Jangan ratakan perbedaan kristologi."
+JHN 20,Injil,JHN 20:29,Percaya tanpa melihat,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+JHN 21,Injil,JHN 21:17,Perintah menggembalakan domba dalam dialog dengan Petrus,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+PSA 1,Zabur,PSA 1:1,Penolakan nasihat orang fasik,amal,QS 99:7,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+PSA 2,Zabur,PSA 2:3,Pemberontak menyerukan pemutusan ikatan,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 3,Zabur,PSA 3:5,Pemazmur bangun dari tidur karena ditopang Tuhan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 4,Zabur,PSA 4:7,Sukacita batin dibandingkan dengan kelimpahan panen,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 5,Zabur,PSA 5:2,Seruan kepada Raja dan Allah,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 6,Zabur,PSA 6:1,Permohonan agar tidak ditegur dalam murka,ampun,LEV 4:20,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+PSA 7,Zabur,PSA 7:3,Pemazmur mempertanyakan kesalahannya sendiri,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 8,Zabur,PSA 8:5,Kedudukan manusia dan kehormatan dalam ciptaan,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+PSA 9,Zabur,PSA 9:7,Takhta disiapkan untuk penghakiman,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 10,Zabur,PSA 10:2,Orang miskin dikejar karena kesombongan,aniaya,EXO 22:22,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+PSA 11,Zabur,PSA 11:1,Pemazmur berlindung walau disuruh lari seperti burung,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+PSA 12,Zabur,PSA 12:3,Kecaman atas bibir penyanjung dan lidah sombong,bahasa,MAT 12:36,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+PSA 13,Zabur,PSA 13:5,Kepercayaan pada belas kasih,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+PSA 14,Zabur,PSA 14:7,Harapan pemulihan Israel dari Sion,harap,QS 94:5,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+PSA 15,Zabur,PSA 15:2,Perilaku benar dan kejujuran hati,amal,QS 99:7,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+PSA 16,Zabur,PSA 16:1,Permohonan pemeliharaan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 17,Zabur,PSA 17:3,Hati diuji pada malam hari,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+PSA 18,Zabur,PSA 18:5,Jerat maut sebagai gambaran bahaya,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+PSA 19,Zabur,PSA 19:7,Hukum Tuhan digambarkan memulihkan jiwa,kitab,DEU 4:2,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+PSA 20,Zabur,PSA 20:2,Permohonan pertolongan dari tempat kudus,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 21,Zabur,PSA 21:1,Raja bergembira atas kekuatan Tuhan,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 22,Zabur,PSA 22:3,Kekudusan Tuhan dalam pujian Israel,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 23,Zabur,PSA 23:5,Meja disediakan di hadapan lawan,pangan,EXO 16:15,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+PSA 24,Zabur,PSA 24:7,Pintu diseru terbuka bagi Raja kemuliaan,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 25,Zabur,PSA 25:2,Permohonan agar kepercayaan tidak dipermalukan,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+PSA 26,Zabur,PSA 26:1,Permohonan pengadilan atas ketulusan,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 27,Zabur,PSA 27:3,Keteguhan hati sekalipun dikepung,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+PSA 28,Zabur,PSA 28:5,Akibat mengabaikan karya Tuhan,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+PSA 29,Zabur,PSA 29:7,Suara Tuhan dan nyala api dalam puisi,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 30,Zabur,PSA 30:2,Pemazmur mengenang seruan dan kesembuhan,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 31,Zabur,PSA 31:1,Perlindungan dalam kebenaran,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 32,Zabur,PSA 32:3,Dampak berdiam mengenai pelanggaran,ampun,LEV 4:20,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+PSA 33,Zabur,PSA 33:5,Keadilan dan kebaikan Tuhan,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 34,Zabur,PSA 34:7,Malaikat melindungi orang yang takut akan Tuhan,malaikat,QS 35:1,Periksa tugas spesifik malaikat dan pihak penerima. Jangan menyamakan identitas atau tanggung jawab hanya karena jenis sama.
+PSA 35,Zabur,PSA 35:2,Perisai sebagai gambaran bantuan,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 36,Zabur,PSA 36:1,Ketiadaan takut akan Allah pada orang fasik,amal,QS 99:7,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+PSA 37,Zabur,PSA 37:3,Percaya dan berbuat baik,amal,QS 99:7,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+PSA 38,Zabur,PSA 38:5,Luka dikaitkan dengan kebodohan diri,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+PSA 39,Zabur,PSA 39:7,Harapan ditempatkan pada Tuhan,harap,QS 94:5,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+PSA 40,Zabur,PSA 40:2,Gambaran pertolongan keluar dari lubang,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 41,Zabur,PSA 41:1,Perhatian kepada yang miskin dipuji,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+PSA 42,Zabur,PSA 42:3,Air mata sebagai makanan siang dan malam,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+PSA 43,Zabur,PSA 43:5,Jiwa yang tertekan diajak berharap,harap,QS 94:5,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+PSA 44,Zabur,PSA 44:7,Penyelamatan dari musuh dikenang,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 45,Zabur,PSA 45:2,Keindahan tutur dalam pujian kepada raja,bahasa,MAT 12:36,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+PSA 46,Zabur,PSA 46:1,Allah disebut tempat perlindungan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 47,Zabur,PSA 47:3,Penundukan bangsa-bangsa,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 48,Zabur,PSA 48:5,Reaksi gentar para raja dalam kisah Sion,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 49,Zabur,PSA 49:7,Keterbatasan manusia menebus nyawa saudaranya,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+PSA 50,Zabur,PSA 50:2,Allah bersinar dari Sion,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 51,Zabur,PSA 51:1,Permohonan penghapusan pelanggaran,ampun,LEV 4:20,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+PSA 52,Zabur,PSA 52:3,Kebohongan dipilih daripada kebenaran,bahasa,MAT 12:36,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+PSA 53,Zabur,PSA 53:5,Ketakutan dan kekalahan para pengepung,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 54,Zabur,PSA 54:7,Pemazmur mengenang pelepasan dari kesesakan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 55,Zabur,PSA 55:2,Keluhan dalam permohonan agar didengar,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 56,Zabur,PSA 56:1,Permohonan belas kasih saat ditindas,aniaya,EXO 22:22,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+PSA 57,Zabur,PSA 57:3,Pertolongan dari langit diharapkan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 58,Zabur,PSA 58:5,Kiasan ular yang tidak mendengar pemikat,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+PSA 59,Zabur,PSA 59:7,Bibir digambarkan mengandung pedang,bahasa,MAT 12:36,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+PSA 60,Zabur,PSA 60:2,Permohonan pemulihan tanah yang terguncang,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 61,Zabur,PSA 61:1,Permohonan agar seruan diperhatikan,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 62,Zabur,PSA 62:3,Rencana mencelakai seseorang dipersoalkan,aniaya,EXO 22:22,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+PSA 63,Zabur,PSA 63:5,Jiwa yang puas digambarkan dengan makanan,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+PSA 64,Zabur,PSA 64:7,Anak panah sebagai gambaran balasan,balasan,MAT 25:46,Bedakan akibat historis yang terbatas waktu dari pernyataan tentang kehidupan atau hukuman kekal.
+PSA 65,Zabur,PSA 65:2,Semua manusia datang kepada pendengar doa,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 66,Zabur,PSA 66:1,Seluruh bumi diajak bersorak,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 67,Zabur,PSA 67:3,Bangsa-bangsa diajak memuji,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 68,Zabur,PSA 68:5,Allah menjadi pelindung yatim dan janda,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+PSA 69,Zabur,PSA 69:7,Pemazmur menanggung celaan,aniaya,EXO 22:22,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+PSA 70,Zabur,PSA 70:2,Permohonan menghadapi pemburu nyawa,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 71,Zabur,PSA 71:1,Kepercayaan agar tidak dipermalukan,iman,GEN 15:6,Bedakan objek kepercayaan dari tanggapan tokoh dan hasil yang dinyatakan.
+PSA 72,Zabur,PSA 72:3,Keadilan dikaitkan dengan perdamaian negeri,damai,JHN 16:33,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+PSA 73,Zabur,PSA 73:5,Pemazmur mengamati kemakmuran orang fasik,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+PSA 74,Zabur,PSA 74:7,Pembakaran tempat kudus,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 75,Zabur,PSA 75:2,Pernyataan tentang mengadili secara benar,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 76,Zabur,PSA 76:1,Nama Allah dikenal di Yehuda,tuhan,DEU 6:4,Pertahankan rumusan pengakuan tiap teks dan jangan memasukkan Allah dalam register makhluk.
+PSA 77,Zabur,PSA 77:3,Ingatan dan keluhan ketika roh lemah,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+PSA 78,Zabur,PSA 78:5,Pengajaran hukum lintas generasi,kitab,DEU 4:2,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+PSA 79,Zabur,PSA 79:7,Kehancuran tempat kediaman Yakub,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 80,Zabur,PSA 80:2,Permohonan pertolongan di hadapan suku-suku,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 81,Zabur,PSA 81:1,Seruan bernyanyi kepada Allah Yakub,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 82,Zabur,PSA 82:3,Pembelaan hak kaum lemah,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 83,Zabur,PSA 83:5,Persekutuan lawan dalam permufakatan,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 84,Zabur,PSA 84:7,Perjalanan menghadap Allah di Sion,jalan,EXO 13:21,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+PSA 85,Zabur,PSA 85:2,Pengampunan kesalahan umat dikenang,ampun,LEV 4:20,"Bedakan permohonan, tindakan ritual, pengakuan, dan pengampunan yang dinyatakan."
+PSA 86,Zabur,PSA 86:1,Orang yang membutuhkan memohon didengar,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 87,Zabur,PSA 87:3,Kemuliaan kota Allah,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 88,Zabur,PSA 88:5,Pemazmur mengibaratkan diri seperti penghuni kubur,maut,QS 3:185,"Bedakan kaidah umum kematian, peristiwa individu, aturan penguburan, dan bahasa puitis."
+PSA 89,Zabur,PSA 89:7,Rasa gentar dalam perkumpulan orang kudus,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 90,Zabur,PSA 90:2,Allah ada sebelum gunung dan bumi,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+PSA 91,Zabur,PSA 91:1,Naungan sebagai gambaran keamanan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 92,Zabur,PSA 92:3,Alat musik dalam pujian,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 93,Zabur,PSA 93:5,Keteguhan kesaksian Tuhan,kitab,DEU 4:2,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+PSA 94,Zabur,PSA 94:7,Klaim bahwa Tuhan tidak melihat adalah perkataan pelaku kejahatan,saksi,DEU 19:15,"Bedakan syarat kesaksian di pengadilan, saksi simbolis dan anggota tubuh dalam penghakiman."
+PSA 95,Zabur,PSA 95:2,Menghadap dengan ucapan syukur,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 96,Zabur,PSA 96:1,Seluruh bumi diajak menyanyikan lagu baru,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 97,Zabur,PSA 97:3,Api digambarkan mendahului Tuhan,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 98,Zabur,PSA 98:5,Pujian dengan kecapi,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 99,Zabur,PSA 99:7,Tiang awan dan ketaatan kepada ketetapan,aturan,NUM 15:39,Periksa siapa penerima aturan dan apa yang disebut najis. Jangan menerapkan satu ketentuan pada semua kelompok.
+PSA 100,Zabur,PSA 100:2,Pelayanan dengan sukacita,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 101,Zabur,PSA 101:1,Nyanyian tentang belas kasih dan keadilan,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 102,Zabur,PSA 102:3,Hari pemazmur diibaratkan lenyap seperti asap,ujian,QS 67:2,Keberadaan penderitaan tidak cukup untuk memutuskan kesalahan atau hukuman seseorang.
+PSA 103,Zabur,PSA 103:5,Pemenuhan kebutuhan dan kiasan peremajaan,pangan,EXO 16:15,"Bedakan pemberian makanan fisik, larangan pangan dan makanan sebagai perumpamaan."
+PSA 104,Zabur,PSA 104:7,Air surut mendengar teguran,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+PSA 105,Zabur,PSA 105:2,Nyanyian dan penuturan perbuatan ajaib,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 106,Zabur,PSA 106:1,Kasih yang bertahan menjadi alasan bersyukur,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 107,Zabur,PSA 107:3,Penghimpunan dari negeri-negeri dalam kisah pembebasan,kumpul,NUM 10:2,"Periksa peserta, lokasi, tujuan dan waktu. Pertemuan dunia tidak menjadi tahap akhirat hanya karena istilah serupa."
+PSA 108,Zabur,PSA 108:5,Permohonan agar kemuliaan Allah mengatasi bumi,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 109,Zabur,PSA 109:7,Permohonan penghukuman terhadap lawan,adil,DEU 1:17,"Bedakan hakim manusia, pemohon keadilan dan penghakiman akhir. Jangan pindahkan kewenangan antarpelaku."
+PSA 110,Zabur,PSA 110:2,Tongkat kekuasaan dari Sion,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 111,Zabur,PSA 111:1,Pujian di tengah jemaah,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 112,Zabur,PSA 112:3,Harta dan kebenaran orang yang takut akan Tuhan,amal,QS 99:7,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+PSA 113,Zabur,PSA 113:5,Pertanyaan mengenai siapa yang setara dengan Tuhan,tuhan,DEU 6:4,Pertahankan rumusan pengakuan tiap teks dan jangan memasukkan Allah dalam register makhluk.
+PSA 114,Zabur,PSA 114:7,Bumi diseru gemetar di hadapan Allah Yakub,kuasa,DEU 32:39,"Pisahkan kemampuan menghidupkan, kuasa politik, kiasan alam dan pernyataan tentang kerajaan."
+PSA 115,Zabur,PSA 115:2,Pertanyaan bangsa-bangsa tentang keberadaan Allah,bahasa,MAT 12:36,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+PSA 116,Zabur,PSA 116:1,Kasih pemazmur setelah doanya didengar,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 117,Zabur,PSA 117:2,Kasih dan kesetiaan Tuhan,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 118,Zabur,PSA 118:5,Seruan dalam kesesakan dijawab,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 119,Zabur,PSA 119:7,Belajar aturan yang benar untuk memuji dengan tulus,kitab,DEU 4:2,"Penyebutan hukum, kitab dan firman tidak otomatis menunjuk edisi atau naskah yang sama."
+PSA 120,Zabur,PSA 120:2,Permohonan dilepaskan dari lidah pendusta,bahasa,MAT 12:36,"Periksa penutur, isi perkataan, dan tanggung jawabnya. Ucapan yang dilaporkan bukan persetujuan narator."
+PSA 121,Zabur,PSA 121:1,Pertanyaan tentang asal pertolongan,harap,QS 94:5,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+PSA 122,Zabur,PSA 122:3,Yerusalem digambarkan sebagai kota yang rapat,jalan,EXO 13:21,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+PSA 123,Zabur,PSA 123:4,Keluhan menghadapi penghinaan,aniaya,EXO 22:22,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+PSA 124,Zabur,PSA 124:7,Burung lolos dari jerat sebagai kiasan,hewan,GEN 1:24,"Bedakan hewan individu, kelompok biologis, lambang dan benda tiruan. Pengumpulan bukan bukti vonis moral."
+PSA 125,Zabur,PSA 125:2,Gunung di sekitar Yerusalem sebagai kiasan perlindungan,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 126,Zabur,PSA 126:1,Pemulihan tawanan Sion seperti mimpi,bebas,LEV 25:10,"Bedakan pembebasan hukum, berakhirnya tawanan, dan pemulihan komunitas."
+PSA 127,Zabur,PSA 127:3,Anak-anak disebut pemberian Tuhan,keluarga,GEN 25:26,"Bedakan kelahiran biologis, hubungan hukum, kelompok keturunan, dan keluarga sebagai perumpamaan."
+PSA 128,Zabur,PSA 128:5,Doa bagi kesejahteraan Yerusalem,damai,JHN 16:33,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+PSA 129,Zabur,PSA 129:7,Kiasan hasil rumput yang tidak mencukupi penuai,tanaman,GEN 1:11,"Pisahkan spesies, hasil pertanian, tanaman tertentu dan gambaran taman. Satu nama tanaman tidak menentukan satu RID."
+PSA 130,Zabur,PSA 130:2,Permohonan agar suara didengar,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 131,Zabur,PSA 131:1,Penolakan sikap tinggi hati,amal,QS 99:7,Bedakan perbuatan yang diperintahkan dari keterangan bahwa hasil perbuatan akan terlihat.
+PSA 132,Zabur,PSA 132:3,Sumpah Daud untuk menunda masuk rumah,janji,NUM 30:2,Periksa pemberi janji dan pihak yang terikat. Nazar manusia tidak setara dengan janji yang diberikan kepadanya.
+PSA 133,Zabur,PSA 133:3,Embun sebagai gambaran berkat,damai,JHN 16:33,"Bedakan damai batin, pemulihan hubungan, keamanan negeri dan suasana waktu tertentu."
+PSA 134,Zabur,PSA 134:3,Berkat dimohon dari pencipta langit dan bumi,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+PSA 135,Zabur,PSA 135:2,Pelayan yang berdiri di rumah Tuhan,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 136,Zabur,PSA 136:1,Seruan bersyukur atas kebaikan,syukur,QS 100:6,Periksa apakah ayat memuji rasa syukur atau mengecam pengingkaran nikmat.
+PSA 137,Zabur,PSA 137:3,Penawan meminta nyanyian Sion,aniaya,EXO 22:22,Bedakan kesaksian penderitaan dan larangan menindas. Korban tidak diasumsikan sebagai pelaku.
+PSA 138,Zabur,PSA 138:5,Para raja bernyanyi tentang jalan Tuhan,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 139,Zabur,PSA 139:7,Pertanyaan retoris tentang kehadiran Roh,jiwa,LEV 17:11,"Nyawa, roh dan jiwa dalam terjemahan dapat memiliki fungsi berlainan. Jangan simpulkan identitas komponennya."
+PSA 140,Zabur,PSA 140:2,Rencana jahat dan pengumpulan untuk perang,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 141,Zabur,PSA 141:1,Seruan memohon pertolongan segera,doa,MAT 26:39,"Bedakan ucapan pemohon, kehendak yang dimohon dan jawaban yang benar-benar disebut."
+PSA 142,Zabur,PSA 142:3,Tuhan mengetahui jalan ketika semangat lemah,jalan,EXO 13:21,"Bedakan perjalanan geografis, tata perkemahan dan jalan sebagai kiasan kehidupan."
+PSA 143,Zabur,PSA 143:5,Mengingat dan merenungkan karya Tuhan,harap,QS 94:5,Bedakan harapan pribadi dari janji atau pernyataan umum mengenai pertolongan.
+PSA 144,Zabur,PSA 144:7,Permohonan pertolongan dari air dan tangan orang asing,lindung,QS 113:2,Bedakan doa perlindungan dari kejadian penyelamatan yang telah terjadi.
+PSA 145,Zabur,PSA 145:2,Janji memuji setiap hari,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 146,Zabur,PSA 146:1,Jiwa diajak memuji,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."
+PSA 147,Zabur,PSA 147:3,Pemulihan hati yang remuk,belas,DEU 15:11,Periksa penerima bantuan dan bentuk tindakan. Kesamaan nilai tidak menjadikan penerimanya orang yang sama.
+PSA 148,Zabur,PSA 148:5,Ciptaan dipanggil memuji penciptanya,cipta,GEN 2:7,"Periksa apakah subjeknya manusia, kelompok atau alam. Tahap pembentukan dan tujuan sosial tidak disatukan."
+PSA 149,Zabur,PSA 149:7,Pembalasan terhadap bangsa dalam nyanyian,perang,QS 8:17,"Periksa pelaku, penderita dan atribusi tindakan. Kisah konflik tidak otomatis menjadi perintah."
+PSA 150,Zabur,PSA 150:2,Pujian atas karya yang perkasa,ibadah,QS 51:56,"Periksa apakah teks membahas tujuan, tindakan, tempat atau alat. Aturan ritual tidak dipindahkan otomatis."

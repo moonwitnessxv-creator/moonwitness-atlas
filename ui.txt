@@ -1,9 +1,9 @@
-<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Moonwitness Atlas · RID 03</title>
+<!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Moonwitness Atlas · RID 04</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#132b33;font:16px/1.55 system-ui}header{background:radial-gradient(circle at 87% 12%,#183e4d 0 8%,#e8ff93 8.1% 8.4%,#123546 8.6% 12%,#ffffff1f 12.1% 12.3%,transparent 12.4%),#102931;color:white;padding:36px 6% 0}header>div,main{max-width:1150px;margin:auto}h1{font:clamp(35px,6vw,70px)/1.1 Georgia;letter-spacing:-2px;margin:20px 0}small{font:13px monospace;color:#c9fa76;letter-spacing:2px}nav{margin-top:28px;display:flex;flex-wrap:wrap;gap:4px}button,select,input{font:inherit;padding:10px 14px;border:1px solid #bed0ca;border-radius:7px;max-width:100%;color:#12343c;background:white}button,select{cursor:pointer}button:hover{background:#e1f5ca}nav button{color:white;background:transparent;border:0;border-radius:7px 7px 0 0}nav button.active,nav button:hover{background:#d8f789;color:#133339}main{width:89%;padding:22px 0 44px}h2{font:30px Georgia;margin:12px 0}h3{margin:8px 0}article,details{background:white;padding:18px 22px;margin:12px 0;border-radius:10px;border:1px solid #e3e4db}a,b{color:#006759}a{display:inline-block;margin-right:8px;text-underline-offset:3px}summary{cursor:pointer;font-weight:bold}label{display:inline-block;margin:5px 10px 5px 0;color:#38545b;max-width:100%}section{display:none}section.active{display:block}em{color:#4a6567;font-style:normal;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:12px}.grid article{margin:0}#pager{display:flex;align-items:center;gap:12px;margin:14px 0}.pill{display:inline-block;padding:2px 9px;background:#e8f2df;border-radius:4px;font-size:13px}#out>div{border-top:1px solid #d0d8cc;padding:9px 2px}p{margin:9px 0 16px}footer{margin-top:24px;color:#436367;font-size:14px}@media(max-width:560px){nav button{padding:8px;font-size:14px}header{padding-top:24px}label{width:100%}select,input{width:100%}article{padding:14px}}
 dialog{padding:0;width:min(920px,96vw);height:91vh;border:0;border-radius:12px;background:#f5f4eb;color:#132b33}dialog::backdrop{background:#102931bb}#bar{position:sticky;top:0;background:#d8f789;padding:10px;z-index:1}#bar button,#unit{padding:6px;width:auto;margin:2px}#verses{padding:10px 16px}#verses p[dir]{font:28px/2 serif}.marked{outline:3px solid #00745f;background:#e7faca}body:has(dialog[open]){overflow:hidden}
 </style>
-<header><div><small>RID / 03 &nbsp; • &nbsp; EMPAT KITAB</small><h1>Moonwitness Atlas</h1>18.328 alamat ayat &nbsp; / &nbsp; 25 tokoh &nbsp; / &nbsp; 46 perbandingan<nav></nav></div></header><main>
+<header><div><small>RID / 04 &nbsp; • &nbsp; EMPAT KITAB</small><h1>Moonwitness Atlas</h1>18.328 alamat ayat &nbsp; / &nbsp; 25 tokoh &nbsp; / &nbsp; 46 perbandingan<nav></nav></div></header><main>
 <section><h2>Riwayat Anbiya</h2><label>Tokoh<br><select id=pers></select></label>
 <p id=pc></p><div id=life class=grid></div><details><summary>Kecocokan nama dan kandidat</summary><div id=hits></div></details>
 <p>Rentang bacaan mencakup konteks. Tokoh dapat disebut secara tersirat atau hanya di sebagian ayat. Urutan mengikuti susunan editorial.</p></section>
@@ -11,7 +11,12 @@ dialog{padding:0;width:min(920px,96vw);height:91vh;border:0;border-radius:12px;b
 <section><h2>Jelajahi semua ayat</h2><label>Kelompok<br><select id=book></select></label><label>Kandidat tema<br><select id=topic></select></label><label>Status<br><select id=status></select></label><label>Alamat ayat<br><input id=search placeholder="QS 12:4 atau GEN 37"></label>
 <div id=pager><button id=prev>←</button><b id=num></b><button id=next>→</button></div><div id=out></div></section>
 <section><h2>Makhluk dan akhirat</h2><label>Jenis<br><select id=kind></select></label><p>Delapan tema belajar. Simulasi memisahkan subjek, tugas, konteks dan perumpamaan. Cakupan simulasi lebih kecil dari indeks kandidat. Tanpa rujukan berarti status masih terbuka.</p><div id=sim></div></section>
-<section><h2>Metode dan batas bukti</h2><article>Seluruh alamat Al-Qur’an, Kejadian–Ulangan, Mazmur dan empat Injil kanonik dipindai. Pencarian memakai teks Arab, bantuan terjemahan Indonesia dan Pickthall serta KJV. Penomoran KJV berbeda dari TB untuk beberapa mazmur. Pengelompokan ini tidak menetapkan kesetaraan naskah sekarang dengan wahyu asli.<p>Ringkasan merupakan catatan penyunting. Hanya ayat yang menjadi sumber kajian. Nama, padanan antarbahasa, rentang dan tag bisa memerlukan pemeriksaan manual. Kata seperti “hour”, “fire” dan “garden” bisa dipakai di luar konteks akhirat.</p>112 ayat unik terlibat dalam perbandingan. Ada 3.115 ayat tanpa sinyal otomatis. Ketidakhadiran suatu tag tidak meniadakan makna. 147 kelompok kemiripan redaksi tetap memiliki 497 alamat terpisah.</article><div id=notes></div></section>
+<section><h2>Audit makna per surah dan pasal</h2>
+<p>540 unit · 106.607 pasangan lintas kelompok · 98 catatan perbandingan dan batas bukti</p>
+<label>Qorpus<br><select id="semUnit"></select></label> <button id="sprev">←</button> <button id="snext">→</button>
+<div id="semPanel"></div>
+<details><summary>Bagaimana membacanya?</summary>Setiap unit memiliki satu fokus editorial. Bacalah konteks utuh melalui nomor ayat. Tiga usulan bacaan mengutamakan pasangan dengan catatan bukti, lalu kesamaan topik, lalu kedekatan redaksi dan pola kata dari semua ayat. Nilai kosinus dapat mendekati 1 untuk teks mirip. Angka ini tidak mengukur kebenaran atau membuktikan bahwa tokoh dan peristiwa sama. Dua unit yang memiliki catatan perbandingan belum tentu memiliki fokus utama yang sama. Periksa ayat yang ditautkan di catatan. Semua sumber adalah teks empat kelompok kitab.</details></section>
+<section><h2>Metode dan batas bukti</h2><article>Seluruh alamat Al-Qur’an, Kejadian–Ulangan, Mazmur dan empat Injil kanonik dipindai. Pencarian memakai teks Arab, bantuan terjemahan Indonesia dan Pickthall serta KJV. Penomoran KJV berbeda dari TB untuk beberapa mazmur. Pengelompokan ini tidak menetapkan kesetaraan naskah sekarang dengan wahyu asli.<p>Ringkasan merupakan catatan penyunting. Hanya ayat yang menjadi sumber kajian. Nama, padanan antarbahasa, rentang dan tag bisa memerlukan pemeriksaan manual. Kata seperti “hour”, “fire” dan “garden” bisa dipakai di luar konteks akhirat.</p>112 ayat unik terdapat pada 46 perbandingan awal. Tab Audit makna memuat 52 catatan tambahan. Ada 3.115 ayat tanpa sinyal otomatis. Ketidakhadiran suatu tag tidak meniadakan makna. 147 kelompok kemiripan redaksi tetap memiliki 497 alamat terpisah.</article><div id=notes></div></section>
 <footer>Pilih rujukan untuk membuka satu surah atau pasal utuh. Versi daring memerlukan internet. QS mengarah ke Quran.com dan alamat lain ke KJV. Gunakan teks ayat sebagai bukti. Penafsiran di situs tujuan tidak menjadi sumber indeks.</footer></main>
 <dialog id="reader" aria-labelledby="heading">
 <div id="bar"><button id="close">Tutup ×</button> <strong id="heading"></strong>
@@ -91,7 +96,7 @@ document.addEventListener('click',e=>{
  const a=e.target.closest('a[data-ref]')
  if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
  e.preventDefault();origin=a.dataset.ref
- anchors=a.closest('#parallel article')?[...a.closest('article').querySelectorAll('[data-ref]')].map(v=>v.dataset.ref):[origin]
+ anchors=a.closest('#parallel article, .proof')?[...a.closest('article').querySelectorAll('[data-ref]')].map(v=>v.dataset.ref):[origin]
  let [u,n]=origin.split(':');openUnit(u,+n)
 })
 el('start').onclick=()=>modal.scrollTop=0
@@ -101,7 +106,7 @@ el('unit').onchange=()=>openUnit(el('unit').value)
 el('back').onclick=()=>openUnit(units[el('unit').selectedIndex-1])
 el('forward').onclick=()=>openUnit(units[el('unit').selectedIndex+1])
 function buttons(j){document.querySelectorAll('section').forEach((s,i)=>s.classList.toggle('active',i==j));document.querySelectorAll('nav button').forEach((s,i)=>s.classList.toggle('active',i==j))}
-;['Riwayat','Lintas kitab','Indeks ayat','Akhirat','Metode'].forEach((n,i)=>{let a=document.createElement('button');a.textContent=n;a.onclick=()=>buttons(i);document.querySelector('nav').append(a)});buttons(0)
+;['Riwayat','Lintas kitab','Indeks ayat','Akhirat','Audit makna','Metode'].forEach((n,i)=>{let a=document.createElement('button');a.textContent=n;a.onclick=()=>buttons(i);document.querySelector('nav').append(a)});buttons(0)
 options('pers',names);options('relation',{all:'Semua',...rel});options('book',{all:'Semua',...books});options('topic',{all:'Semua',...Object.fromEntries(d.topics.map(t=>[t,t]))});options('status',{all:'Semua',...states});options('kind',kinds)
 function profile(){let i=el('pers').value,c=d.a.filter(a=>a[3].includes(i)),h=d.v.filter(a=>a[3].some(x=>x[0]==i));el('pc').textContent=i+'   /   '+c.length+' rentang bacaan   /   '+h.length+' alamat dengan kecocokan nama atau kandidat';el('life').innerHTML=c.map(([n,f,l])=>'<article><b>'+n+'</b><br>'+link(f)+(f==l?'':' sampai '+link(l))+'</article>').join('');el('hits').innerHTML=h.map(x=>link(x[0])+(x[3].some(t=>t[0]==i&&t[1]=='CHECK')?' (cek) ':'')).join(' ')}
 function parallel(){el('parallel').innerHTML=d.c.filter(x=>el('relation').value=='all'||x[1]==el('relation').value).map(([n,t,z,a])=>'<article><span class=pill>'+rel[t]+'</span><h3>'+n+'</h3><p>'+z+'</p>'+a.map(link).join(' ')+'</article>').join('')}
@@ -109,4 +114,27 @@ let page=0
 function index(){let a=d.v.filter(([k,w,t,p,s])=>(el('book').value=='all'||el('book').value==w)&&(el('topic').value=='all'||t.includes(el('topic').value))&&(el('status').value=='all'||el('status').value==s)&&k.startsWith(el('search').value.trim().toUpperCase()));el('num').textContent=a.length?(page*40+1)+'–'+Math.min(a.length,page*40+40)+' / '+a.length:'0';el('prev').disabled=!page;el('next').disabled=(page+1)*40>=a.length;el('out').innerHTML=a.slice(page*40,page*40+40).map(([k,w,t,p,s])=>'<div>'+link(k)+' <em>'+books[w]+' · '+states[s]+'</em> '+p.map(([i,a])=>'<b>'+names[i]+(a=='CHECK'?' (?)':'')+'</b>').join(', ')+' '+t.map(y=>'<span class=pill>'+y+'</span>').join(' ')+'</div>').join('')}
 function sim(){el('sim').innerHTML=d.s.filter(x=>x[2]==el('kind').value).map(([i,t,k,c,w,r,n])=>'<article><b>'+i+' · '+t+'</b> / '+capacity[c]+'<br>'+n+' '+link(r)+'</article>').join('')}
 el('notes').innerHTML=d.r.map(([k,t])=>'<article>'+link(k)+t+'</article>').join('');el('pers').onchange=profile;el('relation').onchange=parallel;el('kind').onchange=sim;for(let n of ['book','topic','status','search'])el(n).oninput=()=>{page=0;index()};el('prev').onclick=()=>{page--;index()};el('next').onclick=()=>{page++;index()};profile();parallel();index();sim()
+options('semUnit',Object.fromEntries(units.map(u=>[u,caption(u)])))
+function meaning(u){
+ el('semUnit').value=u
+ const [ref,topic,line,other,notes]=d.meaning[u], pos=units.indexOf(u)
+ el('sprev').disabled=pos===0;el('snext').disabled=pos===units.length-1
+ let panel='<article><span class=pill>'+topic+'</span><h3>'+line+'</h3>'+link(ref)+' · '+d.inventory[u]+' ayat dalam unit lengkap</article>'
+ const [contrast,caution]=d.lenses[u]
+ panel+='<article><b>Batas penafsiran · '+topic+'</b><p>'+caution+'</p>Bandingkan dengan '+link(contrast)+'<br><em>Acuan tematik ini tidak menyatakan identitas atau kesetaraan dua peristiwa.</em></article>'
+ panel+='<h3>Bandingkan dengan tiga kelompok lain</h3><div class=grid>'
+ for(const [group,v,lex,lat,ev,same] of other){
+   const [k,t,n]=d.meaning[v]
+   panel+='<article><b>'+books[group]+' · '+caption(v)+'</b><p>'+(ev?'Ada catatan lintas teks':same?'Topik sejenis · perlu konteks':'Kandidat otomatis · belum disimpulkan')+'</p>'+link(k)+n+'<p><em>Kosinus kata '+(lex/10000).toFixed(3)+' · laten '+(lat/10000).toFixed(3)+'</em></p><button data-unit="'+v+'">Lihat audit</button></article>'
+ }
+ panel+='</div><h3>Catatan terkait '+caption(u)+'</h3>'
+ if(!notes.length)panel+='<p>Belum ada catatan pasangan khusus. Jangan menyamakan kedua peristiwa berdasarkan skor.</p>'
+ for(const [type,n,refs] of notes)panel+='<article class="proof"><b>'+rel[type]+'</b><p>'+n+'</p>'+refs.map(link).join(' ')+'</article>'
+ el('semPanel').innerHTML=panel
+}
+el('semUnit').onchange=()=>meaning(el('semUnit').value)
+el('sprev').onclick=()=>meaning(units[el('semUnit').selectedIndex-1])
+el('snext').onclick=()=>meaning(units[el('semUnit').selectedIndex+1])
+el('semPanel').onclick=e=>{if(e.target.dataset.unit){meaning(e.target.dataset.unit);el('semUnit').scrollIntoView({block:'center'})}}
+meaning(units[0])
 </script></html>

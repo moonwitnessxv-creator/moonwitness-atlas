@@ -56,3 +56,33 @@ with sqlite3.connect(base/'reader.sqlite') as reader:
     assert reader.execute("select count(distinct id) from comparison_context").fetchone()[0]==46
     assert reader.execute("select count(distinct id) from arc_context").fetchone()[0]==241
     print('PASS • all 540 units, 18,328 verse digests and 6,236 translations')
+
+def validate_semantics(conn):
+    def expect(sql,n):
+        actual=conn.execute(sql).fetchone()[0]
+        if actual!=n:raise AssertionError((sql,actual,n))
+    expect('select count(*) from semantic_unit',540)
+    expect('select sum(verse_count) from semantic_unit',18328)
+    expect('select count(*) from focus_review',540)
+    expect('select count(*) from focus_review f join passage p on f.contrast_ref=p.ref where f.book=p.book',0)
+    expect('select count(*) from semantic_pair',106607)
+    expect('select count(*) from semantic_pair where a>=b',0)
+    expect('select count(*) from pair_report p join unit_coverage x on x.unit=p.unit_a join unit_coverage y on y.unit=p.unit_b where x.book=y.book',0)
+    expect('select count(*) from semantic_boundary',52)
+    expect('select count(*) from semantic_evidence',130)
+    expect('select count(*) from (select left_ref,right_ref from semantic_evidence group by 1,2 having count(*)>1)',0)
+    expect('select count(*) from (select unit_a from evidence_units union select unit_b from evidence_units)',125)
+    expect('select count(*) from cross_review',1620)
+    expect('select count(*) from cross_review c join unit_coverage x on c.unit=x.unit join unit_coverage y on c.candidate=y.unit where x.book=y.book or c.other_book<>y.book or c.same_topic<>(x.topic=y.topic)',0)
+    expect('select count(*) from topic_crosswalk',2122)
+    expect('select count(*) from unit_coverage u join qorpus q using(unit) where u.verse_count<>q.total',0)
+    expect('select count(*) from semantic_evidence where left_ref="MAT 1:16" and right_ref="QS 12:4"',1)
+    expect('select count(*) from semantic_evidence where left_ref="NUM 10:2" and right_ref="QS 39:68"',1)
+    expect('select count(*) from semantic_evidence where left_ref="GEN 22:2" and right_ref="QS 37:102"',1)
+
+with sqlite3.connect(base/'atlas.sqlite') as view:
+    validate_semantics(view)
+with sqlite3.connect(':memory:') as restored:
+    restored.executescript((base/'atlas.sql').read_text(encoding='utf8'))
+    validate_semantics(restored)
+print('PASS • all 540 focus notes, 106607 pairs, 1620 links and 130 unique evidence pairs')

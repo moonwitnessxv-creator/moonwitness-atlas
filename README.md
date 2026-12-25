@@ -2,6 +2,17 @@
 
 Indeks perbandingan empat kelompok teks untuk mempelajari 25 tokoh Anbiya, makhluk dan akhirat. RID menjadi kunci individu. Satu ayat dapat memiliki banyak tag, satu rentang dapat memuat banyak tokoh, dan kesamaan tema tidak menyatukan dua kejadian.
 
+## Versi 4 · Audit makna
+
+Buka **Audit makna** untuk memilih satu dari 540 surah atau pasal. Klik alamat untuk membaca unit lengkap. Setiap unit punya satu pernyataan fokus dengan alamat ayat, satu acuan dari kelompok lain dan batas penarikan kesimpulan. Catatan ini memilih satu pokok bahasan. Satu pasal bisa memuat banyak pokok lain.
+
+- [540 fokus dan batas pembacaan](data/focus_review.csv)
+- [130 pasangan alamat dengan catatan khusus](data/semantic_evidence.csv)
+- [Database siap pakai](data/atlas.sqlite.gz)
+- [Metode, pemeriksaan dan batas interpretasi](AUDIT.md)
+
+Pemindaian membandingkan 106.607 pasangan lintas kelompok unik. Sebanyak 98 catatan khusus mencakup 125 unit dan 198 ayat unik. Ada 1.620 jalur yang menyarankan satu pembanding dari tiap kelompok lain. Sebanyak 179 jalur sudah memiliki catatan pasangan, 1.015 hanya memiliki topik fokus yang sama, dan 426 mengandalkan kemiripan otomatis. Jangan menggunakan saran tersebut sebagai putusan kesetaraan. Pengulangan tema tetap dapat terjadi secara sah.
+
 ## Mulai
 
 Unduh ZIP repositori dan ekstrak. Buka `index.html` di peramban. Filter bekerja secara lokal. Tautan bacaan ayat membutuhkan internet.
@@ -9,13 +20,14 @@ Unduh ZIP repositori dan ekstrak. Buka `index.html` di peramban. Filter bekerja 
 Untuk membuat ulang SQLite, CSV dan halaman lokal, jalankan dari akar repo dengan Python 3.10 atau lebih baru.
 
 ```sh
+python -m pip install -r requirements.txt
 python build.py
 python verify.py
 ```
 
 Hasil ada di `dist/`. Proses pertama mengambil teks dari URL di `sources.csv`, memeriksa SHA-256 dan menyimpan bahan sementara di `.cache/`. Gunakan hanya bahan yang berhak Anda akses. Teks lengkap tidak didistribusikan di repo.
 
-## Cakupan versi 3
+## Cakupan indeks awal versi 3 yang dipertahankan
 
 | Kelompok | Ayat dipindai | Kandidat tema | Ayat dalam perbandingan |
 |---|---:|---:|---:|
