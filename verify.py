@@ -50,6 +50,8 @@ with sqlite3.connect(base/'reader.sqlite') as reader:
     assert not reader.execute('pragma foreign_key_check').fetchall()
     assert not reader.execute('select unit from full_context group by unit having min(verse)<>1 or max(verse)<>count(*)').fetchall()
     import hashlib
+    for key,end in {"EXO 17:16":"generation.","EXO 32:11":"hand?","EXO 32:29":"this day.","PSA 89:18":"our king.","PSA 118:23":"our eyes.","PSA 148:1":"the heights."}.items():
+        assert reader.execute("select body from local_text where ref=?",(key,)).fetchone()[0].endswith(end), key
     for body,digest in reader.execute('select body,digest from local_text join scan using(ref)'):
         assert hashlib.sha256(body.encode()).hexdigest()==digest
     assert reader.execute("select count(*) from local_text where translation_id is not null").fetchone()[0]==6236

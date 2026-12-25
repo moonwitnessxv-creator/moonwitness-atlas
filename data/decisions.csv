@@ -114,9 +114,9 @@ R112,QS 59:5,MRK 11:8,DISTINCT,Penebangan pohon kurma dan pemotongan ranting unt
 R113,QS 59:10,PSA 70:2,THEME,Permohonan bagi pendahulu dalam iman dan permohonan menghadapi pengejar berbeda sasaran.
 R114,QS 61:6,JHN 20:29,LIMIT,"Yohanes membahas iman dalam dialog dengan Tomas, bukan penamaan Ahmad."
 R115,QS 61:6,PSA 69:7,LIMIT,Pengalaman dicela tidak mengidentifikasi pemazmur dengan sosok utusan yang diberitakan Isa.
-R116,QS 62:2,PSA 90:2,DISTINCT,Pengutusan pengajar kepada suatu kaum dibedakan dari keberadaan Tuhan sebelum penciptaan bumi.
+R116,QS 62:8,PSA 90:12,THEME,Kematian yang dihindari tetap menjumpai manusia. Dalam Mazmur kesadaran akan singkatnya hidup mendorong doa agar bijak menghitung hari.
 R117,QS 65:12,EXO 21:2,DISTINCT,Angka tujuh dalam pembahasan langit tidak menentukan tahun pembebasan hamba.
-R118,QS 65:12,JHN 3:16,LIMIT,Kuasa atas ciptaan dan janji hidup kekal tidak menjadi uraian satu tahap penciptaan.
+R118,QS 65:11,JHN 3:16,THEME,"Kedua teks memuat janji hidup kekal. QS menyebut iman dan amal saleh serta masuk ke taman, sedangkan Yohanes menyebut percaya kepada Anak."
 R119,QS 68:48,NUM 14:34,DISTINCT,Nasihat bersabar melalui kisah penghuni ikan tidak berkaitan dengan lamanya hukuman pengembaraan.
 R120,QS 68:48,PSA 37:7,THEME,Seruan bersabar dapat dibandingkan dengan menanti Tuhan. Pemazmur tidak dinamai sebagai Yunus.
 R121,QS 69:19,EXO 24:7,DISTINCT,Kitab yang diterima individu pada hari akhir berbeda dari kitab perjanjian yang dibacakan di hadapan umat.
@@ -157,7 +157,7 @@ R155,QS 90:9,GEN 11:9,LIMIT,Lidah sebagai karunia dan kekacauan bahasa di Babel 
 R156,QS 90:9,PSA 12:3,LIMIT,Karunia kemampuan bicara tidak mengesahkan sanjungan dan kesombongan yang dikecam pemazmur.
 R157,QS 90:9,PSA 120:2,THEME,Alat bicara dibedakan dari penggunaan lidah untuk menipu.
 R158,QS 92:18,PSA 52:7,THEME,Harta dipakai untuk memberi atau diandalkan sebagai perlindungan. Penilaian terhadap penggunaannya berbeda.
-R159,QS 93:1,PSA 5:3,THEME,Waktu pagi hadir sebagai pembukaan sumpah dan waktu pemazmur mengarahkan doa.
+R159,QS 93:3,PSA 5:3,THEME,Pagi mengawali sumpah pada QS 93 ayat 1–2 yang disusul penegasan bahwa Tuhan tidak meninggalkan penerima pesan. Pemazmur berdoa pada pagi hari.
 R160,QS 94:5,EXO 21:2,LIMIT,Janji kemudahan tidak menetapkan masa enam tahun pelayanan sebagai batas semua kesulitan.
 R161,QS 95:2,EXO 19:23,THEME,Sinai disebut dalam sumpah dan dalam instruksi membatasi akses ke gunung. Tempat serupa tidak menyamakan tindakan.
 R162,QS 95:1,MRK 11:20,LIMIT,Buah tin dalam sumpah tidak diberi RID yang sama dengan pohon ara yang mengering di Markus.
@@ -183,7 +183,7 @@ R181,QS 108:2,PSA 122:1,THEME,Perintah beribadah dan ajakan menuju rumah Tuhan t
 R182,QS 109:6,PSA 99:7,DISTINCT,Pembedaan pengamalan agama bukan penjelasan perintah yang diberikan melalui tiang awan.
 R183,QS 110:1,PSA 47:3,LIMIT,Kemenangan dan pertolongan disebut tanpa menyamakan penaklukan bangsa dalam Mazmur dengan peristiwa surah.
 R184,QS 112:1,MRK 5:41,DISTINCT,Pengakuan keesaan tidak menarasikan tindakan membangunkan anak.
-R185,QS 112:2,PSA 2:3,DISTINCT,Ketergantungan pada Allah dibedakan dari ucapan para pemberontak yang ingin memutus ikatan.
+R185,QS 112:3,PSA 2:7,LIMIT,QS menegaskan Allah tidak beranak dan tidak diperanakkan. Mazmur mengutip perkataan tentang anak dan hari memperanakkan dalam konteks penetapan raja di Sion (ayat 6). Makna dua ungkapan itu tidak dapat disamakan begitu saja.
 R186,QS 113:3,MAT 6:23,LIMIT,Kegelapan malam sebagai waktu berlindung tidak sama dengan kiasan kegelapan batin.
 R187,QS 113:2,PSA 142:3,THEME,Permohonan perlindungan memiliki ruang lingkup umum dan pengalaman khusus menghadapi jerat.
 R188,QS 114:6,MAT 25:46,LIMIT,Penyebutan jin dan manusia tidak mengidentifikasi semua pihak dalam dua hasil penghakiman Matius.
@@ -209,7 +209,7 @@ R207,GEN 18:25,PSA 55:23,THEME,Permohonan Abraham bagi orang benar dibedakan dar
 R208,GEN 19:26,MAT 9:25,DISTINCT,Nasib istri Lot dan bangunnya anak perempuan bukan dua tahap kehidupan satu orang.
 R209,GEN 19:1,MAT 28:5,LIMIT,Dua utusan di Sodom tidak dipetakan menjadi malaikat yang menyapa para perempuan di makam.
 R210,GEN 19:1,LUK 24:4,LIMIT,Dua malaikat yang datang ke Sodom tidak dapat diidentifikasi dengan dua sosok berpakaian berkilau di makam.
-R211,GEN 20:5,PSA 26:1,THEME,Abimelekh menyatakan ketulusan dan pemazmur memohon pemeriksaan. Tuhan tidak diposisikan sebagai pihak tertuduh.
+R211,GEN 20:6,PSA 26:1,THEME,Tuhan mengakui ketulusan Abimelekh dan tetap memerintahkannya mengembalikan istri orang itu (ayat 7). Pemazmur memohon pengadilan atas dasar ketulusannya.
 R212,GEN 21:8,PSA 131:2,LIMIT,Penyapihan Ishak sebagai peristiwa keluarga dibedakan dari kiasan anak yang disapih untuk ketenangan jiwa.
 R213,GEN 22:2,JHN 8:56,LIMIT,Abraham disebut pada kedua sumber tetapi sukacita melihat suatu hari tidak otomatis menunjuk perintah pengorbanan.
 R214,GEN 22:18,PSA 72:17,THEME,Berkat bagi bangsa-bangsa hadir pada janji kepada Abraham dan doa bagi raja. Penerimanya tidak disatukan.
@@ -333,7 +333,7 @@ R331,DEU 30:16,JHN 15:10,THEME,"Hubungan kasih dan ketaatan hadir dalam konteks 
 R332,DEU 31:11,JHN 7:14,THEME,Pembacaan hukum saat perayaan dan pengajaran Jesus di Bait Allah berbeda pelaku serta kesempatan.
 R333,DEU 32:23,PSA 21:12,LIMIT,Anak panah dalam gambaran pembalasan tidak membuktikan bahwa kedua teks melukiskan pertempuran yang sama.
 R334,DEU 32:35,PSA 37:34,THEME,Pembalasan atas kejahatan dan nasihat menanti Tuhan dibedakan dari izin membalas secara pribadi.
-R335,DEU 32:13,PSA 95:8,LIMIT,Batu sebagai sumber madu tidak otomatis menunjuk peristiwa pencobaan di padang gurun.
+R335,DEU 32:15,PSA 95:8,THEME,Nyanyian Musa menegur umat yang meninggalkan Pencipta sesudah kenyang. Mazmur memperingatkan pendengar agar tidak mengeraskan hati seperti di padang gurun.
 R336,DEU 33:4,LUK 12:13,LIMIT,Hukum sebagai warisan umat berbeda dari pembagian milik keluarga yang disengketakan.
 R337,DEU 33:27,PSA 36:7,THEME,Gambaran perlindungan memakai lengan kekal dan naungan sayap. Keduanya tidak dicatat sebagai anatomi.
 R338,DEU 33:27,PSA 121:5,THEME,Pertolongan dan penjagaan menjadi tema bersama tanpa menyamakan kelompok penerima berkat.

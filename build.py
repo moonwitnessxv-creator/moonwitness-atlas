@@ -38,6 +38,16 @@ for i,(m,n) in enumerate(zip([0,1,2,3,4,18,39,40,41,42],[1533,1213,859,1288,959,
  for c,vs in enumerate(ch,1):
   for v,s in enumerate(vs,1):src[f'{books[i]} {c}:{v}']=['','',s]
 assert len(src)==18328
+# Only these verified suffixes in the pinned KJV edition are apparatus.
+markers={'EXO 17:16':' , therefore','EXO 32:11':' : Heb.', 'EXO 32:29':' , because every man','PSA 89:18':' …: or,','PSA 118:23':' …: Heb.', 'PSA 148:1':' . Praise:'}
+cuts={}
+for ref,marker in markers.items():
+ text=src[ref][2]
+ if text.count(marker)!=1:raise ValueError(ref)
+ clean=text.split(marker)[0]
+ assert clean.endswith(('.', '?'))
+ cuts[ref]=len(clean)
+ src[ref][2]=clean
 db.execute('pragma defer_foreign_keys=ON')
 for k,(a,y,e) in src.items():
  assert e.strip()
@@ -177,6 +187,7 @@ for i,r in rows('select * from witness'):cw[i].append(r)
 qqq=dict(rows('select * from check_queue'))
 vv=[[k,by[k],terms[k],ppl[k],qqq[k]] for k in src]
 d=dict(v=vv,p=rows("select rid,label from anbiya order by rid"),a=[[n,f,l,ac[i]] for i,n,f,l in rows('select * from arc')],c=[[t,z,n,cw[i]] for i,t,z,n in rows('select * from comparison')],r=rows('select * from reading'),s=rows('select * from simulation order by step'),topics=list(regex))
+d["cuts"]=cuts
 from qorpus import install
 install(db,root,src,uth,idn,manifest,d)
 out=root/'atlas.sqlite';out.unlink(missing_ok=True)

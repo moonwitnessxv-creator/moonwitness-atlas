@@ -23,7 +23,7 @@ dialog{padding:0;width:min(920px,96vw);height:91vh;border:0;border-radius:12px;b
 <label>Cari ID atau isi<br><input id="reviewFind" placeholder="R256, manna, Musa"></label>
 <p id="reviewTotal"></p><div id="reviewList"></div></section>
 <section><h2>Metode dan batas bukti</h2><article>Seluruh alamat Al-Qur’an, Kejadian–Ulangan, Mazmur dan empat Injil kanonik dipindai. Pencarian memakai teks Arab, bantuan terjemahan Indonesia dan Pickthall serta KJV. Penomoran KJV berbeda dari TB untuk beberapa mazmur. Pengelompokan ini tidak menetapkan kesetaraan naskah sekarang dengan wahyu asli.<p>Ringkasan merupakan catatan penyunting. Hanya ayat yang menjadi sumber kajian. Nama, padanan antarbahasa, rentang dan tag bisa memerlukan pemeriksaan manual. Kata seperti “hour”, “fire” dan “garden” bisa dipakai di luar konteks akhirat.</p>112 ayat unik terdapat pada 46 perbandingan awal. Tab Audit makna memuat 52 catatan tambahan. Ada 3.115 ayat tanpa sinyal otomatis. Ketidakhadiran suatu tag tidak meniadakan makna. 147 kelompok kemiripan redaksi tetap memiliki 497 alamat terpisah.</article><div id=notes></div></section>
-<footer>Pilih rujukan untuk membuka satu surah atau pasal utuh. Versi daring memerlukan internet. QS mengarah ke Quran.com dan alamat lain ke KJV. Gunakan teks ayat sebagai bukti. Penafsiran di situs tujuan tidak menjadi sumber indeks.</footer></main>
+<footer>Pilih rujukan untuk membuka satu surah atau pasal utuh. Versi daring memerlukan internet. QS mengarah ke Quran.com dan alamat lain ke KJV. Terjemahan membantu pembacaan. Keterangan tambahan penerjemah seperti nama dalam tanda kurung pada QS 61 ayat 6 tidak menjadi bukti tersendiri. Penafsiran di situs tujuan tidak menjadi sumber indeks.</footer></main>
 <dialog id="reader" aria-labelledby="heading">
 <div id="bar"><button id="close">Tutup ×</button> <strong id="heading"></strong>
 <div><button id="back">←</button> <select id="unit" aria-label="Surah atau pasal"></select> <button id="forward">→</button> <button id="start">Awal</button> <button id="jump">Rujukan</button> <a target="_blank" rel="noopener" id="source">Sumber utuh ↗</a></div></div>
@@ -63,7 +63,7 @@ async function chapter(u){
   return get(a).map((v,i)=>[v.text,tr[i].text])
  }
  const b=await corpus(2),j=Object.keys(sections).indexOf(c)-1
- return b[[0,1,2,3,4,18,39,40,41,42][j]].chapters[n-1].map(v=>[v])
+ return b[[0,1,2,3,4,18,39,40,41,42][j]].chapters[n-1].map((v,i)=>[v.slice(0,d.cuts[u+":"+(i+1)])])
 }
 let ticket=0,anchors=[],origin=''
 function scrollToVerse(n){

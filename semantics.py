@@ -136,6 +136,14 @@ def install_semantics(db,root,src,payload):
             other=grouped[v]
             rank=(evidenced,same,l+m,v,l,m)
             focus[u][other]=max(focus[u].get(other,(-1,)),rank)
+    scores={frozenset((data[i][0],data[j][0])):(l,m) for i,j,l,m in pairs}
+    # Keep the reviewed V4 referrals stable when the cleaned edition shifts LSA ties.
+    with Path("data/routes_v4.csv").open(encoding="utf8",newline="") as stream:
+        for u,g,v in list(csv.reader(stream))[1:]:
+            if grouped[v]!=g or focus[u][g][:2]!=(0,0) or topics[u]==topics[v] or frozenset((u,v)) in paired:
+                raise ValueError((u,g,v))
+            l,m=scores[frozenset((u,v))]
+            focus[u][g]=(0,0,l+m,v,l,m)
     for u,by_book in focus.items():
         for g,(ev,same,_,v,l,m) in by_book.items():
             db.execute('insert into cross_review values(?,?,?,?,?)',(u,g,v,same,ev))

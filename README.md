@@ -4,13 +4,15 @@ Indeks perbandingan empat kelompok teks untuk mempelajari 25 tokoh Anbiya, makhl
 
 ## Versi 5 · Telaah 426 jalur
 
+**Pembacaan utuh oleh AI masih berjalan.** [Progres per unit](data/reading_progress.csv) mencatat 106 dari 380 unit dan 16 dari 422 pasangan dengan kedua sisi selesai dibaca utuh. Keputusan lain bersifat sementara.
+
 Buka tab **426 jalur**. Cari nomor seperti R256, topik seperti manna, atau nama tokoh. Kedua alamat membuka unit bacaan utuh dengan ayat fokus ditandai. Pada tab **Audit makna**, jalur terkait memakai catatan yang sama.
 
 - [422 keputusan per pasangan](data/decisions.csv)
 - [426 rute asli versi 4](data/routes_v4.csv)
 - [Database SQLite](data/atlas.sqlite.gz)
 
-Empat jalur balik memakai keputusan yang sama. Jumlah pasangan unik terdiri dari 33 paralel tekstual, 177 tema bersama, 131 batas bukti dan 81 konteks berbeda. Semua keputusan adalah catatan analitis AI mengenai rujukan yang disebutkan. Tidak ada penyamaan RID otomatis atau validasi oleh penelaah manusia. Seluruh 380 unit diproses lengkap secara komputasional. Pemeriksaan editorial menyoroti konteks dan ayat terpilih. Ini tidak menyatakan bahwa setiap klaim lain dalam 13.351 ayat sudah diperiksa atau bahwa konsistensi doktrin sudah terbukti.
+Empat jalur balik memakai keputusan yang sama. Jumlah pasangan unik terdiri dari 33 paralel tekstual, 180 tema bersama, 130 batas bukti dan 79 konteks berbeda. Semua keputusan adalah catatan analitis AI mengenai rujukan yang disebutkan. Tidak ada penyamaan RID otomatis atau validasi oleh penelaah manusia. Seluruh 380 unit diproses lengkap secara komputasional. Pemeriksaan editorial menyoroti konteks dan ayat terpilih. Ini tidak menyatakan bahwa setiap klaim lain dalam 13.351 ayat sudah diperiksa atau bahwa konsistensi doktrin sudah terbukti.
 
 ## Versi 4 · Audit makna
 
