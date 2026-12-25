@@ -113,3 +113,31 @@ with sqlite3.connect(':memory:') as db:
     db.executescript((base/'atlas.sql').read_text(encoding='utf8'))
     validate_routes(db)
 print('PASS • 426 routes, 422 pairs, 380 full contexts, 13351 verses')
+
+def check_readings(db):
+    import csv
+    import re
+    def rows(name):
+        with (base.parent/'data'/name).open(encoding='utf8',newline='') as f:
+            return list(csv.DictReader(f))
+    size=dict(db.execute('select distinct unit,total from review_context join qorpus using(unit)'))
+    progress=rows('reading_progress.csv')
+    assert len(progress)==len(size)==380
+    assert {r['unit']:int(r['verses']) for r in progress}==size
+    assert all(r['full_read_ai'] in ('0','1') for r in progress)
+    seen={r['unit'] for r in progress if r['full_read_ai']=='1'}
+    ready={r['review_id']:(r['ref_a'],r['ref_b']) for r in rows('decisions.csv')
+           if all(r[k].split(':')[0] in seen for k in ('ref_a','ref_b'))}
+    checks=rows('context_checks.csv')
+    assert len(checks)==len(ready) and {r['review_id'] for r in checks}==set(ready)
+    assert len({r['context_note'].strip() for r in checks if r['context_note'].strip()})==len(checks)
+    for r in checks:
+        for k,ref in zip(('verses_a','verses_b'),ready[r['review_id']]):
+            unit,v=ref.split(':')
+            assert re.fullmatch(r'[1-9][0-9]*-[1-9][0-9]*',r[k])
+            first,last=map(int,r[k].split('-'))
+            assert 1<=first<=int(v)<=last<=size[unit],(r['review_id'],ref)
+    print('Full readings (AI)',len(seen),'verses',sum(size[u] for u in seen),'context checks',len(checks))
+
+with sqlite3.connect(base/'reader.sqlite') as db:
+    check_readings(db)

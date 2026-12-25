@@ -110,7 +110,7 @@ FROM reviewed_route GROUP BY relation;
 
 ### Cakupan baca utuh
 
-[data/reading_progress.csv](data/reading_progress.csv) membedakan pembacaan berurutan AI atas seluruh terjemahan satu unit (1) dari unit yang masih menunggu tahap itu (0). Sebanyak 106 unit dengan 1.076 ayat selesai dibaca berurutan. Kedua sisi sudah terbaca utuh untuk 16 dari 422 pasangan. Keputusan lainnya masih sementara. Semua unit tetap diproses lengkap oleh program.
+[data/reading_progress.csv](data/reading_progress.csv) membedakan pembacaan berurutan AI atas seluruh terjemahan satu unit (1) dari unit yang masih menunggu tahap itu (0). Sebanyak 132 unit dengan 1.718 ayat selesai dibaca berurutan. Kedua sisi sudah terbaca utuh untuk 53 dari 422 pasangan. Keputusan lainnya masih sementara. Semua unit tetap diproses lengkap oleh program.
 
 - QS 1 dan Mazmur 117 sama-sama memuat pujian. Permohonan petunjuk dalam QS 1 memberi arah tambahan.
 - Mazmur 14 dan 53 memiliki banyak kemiripan redaksi. Uraian rasa takut pada Mazmur 14 ayat 5–6 dan Mazmur 53 ayat 5 tetap dibaca pada alamat masing-masing.
@@ -118,3 +118,11 @@ FROM reviewed_route GROUP BY relation;
 - Mazmur 132 ayat 11–12 membedakan janji kepada Daud dari syarat yang ditujukan kepada keturunannya.
 
 Setelah verifikasi checksum edisi, pembaca daring dan luring mengecualikan enam akhiran catatan penerjemah pada Keluaran 17 ayat 16, Keluaran 32 ayat 11 dan 29, Mazmur 89 ayat 18, Mazmur 118 ayat 23 serta Mazmur 148 ayat 1. Tidak ada ayat yang dihapus. Daftar 426 arah dipertahankan sekalipun peringkat otomatis berubah.
+
+### Bukti pembacaan per pasangan
+
+[Catatan konteks](data/context_checks.csv) memakai kunci review_id yang sama dengan [keputusan](data/decisions.csv). Kolom verses_a dan verses_b menunjukkan rentang pendukung dalam unit ref_a dan ref_b sesuai urutan CSV, termasuk kedua ujung rentang. Seluruh unit tetap menjadi lingkup baca. Catatan adalah analisis AI dan tidak masuk teks ayat.
+
+Jalankan `python verify.py` setelah build. Uji menolak catatan ganda, unit yang hilang, rentang di luar pasal, ayat fokus di luar rentang, serta catatan yang belum didukung dua status baca. Pemeriksaan ini menguji konsistensi data. Penilaian makna tetap perlu dilakukan dengan membaca teks.
+
+Contoh R193 menghubungkan Kejadian 5 ayat 21–24 dengan Mazmur 49 ayat 6–15. Membaca sampai ayat 15 memperlihatkan perbedaan antara ketidakmampuan manusia menebus saudaranya dan harapan pemazmur kepada Allah. Keduanya tidak menetapkan bagaimana Henokh diambil.
