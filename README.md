@@ -4,9 +4,9 @@ Indeks perbandingan empat kelompok teks untuk mempelajari 25 tokoh Anbiya, makhl
 
 ## Versi 5 · Telaah 426 jalur
 
-**Pembacaan utuh oleh AI masih berjalan.** [Progres per unit](data/reading_progress.csv) mencatat 140 dari 380 unit dan 63 dari 422 pasangan dengan kedua sisi selesai dibaca utuh. Lihat [catatan konteks tiap pasangan](data/context_checks.csv). Keputusan lain bersifat sementara.
+**Pembacaan utuh oleh AI masih berjalan.** [Progres per unit](data/reading_progress.csv) mencatat 148 dari 380 unit dan 72 dari 422 pasangan dengan kedua sisi selesai dibaca utuh. Lihat [catatan konteks tiap pasangan](data/context_checks.csv). Keputusan lain bersifat sementara.
 
-Buka tab **426 jalur**. Cari nomor seperti R256, topik seperti manna, atau nama tokoh. Kedua alamat membuka unit bacaan utuh dengan ayat fokus ditandai. Pada tab **Audit makna**, jalur terkait memakai catatan yang sama.
+Buka tab **426 jalur** dan pilih **Status baca AI** untuk memisahkan telaah utuh dari keputusan sementara. Cari nomor seperti R256, topik seperti manna, atau nama tokoh. Kedua alamat membuka unit bacaan utuh dengan ayat fokus ditandai. Pada tab **Audit makna**, jalur terkait memakai catatan yang sama.
 
 - [422 keputusan per pasangan](data/decisions.csv)
 - [426 rute asli versi 4](data/routes_v4.csv)

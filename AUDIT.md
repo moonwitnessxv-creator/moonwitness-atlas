@@ -110,7 +110,7 @@ FROM reviewed_route GROUP BY relation;
 
 ### Cakupan baca utuh
 
-[data/reading_progress.csv](data/reading_progress.csv) membedakan pembacaan berurutan AI atas seluruh terjemahan satu unit (1) dari unit yang masih menunggu tahap itu (0). Sebanyak 140 unit dengan 1.958 ayat selesai dibaca berurutan. Kedua sisi sudah terbaca utuh untuk 63 dari 422 pasangan. Keputusan lainnya masih sementara. Semua unit tetap diproses lengkap oleh program.
+[data/reading_progress.csv](data/reading_progress.csv) membedakan pembacaan berurutan AI atas seluruh terjemahan satu unit (1) dari unit yang masih menunggu tahap itu (0). Sebanyak 148 unit dengan 2.181 ayat selesai dibaca berurutan. Kedua sisi sudah terbaca utuh untuk 72 dari 422 pasangan. Keputusan lainnya masih sementara. Semua unit tetap diproses lengkap oleh program.
 
 - QS 1 dan Mazmur 117 sama-sama memuat pujian. Permohonan petunjuk dalam QS 1 memberi arah tambahan.
 - Mazmur 14 dan 53 memiliki banyak kemiripan redaksi. Uraian rasa takut pada Mazmur 14 ayat 5–6 dan Mazmur 53 ayat 5 tetap dibaca pada alamat masing-masing.

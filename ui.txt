@@ -18,6 +18,7 @@ dialog{padding:0;width:min(920px,96vw);height:91vh;border:0;border-radius:12px;b
 <details><summary>Bagaimana membacanya?</summary>Setiap unit memiliki satu fokus editorial. Bacalah konteks utuh melalui nomor ayat. Tiga usulan bacaan mengutamakan pasangan dengan catatan bukti, lalu kesamaan topik, lalu kedekatan redaksi dan pola kata dari semua ayat. Nilai kosinus dapat mendekati 1 untuk teks mirip. Angka ini tidak mengukur kebenaran atau membuktikan bahwa tokoh dan peristiwa sama. Dua unit yang memiliki catatan perbandingan belum tentu memiliki fokus utama yang sama. Periksa ayat yang ditautkan di catatan. Semua sumber adalah teks empat kelompok kitab.</details></section>
 <section><h2>Telaah 426 jalur</h2>
 <p>Empat jalur balik memakai keputusan yang sama. Totalnya 422 pasangan unik dari 380 unit. Keputusan berlaku untuk hubungan yang dijelaskan, tanpa menyatukan identitas, hukum atau nasib akhirat.</p>
+<label>Status baca AI<br><select id="readingState"><option value="all">Semua</option><option value="read">Kedua unit dibaca</option><option value="pending">Sementara</option></select></label>
 <label>Hubungan<br><select id="reviewType"></select></label>
 <label>Unit<br><select id="reviewUnit"></select></label>
 <label>Cari ID atau isi<br><input id="reviewFind" placeholder="R256, manna, Musa"></label>
@@ -129,20 +130,23 @@ for(const [key,[a,b]] of Object.entries(d.decisions)){
 }
 function decisionBox(id){
  const [x,y,t,why]=d.decisions[id]
- return '<div class="proof"><span class="pill">'+id+' · '+verdict[t]+'</span><p>'+why+'</p>'+link(x)+' '+link(y)+'</div>'
+ const c=d.checks[id],safe=v=>{const e=document.createElement('span');e.textContent=v;return e.innerHTML}
+ const detail=c?'<details><summary>Kedua unit dibaca oleh AI · Lihat konteks</summary><b>'+safe(unitOf(x)+' ayat '+c[0]+' · '+unitOf(y)+' ayat '+c[1])+'</b><p>'+safe(c[2])+'</p></details>':'<p>Sementara · Pembacaan utuh kedua unit belum selesai</p>'
+ return '<div class="proof"><span class="pill">'+id+' · '+verdict[t]+'</span><p>'+why+'</p>'+link(x)+' '+link(y)+detail+'</div>'
 }
 function renderRoutes(){
  const unit=el('reviewUnit').value,cat=el('reviewType').value,needle=el('reviewFind').value.trim().toLowerCase()
  const ids=Object.keys(d.decisions).filter(id=>{
   const [x,y,t,why]=d.decisions[id]
-  return (unit==='all'||unit===unitOf(x)||unit===unitOf(y))&&(cat==='all'||t===cat)&&[id,x,y,why].join(' ').toLowerCase().includes(needle)
+  const state=el('readingState').value
+  return (state==='all'||state===(d.checks[id]?'read':'pending'))&&(unit==='all'||unit===unitOf(x)||unit===unitOf(y))&&(cat==='all'||t===cat)&&[id,x,y,why,d.checks[id]?.[2]].join(' ').toLowerCase().includes(needle)
  })
  el('reviewTotal').textContent=ids.length+' pasangan unik. Klik alamat ayat untuk membuka bacaan utuh.'
  el('reviewList').innerHTML=ids.map(id=>'<article>'+decisionBox(id)+'</article>').join('')
 }
 options('reviewType',{all:'Semua',...verdict})
 options('reviewUnit',{all:'Semua',...Object.fromEntries(units.filter(u=>reviewUnits.has(u)).map(u=>[u,caption(u)]))})
-for(const id of ['reviewType','reviewUnit','reviewFind'])el(id).oninput=renderRoutes
+for(const id of ['readingState','reviewType','reviewUnit','reviewFind'])el(id).oninput=renderRoutes
 renderRoutes()
 options('semUnit',Object.fromEntries(units.map(u=>[u,caption(u)])))
 function meaning(u){

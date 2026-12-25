@@ -57,4 +57,13 @@ def install(db, root, payload):
             result=db.execute('select * from '+name+' order by 1,2')
             w=csv.writer(f);w.writerow([col[0] for col in result.description]);w.writerows(result)
     payload['decisions']=entries
+    # Ranges follow CSV order. The database stores canonical unit order.
+    first={r[0]:r[1] for r in records('data/decisions.csv')}
+    payload['checks']={}
+    for key,a,b,note in records('data/context_checks.csv'):
+        if entries[key][0]!=first[key]:
+            a,b=b,a
+        if key in payload['checks']:
+            raise ValueError(key)
+        payload['checks'][key]=[a,b,note]
     db.commit()

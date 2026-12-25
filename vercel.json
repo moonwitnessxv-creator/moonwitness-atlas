@@ -1,0 +1,6 @@
+{
+  "framework": null,
+  "installCommand": null,
+  "buildCommand": "mkdir -p public && cp index.html public/index.html",
+  "outputDirectory": "public"
+}
