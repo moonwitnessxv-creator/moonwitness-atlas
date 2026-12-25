@@ -43,3 +43,16 @@ copy=sqlite3.connect(':memory:')
 copy.executescript((base/'atlas.sql').read_text(encoding='utf-8'))
 verify(copy)
 print('PASS • SQLite and SQL round trip')
+
+with sqlite3.connect(base/'reader.sqlite') as reader:
+    assert reader.execute('select count(*),sum(total) from qorpus').fetchone()==(540,18328)
+    assert reader.execute('select count(*) from full_context').fetchone()==(18328,)
+    assert not reader.execute('pragma foreign_key_check').fetchall()
+    assert not reader.execute('select unit from full_context group by unit having min(verse)<>1 or max(verse)<>count(*)').fetchall()
+    import hashlib
+    for body,digest in reader.execute('select body,digest from local_text join scan using(ref)'):
+        assert hashlib.sha256(body.encode()).hexdigest()==digest
+    assert reader.execute("select count(*) from local_text where translation_id is not null").fetchone()[0]==6236
+    assert reader.execute("select count(distinct id) from comparison_context").fetchone()[0]==46
+    assert reader.execute("select count(distinct id) from arc_context").fetchone()[0]==241
+    print('PASS • all 540 units, 18,328 verse digests and 6,236 translations')

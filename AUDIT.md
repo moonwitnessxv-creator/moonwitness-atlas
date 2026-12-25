@@ -41,3 +41,7 @@ WHERE reason = 'NO_SIGNAL' LIMIT 30;
 ## Reproduksi
 
 `seed.sql` adalah fragmen internal V2 yang dibaca oleh build.py. Gunakan dump lengkap di dist setelah build. Data versi 3 dibekukan dengan trigger setelah pemeriksaan. Untuk revisi, perbarui berkas input lalu bangun ulang. Catat perubahan hasil di verify.py dan README. Input teks mengikuti checksum di sources.csv. Bila sumber berubah, hentikan dan periksa dahulu edisinya. Aplikasi tidak mengirim kueri pencarian ke layanan lain.
+
+## Audit Qorpus
+
+View chapter_verse menghubungkan setiap ref ke satu unit. View qorpus menghitung unit utuh dan memeriksa urutan 1 hingga N. View arc_context dan comparison_context menyimpan pasangan unik unit dan kelompok. Rentang yang melintasi batas pasal tetap memiliki semua pasal melalui arc_context. Verifikasi lokal memeriksa sidik teks setiap ayat terhadap scan. Verifikasi struktur dan kelengkapan tidak menggantikan pembacaan makna.

@@ -36,3 +36,22 @@ Teks Arab menjadi acuan Al-Qur’an. Terjemahan Indonesia dan Pickthall digunaka
 - 3.115 ayat tanpa sinyal tetap tersedia. Kosakata tidak menangkap semua kata ganti, metafora atau variasi ejaan. Semua 18.328 alamat sudah dipindai, tetapi telaah semantik semua ayat belum selesai.
 
 Lihat [metode audit](AUDIT.md) untuk definisi, batas validasi dan contoh kueri.
+
+## Qorpus • baca satu unit lengkap
+
+Klik alamat ayat untuk membaca surah atau pasal dari ayat pertama sampai terakhir. Tombol **Awal** dan **Rujukan** berpindah antara pembuka dan ayat yang ditandai. Pada perbandingan, semua rujukan dalam satu pasal yang sama ditandai bersama. Pilih unit lain dari daftar atau gunakan panah untuk melanjutkan bacaan.
+
+Indeks memuat 540 unit yang mencakup 18.328 ayat. Al-Qur’an tampil dalam bahasa Arab dengan terjemahan Indonesia. Kitab lainnya memakai KJV berbahasa Inggris.
+
+Versi publik mengambil berkas sumber secara utuh saat pertama diperlukan dan memeriksa checksum. Bila jaringan, izin lintas situs atau perubahan sumber menghalangi pemuatan, gunakan **Sumber utuh** untuk membuka satu surah atau pasal di situs sumber. Tidak ada pengiriman nomor ayat dalam permintaan pengambilan korpus.
+
+Setelah menjalankan build, buka **dist/reader.html** untuk membaca secara luring. Database **dist/reader.sqlite** menyimpan teks lokal per alamat dengan view full_context. Jangan unggah kedua salinan lokal ini ke repo publik.
+
+```sql
+SELECT verse,body,translation_id
+FROM full_context
+WHERE unit = (SELECT unit FROM chapter_verse WHERE ref='QS 12:4')
+ORDER BY verse;
+```
+
+Ayat tetap menjadi alamat bukti. Unit lengkap menjadi konteks bacaan. Pengelompokan konteks tidak berarti setiap ayat dalam satu surah mendukung klaim yang sama.

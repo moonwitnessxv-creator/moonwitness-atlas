@@ -1,6 +1,7 @@
 <!doctype html><html lang=id><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Moonwitness Atlas · RID 03</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f5f4eb;color:#132b33;font:16px/1.55 system-ui}header{background:radial-gradient(circle at 87% 12%,#183e4d 0 8%,#e8ff93 8.1% 8.4%,#123546 8.6% 12%,#ffffff1f 12.1% 12.3%,transparent 12.4%),#102931;color:white;padding:36px 6% 0}header>div,main{max-width:1150px;margin:auto}h1{font:clamp(35px,6vw,70px)/1.1 Georgia;letter-spacing:-2px;margin:20px 0}small{font:13px monospace;color:#c9fa76;letter-spacing:2px}nav{margin-top:28px;display:flex;flex-wrap:wrap;gap:4px}button,select,input{font:inherit;padding:10px 14px;border:1px solid #bed0ca;border-radius:7px;max-width:100%;color:#12343c;background:white}button,select{cursor:pointer}button:hover{background:#e1f5ca}nav button{color:white;background:transparent;border:0;border-radius:7px 7px 0 0}nav button.active,nav button:hover{background:#d8f789;color:#133339}main{width:89%;padding:22px 0 44px}h2{font:30px Georgia;margin:12px 0}h3{margin:8px 0}article,details{background:white;padding:18px 22px;margin:12px 0;border-radius:10px;border:1px solid #e3e4db}a,b{color:#006759}a{display:inline-block;margin-right:8px;text-underline-offset:3px}summary{cursor:pointer;font-weight:bold}label{display:inline-block;margin:5px 10px 5px 0;color:#38545b;max-width:100%}section{display:none}section.active{display:block}em{color:#4a6567;font-style:normal;font-size:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:12px}.grid article{margin:0}#pager{display:flex;align-items:center;gap:12px;margin:14px 0}.pill{display:inline-block;padding:2px 9px;background:#e8f2df;border-radius:4px;font-size:13px}#out>div{border-top:1px solid #d0d8cc;padding:9px 2px}p{margin:9px 0 16px}footer{margin-top:24px;color:#436367;font-size:14px}@media(max-width:560px){nav button{padding:8px;font-size:14px}header{padding-top:24px}label{width:100%}select,input{width:100%}article{padding:14px}}
+dialog{padding:0;width:min(920px,96vw);height:91vh;border:0;border-radius:12px;background:#f5f4eb;color:#132b33}dialog::backdrop{background:#102931bb}#bar{position:sticky;top:0;background:#d8f789;padding:10px;z-index:1}#bar button,#unit{padding:6px;width:auto;margin:2px}#verses{padding:10px 16px}#verses p[dir]{font:28px/2 serif}.marked{outline:3px solid #00745f;background:#e7faca}body:has(dialog[open]){overflow:hidden}
 </style>
 <header><div><small>RID / 03 &nbsp; • &nbsp; EMPAT KITAB</small><h1>Moonwitness Atlas</h1>18.328 alamat ayat &nbsp; / &nbsp; 25 tokoh &nbsp; / &nbsp; 46 perbandingan<nav></nav></div></header><main>
 <section><h2>Riwayat Anbiya</h2><label>Tokoh<br><select id=pers></select></label>
@@ -11,13 +12,94 @@
 <div id=pager><button id=prev>←</button><b id=num></b><button id=next>→</button></div><div id=out></div></section>
 <section><h2>Makhluk dan akhirat</h2><label>Jenis<br><select id=kind></select></label><p>Delapan tema belajar. Simulasi memisahkan subjek, tugas, konteks dan perumpamaan. Cakupan simulasi lebih kecil dari indeks kandidat. Tanpa rujukan berarti status masih terbuka.</p><div id=sim></div></section>
 <section><h2>Metode dan batas bukti</h2><article>Seluruh alamat Al-Qur’an, Kejadian–Ulangan, Mazmur dan empat Injil kanonik dipindai. Pencarian memakai teks Arab, bantuan terjemahan Indonesia dan Pickthall serta KJV. Penomoran KJV berbeda dari TB untuk beberapa mazmur. Pengelompokan ini tidak menetapkan kesetaraan naskah sekarang dengan wahyu asli.<p>Ringkasan merupakan catatan penyunting. Hanya ayat yang menjadi sumber kajian. Nama, padanan antarbahasa, rentang dan tag bisa memerlukan pemeriksaan manual. Kata seperti “hour”, “fire” dan “garden” bisa dipakai di luar konteks akhirat.</p>112 ayat unik terlibat dalam perbandingan. Ada 3.115 ayat tanpa sinyal otomatis. Ketidakhadiran suatu tag tidak meniadakan makna. 147 kelompok kemiripan redaksi tetap memiliki 497 alamat terpisah.</article><div id=notes></div></section>
-<footer>Tautan ayat memerlukan internet. QS mengarah ke Quran.com dan alamat lain ke KJV. Gunakan teks ayat sebagai bukti. Penafsiran di situs tujuan tidak menjadi sumber indeks.</footer></main>
+<footer>Pilih rujukan untuk membuka satu surah atau pasal utuh. Versi daring memerlukan internet. QS mengarah ke Quran.com dan alamat lain ke KJV. Gunakan teks ayat sebagai bukti. Penafsiran di situs tujuan tidak menjadi sumber indeks.</footer></main>
+<dialog id="reader" aria-labelledby="heading">
+<div id="bar"><button id="close">Tutup ×</button> <strong id="heading"></strong>
+<div><button id="back">←</button> <select id="unit" aria-label="Surah atau pasal"></select> <button id="forward">→</button> <button id="start">Awal</button> <button id="jump">Rujukan</button> <a target="_blank" rel="noopener" id="source">Sumber utuh ↗</a></div></div>
+<div id="verses"></div>
+</dialog>
 <script>
 const d=ATLAS_DATA;
 const el=id=>document.getElementById(id), books={Quran:'Al-Qur’an',Taurat:'Taurat',Zabur:'Zabur',Injil:'Injil'}, rel={PARALLEL:'Sejajar',LIMIT:'Batas bukti',DIFFERENCE:'Perbedaan',THEME:'Tema bersama'},states={CONTEXT:'Perlu konteks',NO_SIGNAL:'Tanpa sinyal',PARALLEL_REVIEW:'Ada perbandingan'},names=Object.fromEntries(d.p),kinds={HUMAN:'Manusia',JINN:'Jin',ANGEL:'Malaikat',ANIMAL:'Hewan',PLANT:'Tanaman'},capacity={CONTEXT:'Konteks',SUBJECT:'Subjek',ANALOGY:'Perumpamaan',DUTY:'Tugas'};
 names.R000024='Jesus/Nabi Isa AS';
 function options(id,obj){Object.entries(obj).forEach(([k,n])=>el(id).add(new Option(n,k)))}
-function link(k){let [p,a]=k.split(' ');let u=p=='QS'?'https://quran.com/'+a:'https://www.bible.com/bible/1/'+p+'.'+a.replace(':','.')+'.KJV';return '<a href="'+u+'" target="_blank" rel="noopener">'+k+'</a>'}
+function chapterURL(u){
+ const [p,n]=u.split(' ')
+ return p=='QS'?'https://quran.com/'+n:'https://www.bible.com/bible/1/'+p+'.'+n+'.KJV'
+}
+function link(k){return '<a data-ref="'+k+'" href="'+chapterURL(k.split(':')[0])+'">'+k+'</a>'}
+const units=Object.keys(d.inventory),modal=el('reader'),pending={}
+const sections={QS:'Surah',GEN:'Kejadian',EXO:'Keluaran',LEV:'Imamat',NUM:'Bilangan',DEU:'Ulangan',PSA:'Mazmur',MAT:'Matius',MRK:'Markus',LUK:'Lukas',JHN:'Yohanes'}
+function caption(u){let [c,n]=u.split(' ');return sections[c]+' '+n}
+options('unit',Object.fromEntries(units.map(u=>[u,caption(u)])))
+async function corpus(i){
+ if(!pending[i])pending[i]=(async()=>{
+  let [url,expected]=d.sources[i],res=await fetch(url,{credentials:'omit',signal:AbortSignal.timeout(30000)})
+  if(!res.ok)throw Error('HTTP '+res.status)
+  const bytes=await res.arrayBuffer(),check=await crypto.subtle.digest('SHA-256',bytes)
+  if([...new Uint8Array(check)].map(x=>x.toString(16).padStart(2,'0')).join('')!==expected)throw Error('Edisi berubah')
+  return JSON.parse(new TextDecoder().decode(bytes))
+ })().catch(err=>{delete pending[i];throw err})
+ return pending[i]
+}
+async function chapter(u){
+ if(d.texts[u])return d.texts[u]
+ const [c,n]=u.split(' ')
+ if(c==='QS'){
+  const [a,b]=await Promise.all([corpus(0),corpus(1)])
+  const get=x=>x.data.surahs.find(s=>s.number==n).ayahs
+  let tr=get(b)
+  return get(a).map((v,i)=>[v.text,tr[i].text])
+ }
+ const b=await corpus(2),j=Object.keys(sections).indexOf(c)-1
+ return b[[0,1,2,3,4,18,39,40,41,42][j]].chapters[n-1].map(v=>[v])
+}
+let ticket=0,anchors=[],origin=''
+function scrollToVerse(n){
+ let v=el('verse'+n)
+ if(v)modal.scrollTop+=v.getBoundingClientRect().top-el('bar').getBoundingClientRect().bottom-12
+}
+async function openUnit(u,n=0){
+ const id=++ticket,k=units.indexOf(u),a=el('verses'),cnt=d.inventory[u]
+ if(k<0)return
+ el('unit').value=u;el('source').href=chapterURL(u);el('heading').textContent=caption(u)+' · '+cnt+' ayat'
+ el('back').disabled=k===0;el('forward').disabled=k===units.length-1
+ el('jump').disabled=!origin; a.textContent='Memuat teks lengkap dan memeriksa edisi…'
+ if(!modal.open)modal.showModal()
+ modal.scrollTop=0
+ try{
+  let all=await chapter(u)
+  if(id!==ticket)return
+  if(all.length!==cnt||!all.every(pair=>pair.every(s=>s.trim())))throw Error('Incomplete')
+  const list=document.createDocumentFragment()
+  all.forEach((pair,j)=>{
+   let box=document.createElement('article'),num=j+1,key=u+':'+num
+   box.id='verse'+num
+   if(anchors.includes(key))box.className='marked'
+   let head=document.createElement('b');head.textContent=key+(anchors.includes(key)?' · Rujukan':'');box.append(head)
+   pair.forEach((s,t)=>{let p=document.createElement('p');p.textContent=s;p.lang=pair.length===1?'en':t?'id':'ar';if(p.lang==='ar')p.dir='rtl';box.append(p)})
+   list.append(box)
+  })
+  a.replaceChildren(list);modal.scrollTop=0
+  if(n>1)scrollToVerse(n)
+ }catch(e){
+  if(id!==ticket)return
+  a.textContent='Teks lengkap belum dapat dimuat atau edisinya berubah. Pilih Sumber utuh untuk membaca satu surah atau pasal di situs penerbit, atau gunakan dist/reader.html hasil build lokal.'
+ }
+}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('a[data-ref]')
+ if(!a||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return
+ e.preventDefault();origin=a.dataset.ref
+ anchors=a.closest('#parallel article')?[...a.closest('article').querySelectorAll('[data-ref]')].map(v=>v.dataset.ref):[origin]
+ let [u,n]=origin.split(':');openUnit(u,+n)
+})
+el('start').onclick=()=>modal.scrollTop=0
+el('jump').onclick=()=>{let [u,n]=origin.split(':');openUnit(u,+n)}
+el('close').onclick=()=>modal.close()
+el('unit').onchange=()=>openUnit(el('unit').value)
+el('back').onclick=()=>openUnit(units[el('unit').selectedIndex-1])
+el('forward').onclick=()=>openUnit(units[el('unit').selectedIndex+1])
 function buttons(j){document.querySelectorAll('section').forEach((s,i)=>s.classList.toggle('active',i==j));document.querySelectorAll('nav button').forEach((s,i)=>s.classList.toggle('active',i==j))}
 ;['Riwayat','Lintas kitab','Indeks ayat','Akhirat','Metode'].forEach((n,i)=>{let a=document.createElement('button');a.textContent=n;a.onclick=()=>buttons(i);document.querySelector('nav').append(a)});buttons(0)
 options('pers',names);options('relation',{all:'Semua',...rel});options('book',{all:'Semua',...books});options('topic',{all:'Semua',...Object.fromEntries(d.topics.map(t=>[t,t]))});options('status',{all:'Semua',...states});options('kind',kinds)

@@ -169,6 +169,16 @@ for t in ['passage','creature','cohort','name','role','kinship','episode','parti
 db.commit()
 assert not rows('pragma foreign_key_check')
 db.execute('pragma user_version=3')
+terms=collections.defaultdict(list);ppl=collections.defaultdict(list);ac=collections.defaultdict(list);cw=collections.defaultdict(list)
+for k,t in rows('select * from tag'):terms[k].append(t)
+for i,k,token,status in rows('select * from mention'):ppl[k].append([i,status])
+for i,r in rows('select * from arc_person'):ac[i].append(r)
+for i,r in rows('select * from witness'):cw[i].append(r)
+qqq=dict(rows('select * from check_queue'))
+vv=[[k,by[k],terms[k],ppl[k],qqq[k]] for k in src]
+d=dict(v=vv,p=rows("select rid,label from anbiya order by rid"),a=[[n,f,l,ac[i]] for i,n,f,l in rows('select * from arc')],c=[[t,z,n,cw[i]] for i,t,z,n in rows('select * from comparison')],r=rows('select * from reading'),s=rows('select * from simulation order by step'),topics=list(regex))
+from qorpus import install
+install(db,root,src,uth,idn,manifest,d)
 out=root/'atlas.sqlite';out.unlink(missing_ok=True)
 target=sqlite3.connect(out);db.backup(target);target.close()
 (root/'atlas.sql').write_text('\n'.join(db.iterdump())+'\nPRAGMA foreign_keys=ON;\nPRAGMA user_version=3;')
@@ -178,16 +188,7 @@ def writecsv(f,head,vs):
 writecsv('sources',['source','sha256'],manifest)
 for t in ['anbiya','arc','arc_person','mention','comparison','witness','topic_summary','reading','edition_map','simulation','text_match']:
  cur=db.execute('select * from '+t);writecsv(t,[x[0] for x in cur.description],cur)
-terms=collections.defaultdict(list);ppl=collections.defaultdict(list);ac=collections.defaultdict(list);cw=collections.defaultdict(list)
-for k,t in rows('select * from tag'):terms[k].append(t)
-for i,k,token,status in rows('select * from mention'):ppl[k].append([i,status])
-for i,r in rows('select * from arc_person'):ac[i].append(r)
-for i,r in rows('select * from witness'):cw[i].append(r)
-qqq=dict(rows('select * from check_queue'))
-vv=[[k,by[k],terms[k],ppl[k],qqq[k]] for k in src]
 urls=dict(rows('select ref,url from passage'))
 writecsv('index',['ref','book','candidate_tags','name_or_candidate','review','url'],[[k,w,' | '.join(t),' | '.join(i+' '+s for i,s in z),q,urls[k]] for k,w,t,z,q in vv])
 (root/'dictionary.json').write_text(json.dumps(regex,ensure_ascii=False,indent=2))
 print('STATS',rows('select book,count(*),sum(topic_hit),sum(name_hit),sum(compared) from review group by book'),rows('select reason,count(*) from check_queue group by reason'),rows('select count(distinct cluster),count(*) from text_match'),rows('select count(*) from mention'),rows('select count(*) from tag'))
-d=dict(v=vv,p=rows("select rid,label from anbiya order by rid"),a=[[n,f,l,ac[i]] for i,n,f,l in rows('select * from arc')],c=[[t,z,n,cw[i]] for i,t,z,n in rows('select * from comparison')],r=rows('select * from reading'),s=rows('select * from simulation order by step'),topics=list(regex))
-(root/'index.html').write_text(Path('ui.txt').read_text().replace('ATLAS_DATA',json.dumps(d,ensure_ascii=False,separators=(',',':'))))
