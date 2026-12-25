@@ -1,0 +1,423 @@
+review_id,ref_a,ref_b,relation,rationale
+R001,QS 1:5,NUM 11:31,DISTINCT,Memohon pertolongan dalam ibadah berbeda dari datangnya puyuh ke perkemahan.
+R002,QS 1:2,PSA 117:1,THEME,"Pujian membuka kedua bacaan. Mazmur mengundang segala bangsa, sedangkan surah beralih ke permohonan petunjuk."
+R003,QS 2:280,LEV 25:10,THEME,Kelonggaran bagi pengutang yang kesulitan tidak menetapkan tahun Yobel atau pengembalian tanah.
+R004,QS 4:19,GEN 24:67,DISTINCT,Aturan memperlakukan istri dengan baik tidak menceritakan perkawinan Ishak dan Ribka.
+R005,QS 5:7,NUM 15:39,THEME,Keduanya meminta orang mengingat perintah. Jumbai sebagai pengingat hanya ditentukan dalam Bilangan.
+R006,QS 5:110,JHN 2:11,THEME,Tanda yang berkaitan dengan Isa dapat dibandingkan. Kana tidak disebut sebagai lokasi tanda dalam Al-Ma’idah.
+R007,QS 5:114,JHN 7:38,DISTINCT,Permohonan hidangan dari langit berbeda dari gambaran aliran air hidup.
+R008,QS 5:23,PSA 25:2,THEME,Kepercayaan muncul sebagai nasihat menghadapi lawan dan sebagai doa pribadi agar tidak dipermalukan.
+R009,QS 5:44,PSA 119:7,THEME,Petunjuk Taurat dapat dibandingkan dengan pujian atas ketetapan tanpa menyamakan siapa yang mengadili.
+R010,QS 7:96,LEV 26:3,THEME,Berkat terkait ketaatan. Syarat bagi penduduk negeri tidak memindahkan seluruh peraturan Imamat kepada mereka.
+R011,QS 7:27,JHN 8:44,LIMIT,Tipu daya setan dan perkataan tentang pendusta memiliki konteks berbeda. Tidak ada dasar menyamakan semua lawan bicara dengan setan.
+R012,QS 7:55,PSA 35:2,DISTINCT,Anjuran berdoa dengan rendah hati tidak menggambarkan perisai dan peperangan dalam permohonan pemazmur.
+R013,QS 7:55,PSA 55:16,THEME,Seruan untuk berdoa dalam kerendahan hati dibandingkan dengan keputusan pemazmur untuk berseru kepada Tuhan.
+R014,QS 7:160,PSA 78:24,PARALLEL,Pemberian manna kepada umat diingat dalam kedua teks. Pembagian dua belas kelompok hanya dirinci dalam surah.
+R015,QS 8:46,NUM 2:2,THEME,Disiplin dalam menghadapi lawan dan penataan perkemahan memiliki fungsi berbeda. Tidak ada identifikasi pasukan.
+R016,QS 8:24,JHN 7:38,LIMIT,Seruan yang menghidupkan dan air hidup merupakan gambaran berbeda tentang respons iman.
+R017,QS 9:34,LUK 12:20,THEME,Peringatan menimbun harta dibandingkan dengan kematian orang kaya. Perumpamaan itu tidak menyebut tokoh dalam surah.
+R018,QS 10:98,NUM 14:34,THEME,Respons penduduk Yunus dan hukuman pengembaraan memberi contoh berbeda mengenai tanggapan suatu kaum.
+R019,QS 10:57,PSA 119:105,THEME,Nasihat penyembuh dan pelita bagi jalan menggambarkan petunjuk tanpa menetapkan naskah identik.
+R020,QS 11:75,JHN 8:58,THEME,Ibrahim dibicarakan sebagai pribadi yang lembut dan sebagai penanda waktu dalam dialog Yohanes. Kedua ayat tidak menceritakan satu pertemuan.
+R021,QS 11:41,PSA 71:1,THEME,Kepercayaan saat menaiki kapal dan doa perlindungan tidak cukup untuk mengidentifikasi penutur Mazmur sebagai Nuh.
+R022,QS 11:5,PSA 139:2,THEME,Pengetahuan atas yang disembunyikan manusia dibandingkan dengan pengetahuan atas pikiran pemazmur.
+R023,QS 12:101,NUM 6:24,THEME,Yusuf memohon akhir hidup dalam penyerahan diri. Berkat bagi umat dalam Bilangan tidak diucapkan oleh Yusuf.
+R024,QS 12:15,MAT 26:48,THEME,Pengkhianatan di lingkungan dekat menjadi tema bersama. Sumur Yusuf tidak terkait tanda untuk menangkap Jesus.
+R025,QS 12:16,MRK 14:17,LIMIT,"Kedatangan saudara Yusuf pada malam hari dan kedatangan Jesus bersama kedua belas murid berbagi waktu sehari, bukan peristiwa."
+R026,QS 12:92,LUK 22:42,DISTINCT,Yusuf melepaskan celaan terhadap saudara. Doa penyerahan kehendak memiliki penutur dan tujuan lain.
+R027,QS 12:19,JHN 4:6,LIMIT,Sumur tempat Yusuf ditemukan dan sumur Yakub dalam percakapan di Samaria tidak dapat disamakan.
+R028,QS 12:50,JHN 18:38,THEME,Pemeriksaan tuduhan terhadap Yusuf dan pernyataan Pilatus tentang kesalahan terjadi di pengadilan berbeda.
+R029,QS 12:86,PSA 27:14,THEME,Keluhan Yakub kepada Allah dan seruan menanti Tuhan mendukung tema harapan tanpa menyamakan penutur.
+R030,QS 12:99,PSA 80:1,LIMIT,Penyebutan Yusuf di Mazmur sebagai kawanan yang dipimpin tidak menceritakan penyambutan keluarga di Mesir.
+R031,QS 12:33,PSA 118:5,THEME,Doa dari kesulitan dan jawaban atas seruan dapat dibandingkan. Mazmur tidak menentukan bahwa kesulitan itu penjara Yusuf.
+R032,QS 14:37,JHN 14:2,DISTINCT,Lembah tempat keturunan Ibrahim tinggal tidak dipetakan ke tempat tinggal dalam rumah Bapa.
+R033,QS 14:33,PSA 104:19,THEME,Matahari dan bulan dalam keteraturan alam dibandingkan dengan fungsi bulan sebagai penanda waktu.
+R034,QS 15:60,GEN 19:26,PARALLEL,Istri Lut dikecualikan dari keselamatan. Kejadian memberi rincian menoleh dan tiang garam yang tidak ditambahkan ke surah.
+R035,QS 15:28,JHN 9:3,DISTINCT,Pembentukan manusia dari tanah bukan penjelasan sebab kebutaan seorang individu.
+R036,QS 15:29,PSA 139:7,LIMIT,Peniupan ruh dalam penciptaan tidak menetapkan bahwa setiap pemakaian istilah roh menunjuk satu entitas.
+R037,QS 17:7,DEU 28:2,THEME,Akibat perbuatan dan janji berkat atas ketaatan berbeda sasaran serta syarat.
+R038,QS 17:36,JHN 8:17,THEME,"Pertanggungjawaban atas pengetahuan dan ketentuan kesaksian dua orang berhubungan dengan bukti, bukan satu aturan yang identik."
+R039,QS 17:82,PSA 30:2,LIMIT,Penyembuhan yang dikaitkan dengan Al-Qur’an tidak mengidentifikasi jenis kesembuhan yang dialami pemazmur.
+R040,QS 18:22,LEV 14:7,DISTINCT,Dugaan jumlah penghuni gua dan pengulangan percikan dalam ritus tidak memiliki hubungan identitas.
+R041,QS 18:17,NUM 9:17,DISTINCT,Pergerakan matahari di depan gua berbeda dari awan yang menandai keberangkatan umat.
+R042,QS 18:86,NUM 24:17,DISTINCT,Gambaran terbenamnya matahari dalam perjalanan tidak dipakai untuk mengidentifikasi bintang dalam nubuat Bileam.
+R043,QS 18:79,DEU 23:15,THEME,Perlindungan mata pencaharian orang miskin dan perlindungan hamba yang lari melibatkan pemilik hak yang berbeda.
+R044,QS 18:71,MRK 4:39,DISTINCT,Perahu dilubangi dalam perjalanan Musa. Markus berkisah tentang angin yang diredakan.
+R045,QS 19:49,GEN 15:6,THEME,"Ibrahim menjadi pokok bersama, tetapi anugerah keturunan dan penilaian iman adalah dua pernyataan."
+R046,QS 19:54,GEN 17:20,THEME,Ismail dihubungkan dengan tugas kenabian dan dengan janji keturunan. Kedua predikat tidak dipertukarkan.
+R047,QS 19:53,EXO 6:6,THEME,Pemberian Harun sebagai saudara nabi tidak sama dengan janji pembebasan umat dari perbudakan.
+R048,QS 19:55,LEV 18:5,THEME,Perintah ibadah kepada keluarga Ismail dibandingkan dengan panggilan menaati ketetapan bagi umat.
+R049,QS 19:30,MAT 8:27,LIMIT,Pernyataan Isa tentang dirinya dan pertanyaan orang di kapal tidak menjelaskan mukjizat yang sama.
+R050,QS 19:7,PSA 45:2,DISTINCT,Pemberian nama Yahya tidak menjadi identifikasi raja yang dipuji karena tutur katanya.
+R051,QS 19:4,PSA 102:3,THEME,Kelemahan tubuh dalam doa Zakaria dan keluhan pemazmur tidak menentukan penyakit atau penutur yang sama.
+R052,QS 20:47,EXO 5:2,PARALLEL,Permintaan melepaskan Bani Israil dan jawaban penolakan Firaun berkaitan. Susunan dialog tetap mengikuti tiap sumber.
+R053,QS 20:77,EXO 13:21,THEME,Perjalanan keluar dari Mesir menjadi konteks bersama. Perintah perjalanan malam dibedakan dari fungsi tiang awan.
+R054,QS 20:39,EXO 37:1,DISTINCT,Peti tempat bayi Musa dan tabut buatan Bezaleel memiliki fungsi serta pembuat berbeda.
+R055,QS 20:123,DEU 28:2,THEME,Mengikuti petunjuk dan berkat atas ketaatan tidak berarti semua ketentuan memiliki penerima yang sama.
+R056,QS 20:46,JHN 16:33,THEME,Jaminan bagi Musa dan Harun berbeda dari penghiburan kepada para murid.
+R057,QS 20:80,PSA 78:24,PARALLEL,Manna dalam perjalanan Bani Israil juga diingat oleh pemazmur. Rincian puyuh tidak diambil dari ayat Mazmur ini saja.
+R058,QS 21:83,PSA 86:1,THEME,Seruan Ayyub dan doa orang yang berkekurangan tidak cukup untuk mengidentifikasi pemazmur sebagai Ayyub.
+R059,QS 21:69,PSA 97:3,LIMIT,Api yang menjadi aman bagi Ibrahim tidak menjalankan fungsi api yang menghanguskan lawan dalam Mazmur.
+R060,QS 22:5,GEN 9:13,LIMIT,"Pertumbuhan tanah dipakai untuk menjelaskan kebangkitan. Pelangi adalah tanda perjanjian, bukan bukti tahap kebangkitan."
+R061,QS 22:5,PSA 104:14,THEME,"Tanah yang menumbuhkan tanaman mendukung tema kehidupan. Mazmur menekankan pangan, surah juga mengajukan analogi kebangkitan."
+R062,QS 26:17,EXO 9:35,PARALLEL,Musa menuntut pembebasan Bani Israil. Keluaran menuturkan penolakan Firaun setelah tulah hujan es.
+R063,QS 26:63,NUM 34:7,DISTINCT,Laut yang terbelah dalam kisah Musa tidak diidentifikasi sebagai batas utara wilayah.
+R064,QS 28:14,EXO 35:31,THEME,Musa menerima hikmah dan ilmu sedangkan Bezaleel memperoleh kemampuan berkarya. Penerima karunia berbeda.
+R065,QS 28:21,PSA 60:2,DISTINCT,"Doa Musa saat melarikan diri berkaitan dengan bahaya pribadi, bukan pemulihan tanah yang terguncang."
+R066,QS 28:21,PSA 119:134,THEME,Permohonan Musa agar dilepaskan dari kaum yang zalim berdekatan dengan doa agar bebas dari penindasan manusia. Mazmur tidak menyebut Musa sebagai penutur.
+R067,QS 29:56,JHN 14:2,LIMIT,Keluasan bumi sebagai ruang ibadah tidak menunjuk tempat tinggal yang disiapkan bagi murid.
+R068,QS 29:45,PSA 119:11,THEME,Membaca wahyu dan menyimpan firman di hati sama-sama terkait pengendalian perbuatan.
+R069,QS 30:30,DEU 4:2,LIMIT,Ajakan menghadapkan diri kepada agama tidak menggantikan larangan mengubah perintah tertentu.
+R070,QS 30:48,PSA 104:13,THEME,Keduanya menggambarkan air yang menghidupi bumi. Hanya konteks surah ini yang memakai pemulihan tanah untuk argumen kebangkitan.
+R071,QS 31:13,DEU 4:15,THEME,Larangan mempersekutukan Tuhan dan peringatan mengenai rupa sembahan memiliki konteks pengajaran yang berbeda.
+R072,QS 31:10,PSA 104:14,THEME,Air dan tumbuhan menjadi tanda pemeliharaan. Mazmur juga menjelaskan kegunaan rumput bagi hewan.
+R073,QS 33:34,PSA 78:5,THEME,"Mengingat bacaan di rumah dan meneruskan ketetapan kepada anak membahas pewarisan ajaran, dengan pendengar berbeda."
+R074,QS 35:1,LEV 13:3,DISTINCT,Sayap malaikat bukan tanda penyakit kulit yang dinilai imam.
+R075,QS 36:60,DEU 13:3,THEME,Larangan mengabdi kepada setan dibandingkan dengan peringatan terhadap pengajak mengikuti sembahan lain.
+R076,QS 37:102,PSA 119:60,THEME,Kesediaan melaksanakan perintah tidak menjadikan ujian khusus Ibrahim sebuah aturan umum.
+R077,QS 38:26,GEN 18:25,THEME,Keadilan dalam keputusan Daud dan permohonan Abraham menyangkut dua tingkat kewenangan berbeda.
+R078,QS 38:30,LUK 1:13,THEME,Sulaiman diberikan kepada Daud dan Yohanes dijanjikan kepada Zakharia. Kedua anak memiliki keluarga berbeda.
+R079,QS 38:26,PSA 110:2,LIMIT,Amanat kepada Daud tidak menetapkan identitas penerima tongkat kekuasaan dalam mazmur ini.
+R080,QS 38:17,PSA 132:1,THEME,Nama Daud hadir di kedua bacaan. Kesabaran dan permohonan mengingat kesusahannya tidak merujuk satu kejadian pasti.
+R081,QS 38:24,PSA 141:2,DISTINCT,Daud meminta ampun sedangkan pemazmur mengumpamakan doa seperti ukupan. Kesamaan berdoa tidak menyamakan kesempatan.
+R082,QS 39:23,PSA 119:105,THEME,Fungsi petunjuk dapat dibandingkan tanpa menganggap pelita sebagai deskripsi literal suatu kitab.
+R083,QS 40:28,PSA 59:7,THEME,"Konflik melalui perkataan muncul dalam pembelaan seorang beriman dan keluhan atas ucapan lawan, dengan posisi berbeda."
+R084,QS 41:20,JHN 8:17,LIMIT,Kesaksian anggota tubuh tidak mengikuti syarat hukum kesaksian dua orang.
+R085,QS 42:40,JHN 16:33,THEME,Memaafkan dan berdamai dibedakan dari janji kedamaian ketika mengalami kesusahan.
+R086,QS 42:38,PSA 20:2,DISTINCT,Musyawarah kaum beriman bukan permohonan bantuan dari tempat kudus.
+R087,QS 43:36,DEU 7:9,DISTINCT,Peringatan tentang berpaling dari pengingat dan pernyataan kesetiaan pada perjanjian memiliki objek berbeda.
+R088,QS 43:23,MAT 15:3,THEME,Mengikuti kebiasaan leluhur dapat dibandingkan dengan kritik terhadap tradisi yang menggeser perintah.
+R089,QS 43:40,MRK 7:37,LIMIT,Pertanyaan kiasan mengenai membuat orang tuli mendengar tidak disamakan dengan laporan penyembuhan pendengaran.
+R090,QS 43:77,JHN 3:16,LIMIT,Permintaan penghuni neraka agar diakhiri hidupnya tidak menentukan identitas penerima janji hidup kekal di Yohanes.
+R091,QS 43:63,JHN 17:3,LIMIT,Isa membawa hikmah dalam surah. Doa tentang mengenal Allah dan utusan tidak boleh ditambahkan sebagai kelanjutan dialog itu.
+R092,QS 44:24,PSA 114:3,PARALLEL,Penyelamatan melalui laut menjadi pokok bersama. Mazmur memakai personifikasi laut yang melarikan diri.
+R093,QS 44:56,PSA 116:8,LIMIT,Keadaan setelah kematian pertama berbeda dari kesaksian pemazmur mengenai luput dari maut.
+R094,QS 45:28,DEU 4:2,DISTINCT,Buku catatan perbuatan umat bukan salinan ketetapan yang dilarang untuk diubah.
+R095,QS 45:22,PSA 33:5,THEME,Perbuatan dibalas secara adil dan keadilan dicintai Tuhan. Keduanya tidak menetapkan jumlah pengadilan.
+R096,QS 46:21,NUM 14:34,THEME,Peringatan kepada kaum Ad bukan hukuman pengembaraan generasi pengintai.
+R097,QS 46:31,JHN 8:24,THEME,Seruan beriman dan kaitannya dengan dosa muncul dalam dua percakapan yang berbeda penerima.
+R098,QS 46:30,PSA 119:97,THEME,Pengakuan jin tentang kitab yang didengar dan kecintaan pemazmur pada hukum berbeda penutur.
+R099,QS 46:29,PSA 126:1,DISTINCT,Kembalinya jin untuk memperingatkan kaumnya tidak sama dengan pemulihan para tawanan Sion.
+R100,QS 47:12,PSA 73:3,THEME,Kenikmatan sementara dan kemakmuran orang fasik tidak menjadi ukuran hasil akhir seseorang.
+R101,QS 48:29,PSA 73:5,DISTINCT,Perumpamaan tunas yang tumbuh menggambarkan para pengikut. Pengamatan pemazmur menyangkut kemakmuran orang fasik.
+R102,QS 49:13,LUK 17:28,DISTINCT,Keberagaman bangsa tidak diidentifikasi melalui kegiatan penduduk pada masa Lot.
+R103,QS 50:42,JHN 5:28,THEME,Seruan yang terdengar pada hari keluar dari kubur dapat dibandingkan dengan suara yang didengar mereka di kubur. Identitas penyeru tidak dipindahkan.
+R104,QS 52:21,NUM 18:21,DISTINCT,Penyatuan keturunan dalam iman tidak mengikuti aturan pemberian persepuluhan kepada Lewi.
+R105,QS 53:38,DEU 9:17,DISTINCT,Tanggung jawab atas beban sendiri tidak menjelaskan bahan atau pemecahan loh Musa.
+R106,QS 53:39,MAT 18:10,LIMIT,Usaha manusia bukan dasar untuk menyimpulkan tugas atau identitas malaikat anak-anak.
+R107,QS 55:68,MAT 7:16,LIMIT,Buah dalam dua taman tidak disamakan dengan kiasan mengenali orang dari buah perbuatannya.
+R108,QS 57:3,JHN 5:29,DISTINCT,Sebutan Yang Awal dan Yang Akhir tidak menetapkan dua peristiwa kebangkitan yang terpisah.
+R109,QS 58:7,MAT 6:6,THEME,"Pengetahuan atas pembicaraan rahasia dan doa tersembunyi berhubungan dengan pengetahuan ilahi, bukan kewajiban mengungkap percakapan."
+R110,QS 58:7,PSA 61:1,THEME,Tuhan mengetahui percakapan dan pemazmur meminta didengar. Pengetahuan tidak sama dengan pengabulan permintaan.
+R111,QS 59:18,MAT 6:34,LIMIT,Istilah hari esok dipakai untuk persiapan amal dan larangan mencemaskan hari berikutnya. Tujuan nasihat dibedakan.
+R112,QS 59:5,MRK 11:8,DISTINCT,Penebangan pohon kurma dan pemotongan ranting untuk menyambut perjalanan merupakan tindakan pada kesempatan berbeda.
+R113,QS 59:10,PSA 70:2,THEME,Permohonan bagi pendahulu dalam iman dan permohonan menghadapi pengejar berbeda sasaran.
+R114,QS 61:6,JHN 20:29,LIMIT,"Yohanes membahas iman dalam dialog dengan Tomas, bukan penamaan Ahmad."
+R115,QS 61:6,PSA 69:7,LIMIT,Pengalaman dicela tidak mengidentifikasi pemazmur dengan sosok utusan yang diberitakan Isa.
+R116,QS 62:2,PSA 90:2,DISTINCT,Pengutusan pengajar kepada suatu kaum dibedakan dari keberadaan Tuhan sebelum penciptaan bumi.
+R117,QS 65:12,EXO 21:2,DISTINCT,Angka tujuh dalam pembahasan langit tidak menentukan tahun pembebasan hamba.
+R118,QS 65:12,JHN 3:16,LIMIT,Kuasa atas ciptaan dan janji hidup kekal tidak menjadi uraian satu tahap penciptaan.
+R119,QS 68:48,NUM 14:34,DISTINCT,Nasihat bersabar melalui kisah penghuni ikan tidak berkaitan dengan lamanya hukuman pengembaraan.
+R120,QS 68:48,PSA 37:7,THEME,Seruan bersabar dapat dibandingkan dengan menanti Tuhan. Pemazmur tidak dinamai sebagai Yunus.
+R121,QS 69:19,EXO 24:7,DISTINCT,Kitab yang diterima individu pada hari akhir berbeda dari kitab perjanjian yang dibacakan di hadapan umat.
+R122,QS 69:32,EXO 36:21,DISTINCT,Ukuran rantai yang menggambarkan hukuman tidak menjadi ukuran papan pembentuk kemah.
+R123,QS 69:32,EXO 38:1,DISTINCT,Ukuran rantai dalam hukuman tidak dipakai untuk menetapkan ukuran mezbah.
+R124,QS 69:19,JHN 16:33,DISTINCT,Sukacita saat menerima catatan berbeda waktu dan konteks dari penghiburan para murid.
+R125,QS 69:7,PSA 83:5,DISTINCT,Nasib kaum Ad tidak menyamakan mereka dengan koalisi yang dikeluhkan pemazmur.
+R126,QS 70:4,PSA 130:2,LIMIT,Naiknya malaikat dan Ruh tidak menetapkan rute doa pemazmur.
+R127,QS 71:23,DEU 20:19,DISTINCT,Nama sembahan kaum Nuh tidak menetapkan jenis pohon yang dilindungi saat pengepungan.
+R128,QS 71:25,LUK 17:27,PARALLEL,Banjir masa Nuh diceritakan kembali sebagai perbandingan. Daftar sembahan tidak diulang dalam Lukas.
+R129,QS 72:11,DEU 13:3,LIMIT,Keragaman jalan jin tidak membuktikan bahwa nabi atau pemimpi yang diuji dalam Ulangan adalah jin.
+R130,QS 72:11,PSA 139:7,LIMIT,Penggunaan kata roh dalam Mazmur tidak menentukan keanggotaan dalam golongan jin.
+R131,QS 74:38,DEU 9:17,DISTINCT,Pertanggungjawaban perbuatan tidak memindahkan kesalahan umat kepada pembawa loh.
+R132,QS 74:38,LUK 17:28,DISTINCT,Kehidupan sehari-hari penduduk pada masa Lot tidak dengan sendirinya menjadi rincian vonis tiap individu.
+R133,QS 75:4,GEN 18:14,THEME,Kuasa menyusun kembali jari dibandingkan dengan kuasa menganugerahkan anak. Kelahiran dan kebangkitan tetap berbeda.
+R134,QS 75:4,PSA 5:2,DISTINCT,Kemampuan menyusun kembali ujung jari bukan isi permohonan pemazmur agar seruannya didengar.
+R135,QS 77:8,MRK 13:25,THEME,Bintang kehilangan cahaya dan bintang berjatuhan berfungsi sebagai tanda perubahan kosmis. Kedua ungkapan tidak disamakan secara fisik.
+R136,QS 79:14,GEN 2:7,LIMIT,Kemunculan kembali manusia setelah seruan dibedakan dari pembentukan manusia pertama.
+R137,QS 79:19,PSA 32:8,THEME,Penawaran Musa untuk menuntun Firaun dibandingkan dengan janji menuntun di jalan yang harus ditempuh. Identitas penutur tetap terpisah.
+R138,QS 79:32,PSA 65:6,THEME,Peneguhan gunung dalam uraian penciptaan dan doa pujian menyampaikan motif yang sama.
+R139,QS 80:34,GEN 3:19,DISTINCT,Terpisahnya manusia dari saudara pada hari genting tidak sama dengan kembalinya tubuh menjadi debu.
+R140,QS 80:27,PSA 104:14,THEME,Tumbuhnya pangan digambarkan sebagai pemeliharaan bagi manusia dan hewan.
+R141,QS 81:8,EXO 21:22,LIMIT,Bayi perempuan yang dikubur hidup-hidup dan kasus cedera pada perempuan hamil adalah dua konteks berbeda.
+R142,QS 81:1,PSA 24:7,DISTINCT,Penggulungan matahari dan seruan kepada pintu agar terangkat bukan dua tahap satu peristiwa.
+R143,QS 81:2,PSA 148:3,THEME,Bintang yang berjatuhan dibedakan dari bintang yang diseru untuk memuji.
+R144,QS 82:4,MAT 23:29,LIMIT,Kubur yang dibongkar pada hari akhir bukan makam para nabi yang dibangun oleh pihak yang ditegur.
+R145,QS 82:12,PSA 11:4,THEME,Catatan perbuatan oleh penjaga dibedakan dari pengamatan Tuhan atas manusia.
+R146,QS 83:7,DEU 32:39,DISTINCT,Catatan orang durhaka tidak menjelaskan mekanisme mematikan atau menghidupkan.
+R147,QS 83:1,MAT 23:25,THEME,Teguran atas kecurangan takaran dapat dibandingkan dengan kritik terhadap ketamakan tanpa menyamakan kelompok tertuduh.
+R148,QS 83:18,PSA 37:3,THEME,Keterangan tentang orang baik dan nasihat untuk berbuat baik berbeda fungsi antara kesaksian dan perintah.
+R149,QS 84:7,EXO 4:17,DISTINCT,Tangan yang menerima kitab tidak sama dengan tangan yang memegang tongkat untuk tanda.
+R150,QS 84:20,JHN 16:9,THEME,Pertanyaan tentang keengganan beriman dan uraian ketidakpercayaan dalam Yohanes tidak otomatis menunjuk satu kelompok.
+R151,QS 84:8,PSA 130:4,LIMIT,Pemeriksaan yang ringan dan pengampunan berdekatan sebagai tema tetapi tidak didefinisikan sebagai tindakan identik.
+R152,QS 86:3,MAT 2:10,LIMIT,Bintang yang menembus kegelapan tidak diidentifikasi sebagai bintang yang menggembirakan para pengunjung dalam Matius.
+R153,QS 87:17,DEU 8:3,THEME,Nilai akhirat melampaui dunia dan hidup tidak terbatas pada roti. Perbandingan tersebut menonjolkan dua hal berbeda.
+R154,QS 87:18,PSA 83:5,DISTINCT,Lembaran terdahulu tidak disebut sebagai dokumen kesepakatan para lawan pemazmur.
+R155,QS 90:9,GEN 11:9,LIMIT,Lidah sebagai karunia dan kekacauan bahasa di Babel tidak menjelaskan satu kejadian.
+R156,QS 90:9,PSA 12:3,LIMIT,Karunia kemampuan bicara tidak mengesahkan sanjungan dan kesombongan yang dikecam pemazmur.
+R157,QS 90:9,PSA 120:2,THEME,Alat bicara dibedakan dari penggunaan lidah untuk menipu.
+R158,QS 92:18,PSA 52:7,THEME,Harta dipakai untuk memberi atau diandalkan sebagai perlindungan. Penilaian terhadap penggunaannya berbeda.
+R159,QS 93:1,PSA 5:3,THEME,Waktu pagi hadir sebagai pembukaan sumpah dan waktu pemazmur mengarahkan doa.
+R160,QS 94:5,EXO 21:2,LIMIT,Janji kemudahan tidak menetapkan masa enam tahun pelayanan sebagai batas semua kesulitan.
+R161,QS 95:2,EXO 19:23,THEME,Sinai disebut dalam sumpah dan dalam instruksi membatasi akses ke gunung. Tempat serupa tidak menyamakan tindakan.
+R162,QS 95:1,MRK 11:20,LIMIT,Buah tin dalam sumpah tidak diberi RID yang sama dengan pohon ara yang mengering di Markus.
+R163,QS 96:2,JHN 21:17,DISTINCT,Penciptaan manusia dari alaq tidak menjelaskan kiasan penggembalaan yang diberikan kepada Petrus.
+R164,QS 98:7,GEN 36:1,DISTINCT,Pujian berdasarkan iman dan amal bukan klasifikasi keturunan Esau.
+R165,QS 98:8,MAT 25:46,THEME,Hasil kekal dikemukakan kedua bacaan. Gambaran taman dan rumusan dua hasil dipertahankan masing-masing.
+R166,QS 99:7,LEV 15:31,DISTINCT,Terlihatnya amal kecil tidak menetapkan aturan kenajisan tempat suci sebagai rumus penimbangan.
+R167,QS 99:7,NUM 30:2,THEME,Akuntabilitas perbuatan dibandingkan dengan kewajiban khusus menaati nazar.
+R168,QS 99:6,MRK 5:41,LIMIT,Keluarnya manusia untuk diperlihatkan perbuatan berbeda dari panggilan kepada seorang anak agar bangun.
+R169,QS 100:6,NUM 5:6,THEME,Sikap ingkar manusia dan pelanggaran terhadap sesama sama-sama menjadi perhatian tetapi bukan satu kategori kesalahan.
+R170,QS 100:8,JHN 15:12,LIMIT,Kecintaan berlebihan pada harta dibedakan dari perintah mengasihi sesama.
+R171,QS 101:5,DEU 14:1,DISTINCT,Gambaran gunung pada hari dahsyat bukan petunjuk tata cara berkabung.
+R172,QS 101:5,PSA 133:3,LIMIT,Gunung seperti bulu berhamburan dan embun di pegunungan berfungsi sebagai gambaran yang berbeda.
+R173,QS 102:8,NUM 24:17,DISTINCT,Pertanyaan tentang kenikmatan tidak mengidentifikasi sosok dalam nubuat bintang dari Yakub.
+R174,QS 102:8,PSA 111:5,THEME,Pertanggungjawaban atas nikmat dan pemberian makanan dalam konteks perjanjian terkait karunia dari sudut berlainan.
+R175,QS 103:2,EXO 21:2,DISTINCT,Kerugian manusia tidak menentukan masa kerja atau pembebasan seorang hamba.
+R176,QS 103:3,JHN 17:3,THEME,Iman dan amal sebagai pengecualian dari kerugian dibandingkan dengan pengenalan Allah dan utusan dalam uraian hidup kekal.
+R177,QS 105:3,EXO 8:19,DISTINCT,Serangan burung bukan peristiwa yang ditanggapi para ahli Firaun.
+R178,QS 105:2,PSA 13:5,THEME,Gagalnya rencana penyerang dan kepercayaan pemazmur pada penyelamatan bukan kesaksian atas satu serangan.
+R179,QS 107:3,EXO 16:15,THEME,Dorongan memberi makan yang miskin berbeda dari penjelasan Musa tentang makanan yang diterima umat.
+R180,QS 107:7,JHN 4:14,LIMIT,Penolakan memberi bantuan tidak menjelaskan air hidup yang dibicarakan di sumur.
+R181,QS 108:2,PSA 122:1,THEME,Perintah beribadah dan ajakan menuju rumah Tuhan tidak menetapkan satu lokasi pelaksanaan.
+R182,QS 109:6,PSA 99:7,DISTINCT,Pembedaan pengamalan agama bukan penjelasan perintah yang diberikan melalui tiang awan.
+R183,QS 110:1,PSA 47:3,LIMIT,Kemenangan dan pertolongan disebut tanpa menyamakan penaklukan bangsa dalam Mazmur dengan peristiwa surah.
+R184,QS 112:1,MRK 5:41,DISTINCT,Pengakuan keesaan tidak menarasikan tindakan membangunkan anak.
+R185,QS 112:2,PSA 2:3,DISTINCT,Ketergantungan pada Allah dibedakan dari ucapan para pemberontak yang ingin memutus ikatan.
+R186,QS 113:3,MAT 6:23,LIMIT,Kegelapan malam sebagai waktu berlindung tidak sama dengan kiasan kegelapan batin.
+R187,QS 113:2,PSA 142:3,THEME,Permohonan perlindungan memiliki ruang lingkup umum dan pengalaman khusus menghadapi jerat.
+R188,QS 114:6,MAT 25:46,LIMIT,Penyebutan jin dan manusia tidak mengidentifikasi semua pihak dalam dua hasil penghakiman Matius.
+R189,QS 114:5,PSA 142:3,LIMIT,Bisikan dalam dada dan jerat di jalan pemazmur tidak membuktikan pelaku yang sama.
+R190,GEN 2:7,LUK 13:29,DISTINCT,Pembentukan manusia pertama dibedakan dari kedatangan banyak orang dari empat penjuru.
+R191,GEN 5:24,MAT 1:21,DISTINCT,Pengambilan Henokh tidak menjadi peristiwa pemberian nama Jesus.
+R192,GEN 5:22,LUK 3:37,PARALLEL,Henokh yang terkait dengan Metusalah muncul dalam silsilah Lukas. Lukas tidak menguraikan cara Henokh diambil.
+R193,GEN 5:24,PSA 49:7,LIMIT,Pengambilan Henokh tidak membuktikan bahwa seseorang dapat menebus nyawa saudaranya.
+R194,GEN 6:14,LUK 17:27,PARALLEL,Perintah membangun bahtera dan rujukan Lukas pada masuknya Nuh ke bahtera berada pada tahap berbeda.
+R195,GEN 6:5,PSA 73:3,THEME,Kejahatan yang diamati dan iri terhadap kemakmuran orang fasik merupakan penilaian dari sudut berbeda.
+R196,GEN 7:13,LUK 17:27,PARALLEL,Masuknya Nuh ke bahtera menjadi penanda hari banjir dalam kedua kisah.
+R197,GEN 7:14,PSA 148:10,THEME,Hewan yang ikut masuk bahtera dan hewan yang diseru memuji tidak menjadi satu daftar individu.
+R198,GEN 8:4,LUK 17:27,LIMIT,"Lukas merujuk kedatangan banjir, bukan lokasi berhentinya bahtera."
+R199,GEN 8:3,PSA 104:7,THEME,Susutnya air dalam kisah banjir dan mundurnya air dalam puisi penciptaan tidak disatukan.
+R200,GEN 9:13,LUK 17:27,LIMIT,Lukas memakai banjir sebagai peringatan tanpa menetapkan pelangi sebagai bagian dari perumpamaannya.
+R201,GEN 11:26,MAT 1:2,THEME,Abram dan Abraham berada pada silsilah yang berkaitan. Matius mulai dari generasi yang berbeda.
+R202,GEN 12:1,LUK 10:33,DISTINCT,Perintah pergi kepada Abram bukan perjalanan orang Samaria dalam perumpamaan.
+R203,GEN 12:8,PSA 115:2,LIMIT,Abram menyerukan nama Tuhan sedangkan pertanyaan tentang keberadaan Allah dinisbahkan kepada bangsa lain.
+R204,GEN 17:8,PSA 105:11,PARALLEL,Tanah Kanaan terkait janji kepada Abraham dan keturunannya di kedua bacaan.
+R205,GEN 18:6,LUK 13:21,LIMIT,Tiga takaran tepung dipakai untuk menjamu tamu dan dalam perumpamaan ragi. Tokoh perempuan tidak diidentifikasi sebagai orang yang sama.
+R206,GEN 18:2,LUK 19:5,THEME,Menyambut tamu dan menerima kunjungan di rumah Zakheus melibatkan tuan rumah berlainan.
+R207,GEN 18:25,PSA 55:23,THEME,Permohonan Abraham bagi orang benar dibedakan dari doa menghadapi orang yang menumpahkan darah.
+R208,GEN 19:26,MAT 9:25,DISTINCT,Nasib istri Lot dan bangunnya anak perempuan bukan dua tahap kehidupan satu orang.
+R209,GEN 19:1,MAT 28:5,LIMIT,Dua utusan di Sodom tidak dipetakan menjadi malaikat yang menyapa para perempuan di makam.
+R210,GEN 19:1,LUK 24:4,LIMIT,Dua malaikat yang datang ke Sodom tidak dapat diidentifikasi dengan dua sosok berpakaian berkilau di makam.
+R211,GEN 20:5,PSA 26:1,THEME,Abimelekh menyatakan ketulusan dan pemazmur memohon pemeriksaan. Tuhan tidak diposisikan sebagai pihak tertuduh.
+R212,GEN 21:8,PSA 131:2,LIMIT,Penyapihan Ishak sebagai peristiwa keluarga dibedakan dari kiasan anak yang disapih untuk ketenangan jiwa.
+R213,GEN 22:2,JHN 8:56,LIMIT,Abraham disebut pada kedua sumber tetapi sukacita melihat suatu hari tidak otomatis menunjuk perintah pengorbanan.
+R214,GEN 22:18,PSA 72:17,THEME,Berkat bagi bangsa-bangsa hadir pada janji kepada Abraham dan doa bagi raja. Penerimanya tidak disatukan.
+R215,GEN 24:4,MAT 20:28,LIMIT,Hamba yang diutus mencari istri bukan tokoh yang menyerahkan nyawa dalam Matius.
+R216,GEN 24:67,MAT 22:30,LIMIT,Perkawinan Ishak berlangsung dalam kehidupan dunia. Pembahasan keadaan kebangkitan memiliki cakupan waktu lain.
+R217,GEN 24:67,MRK 5:41,DISTINCT,Ribka yang menjadi istri Ishak bukan anak perempuan dalam kisah penyembuhan.
+R218,GEN 24:67,LUK 7:14,DISTINCT,Penghiburan atas kematian ibu tidak sama dengan tindakan terhadap anak seorang janda.
+R219,GEN 26:12,LUK 1:13,DISTINCT,Berkat hasil pertanian Ishak tidak menjadi kabar kelahiran Yohanes kepada Zakaria.
+R220,GEN 31:52,LUK 17:28,DISTINCT,Batas kesepakatan Yakub dan Laban tidak menyebut kehidupan penduduk Sodom pada masa Lot.
+R221,GEN 32:28,PSA 105:10,PARALLEL,Nama Yakub dan Israel berhubungan dalam kedua teks. Konteks perjanjian juga dapat mencakup keturunannya.
+R222,GEN 34:25,JHN 11:25,DISTINCT,Pembunuhan penduduk kota dan percakapan tentang kehidupan setelah kematian tidak melibatkan korban yang sama.
+R223,GEN 35:10,PSA 114:7,LIMIT,Nama Yakub sebagai individu dalam Kejadian dibedakan dari gelar Allah Yakub pada seruan kepada bumi.
+R224,GEN 37:24,PSA 30:3,LIMIT,Sumur kosong dalam riwayat Yusuf bukan otomatis lubang maut yang dipakai pemazmur sebagai gambaran.
+R225,GEN 38:8,MRK 12:19,THEME,Perkawinan untuk meneruskan keturunan saudara menjadi motif bersama. Pertanyaan dalam Markus berupa kasus hipotetis.
+R226,GEN 39:12,MAT 2:13,LIMIT,Dua tokoh bernama Yusuf berkaitan dengan Mesir tetapi keluarga dan alasan meninggalkan tempat berbeda.
+R227,GEN 39:12,JHN 19:23,DISTINCT,Pakaian Yusuf yang ditinggalkan berbeda dari pakaian Jesus yang diambil prajurit.
+R228,GEN 39:20,PSA 142:7,THEME,Pemenjaraan Yusuf tidak menetapkan bahwa doa keluar dari penjara dituturkan olehnya.
+R229,GEN 40:8,MAT 2:13,LIMIT,Yusuf menanggapi mimpi orang lain dalam penjara sedangkan Yusuf di Matius menerima peringatan sendiri.
+R230,GEN 40:8,PSA 78:5,DISTINCT,Penafsiran mimpi di penjara tidak berfungsi sebagai pemberian hukum kepada Israel.
+R231,GEN 41:41,MAT 2:13,LIMIT,Yusuf diberi jabatan di Mesir. Yusuf dalam Matius diarahkan mengungsi ke sana bersama anak dan ibunya.
+R232,GEN 41:54,PSA 78:25,THEME,Kelaparan dan makanan dari langit memberi konteks pangan berbeda. Persediaan Yusuf bukan manna.
+R233,GEN 42:1,JHN 6:35,LIMIT,Perjalanan membeli gandum berbeda dari pernyataan kiasan tentang roti hidup.
+R234,GEN 42:8,PSA 81:5,LIMIT,Penyebutan Yusuf dalam kesaksian mengenai Mesir tidak menentukan pertemuan khusus dengan saudara.
+R235,GEN 45:15,LUK 15:20,THEME,Pelukan dalam pertemuan kembali keluarga menjadi motif bersama. Tokoh perumpamaan tidak menjadi saudara Yusuf.
+R236,GEN 45:8,PSA 105:21,PARALLEL,Kedudukan Yusuf di rumah penguasa dikenang dari sudut berbeda dalam Mazmur.
+R237,GEN 46:29,LUK 15:20,THEME,Pertemuan Yakub dengan Yusuf dan penyambutan anak yang kembali merupakan dua kisah keluarga berbeda.
+R238,GEN 50:20,MAT 2:14,LIMIT,Mesir menjadi tempat pemeliharaan dalam dua konteks. Yusuf putra Yakub tidak disamakan dengan pelindung anak dalam Matius.
+R239,GEN 50:20,PSA 105:17,PARALLEL,Perjalanan Yusuf ke Mesir dilihat sebagai jalan memelihara kehidupan dan didahului penjualan sebagai hamba.
+R240,EXO 2:24,PSA 78:5,THEME,Perjanjian yang diingat dan pengajaran antargenerasi saling berkaitan tanpa menyamakan tahap sejarahnya.
+R241,EXO 3:4,MAT 3:17,LIMIT,Panggilan dari semak kepada Musa dibedakan dari suara setelah pembaptisan.
+R242,EXO 3:15,PSA 135:13,THEME,Nama Tuhan yang diingat lintas generasi menghubungkan panggilan Musa dengan pujian Mazmur.
+R243,EXO 4:14,MRK 16:6,DISTINCT,Penunjukan Harun sebagai pendamping Musa bukan pengumuman kebangkitan di makam.
+R244,EXO 4:9,LUK 11:29,LIMIT,Tanda bagi orang yang tidak percaya kepada Musa berbeda dari rujukan pada tanda Yunus.
+R245,EXO 4:16,JHN 1:14,LIMIT,Harun sebagai penyambung perkataan tidak identik dengan ungkapan Firman menjadi daging.
+R246,EXO 4:9,JHN 4:14,LIMIT,Air yang diambil dari sungai sebagai tanda tidak sama dengan gambaran air hidup.
+R247,EXO 4:15,JHN 12:48,THEME,Kata yang dipercayakan kepada pembicara dan perkataan sebagai dasar penghakiman mempunyai fungsi berbeda.
+R248,EXO 4:10,PSA 5:2,DISTINCT,Keberatan Musa mengenai kemampuan berbicara tidak menjadikan dirinya penutur doa dalam Mazmur.
+R249,EXO 6:6,MAT 1:21,THEME,Pelepasan dari kerja paksa di Mesir dibedakan dari penyelamatan dari dosa.
+R250,EXO 7:12,JHN 21:17,LIMIT,Tongkat menjadi ular sebagai tanda. Domba dalam tugas Petrus tidak menjalankan fungsi tanda yang sama.
+R251,EXO 7:20,PSA 105:29,PARALLEL,Perubahan air menjadi darah dalam kisah Mesir diingat dalam Mazmur.
+R252,EXO 8:6,PSA 105:30,PARALLEL,Tulah katak dikisahkan dalam Keluaran dan diringkas dalam Mazmur.
+R253,EXO 12:43,JHN 6:4,THEME,Aturan makan Paskah dan penyebutan waktu dekat Paskah bukan satu perayaan yang identik.
+R254,EXO 13:2,LUK 2:23,PARALLEL,Ketentuan mengenai anak sulung dirujuk di Lukas. Penerapan pada satu anak tidak menggandakan aturan.
+R255,EXO 15:8,LUK 21:27,DISTINCT,Air laut yang tersibak berbeda dari awan dalam gambaran kedatangan Anak Manusia.
+R256,EXO 16:15,JHN 6:31,PARALLEL,Manna disebut kembali dalam percakapan tentang roti. Makna lanjutan di Yohanes tidak mengubah bahan pangan di Keluaran.
+R257,EXO 18:21,PSA 1:1,THEME,Kriteria pemimpin yang menolak suap dan penolakan nasihat orang fasik bertemu pada integritas.
+R258,EXO 19:18,LUK 17:29,LIMIT,Api dalam gambaran Sinai dan kebinasaan Sodom tidak dijadikan satu peristiwa.
+R259,EXO 21:24,MAT 5:38,PARALLEL,Ketentuan mata ganti mata diangkat kembali di Matius. Tanggapan berikutnya perlu dibaca bersama kutipan.
+R260,EXO 24:8,LUK 24:44,THEME,Rujukan umum kepada hukum Musa di Lukas tidak mengidentifikasi ayat darah perjanjian sebagai kutipan khusus.
+R261,EXO 27:5,JHN 21:11,LIMIT,Jala logam pada mezbah berbeda fungsi dari jala untuk mengangkat ikan.
+R262,EXO 28:4,JHN 19:23,LIMIT,Pakaian imam yang ditentukan untuk Harun tidak menetapkan identitas pakaian yang diambil prajurit.
+R263,EXO 28:29,PSA 49:7,LIMIT,Membawa nama suku di dada saat pelayanan tidak memberi imam kemampuan membeli kembali nyawa saudaranya.
+R264,EXO 32:4,LUK 15:23,LIMIT,Anak lembu sebagai patung sembahan berbeda dari lembu yang disembelih dalam perumpamaan perayaan.
+R265,EXO 32:4,PSA 106:19,PARALLEL,Pembuatan dan penyembahan anak lembu diingat kembali tanpa menciptakan kejadian kedua.
+R266,EXO 33:18,PSA 27:4,THEME,Permintaan melihat kemuliaan dan kerinduan memandang keindahan Tuhan memiliki penutur dan konteks sendiri.
+R267,EXO 34:6,PSA 106:1,THEME,Sifat penuh kemurahan muncul dalam pernyataan di hadapan Musa dan dalam ajakan bersyukur.
+R268,EXO 35:8,PSA 141:2,LIMIT,Bahan ukupan dalam persembahan berbeda dari doa yang diumpamakan sebagai ukupan.
+R269,EXO 36:37,LUK 16:19,LIMIT,Lenan halus dipakai sebagai bahan tirai dan sebagai pakaian orang kaya. Benda serta kegunaannya berlainan.
+R270,EXO 36:8,PSA 78:60,THEME,Pembuatan kemah dibandingkan dengan pernyataan mengenai tempat di Silo tanpa menyamakan tahapan sejarah.
+R271,EXO 37:21,JHN 15:5,LIMIT,Cabang pada konstruksi kaki pelita tidak sama dengan ranting dalam kiasan pokok anggur.
+R272,EXO 37:7,PSA 80:1,LIMIT,Kerub pada tutup tabut dan gambaran bersemayam di antara kerub tidak diklasifikasikan sebagai individu yang sama.
+R273,EXO 38:8,MAT 25:46,DISTINCT,Bahan bejana pembersihan tidak menentukan hasil penghakiman.
+R274,EXO 38:2,PSA 75:10,LIMIT,Tanduk pada mezbah dibedakan dari tanduk sebagai gambaran kekuatan orang fasik atau orang benar.
+R275,EXO 39:43,PSA 19:7,THEME,Pelaksanaan pekerjaan menurut perintah dan pujian kesempurnaan hukum tidak mengubah Mazmur menjadi laporan pemeriksaan.
+R276,LEV 8:6,JHN 13:5,THEME,Pembasuhan dalam penahbisan dan pembasuhan kaki murid menggunakan air dengan fungsi berbeda.
+R277,LEV 8:12,PSA 22:3,DISTINCT,Pengurapan Harun bukan penjelasan tentang kedudukan Tuhan dalam pujian Israel.
+R278,LEV 14:7,MRK 1:44,PARALLEL,Markus mengacu pada persembahan menurut Musa sesudah pentahiran. Seluruh ritus tidak diulang di sana.
+R279,LEV 16:21,MAT 23:23,THEME,Pengakuan pelanggaran dalam upacara dan kritik terhadap kelalaian keadilan serta belas kasih berbeda fungsi.
+R280,LEV 16:21,PSA 51:7,THEME,Permohonan tahir dan tata pendamaian sama-sama menyangkut kesalahan tetapi Mazmur tidak menamai kambing ritual.
+R281,LEV 19:18,PSA 14:4,THEME,Kasih kepada sesama berlawanan dengan gambaran pelaku kejahatan yang menelan umat seperti roti.
+R282,LEV 25:20,LUK 12:29,THEME,Kekhawatiran akan pangan pada tahun istirahat tanah berbeda dari nasihat umum untuk tidak mencemaskan makanan.
+R283,LEV 26:3,JHN 15:10,THEME,"Ketaatan pada perintah terkait dengan janji yang dibingkai berlainan, hasil negeri dan tinggal dalam kasih."
+R284,LEV 26:45,PSA 143:5,THEME,Ingatan atas perjanjian oleh Tuhan dibedakan dari tindakan pemazmur mengingat karya Tuhan.
+R285,LEV 27:30,LUK 1:13,DISTINCT,Persepuluhan tanah dan buah bukan isi pemberitahuan malaikat tentang kelahiran Yohanes.
+R286,NUM 2:2,LUK 2:3,LIMIT,Pengaturan perkemahan menurut keluarga berbeda dari kepulangan untuk pendataan di kota masing-masing.
+R287,NUM 7:89,PSA 114:7,DISTINCT,Suara di atas tutup tabut berbeda dari seruan puitis agar bumi gemetar.
+R288,NUM 8:2,MAT 25:4,LIMIT,Pelita yang diatur Harun tidak menjadi pelita milik tokoh dalam perumpamaan gadis bijaksana.
+R289,NUM 8:7,PSA 51:7,THEME,Tahirnya orang Lewi dalam tata pelayanan dibedakan dari permohonan batin agar dibersihkan.
+R290,NUM 9:4,JHN 11:55,THEME,Paskah di padang gurun dan persiapan Paskah di Yerusalem merujuk perayaan pada waktu berbeda.
+R291,NUM 13:23,MAT 2:11,LIMIT,Hasil tanah yang dibawa pengintai bukan persembahan pengunjung kepada anak dan ibunya.
+R292,NUM 17:8,JHN 3:16,LIMIT,"Bertunasnya tongkat merupakan tanda bagi jabatan Harun, bukan pernyataan tentang syarat kehidupan kekal."
+R293,NUM 17:8,PSA 2:9,LIMIT,Tongkat Harun yang berbunga berbeda dari tongkat besi dalam bahasa kerajaan.
+R294,NUM 18:21,LUK 1:9,THEME,Nafkah orang Lewi tidak identik dengan tugas khusus membakar ukupan yang dilakukan Zakharia.
+R295,NUM 18:21,PSA 50:10,THEME,Ketentuan bagian pelayanan dibedakan dari penegasan bahwa binatang milik Tuhan.
+R296,NUM 20:11,PSA 78:16,THEME,Air dari batu menjadi motif bersama. Jangan satukan semua kejadian pengeluaran air menjadi satu lokasi.
+R297,NUM 23:19,JHN 9:3,DISTINCT,Pernyataan Bileam tentang kesetiaan Tuhan tidak menentukan sebab kebutaan seseorang.
+R298,NUM 24:17,MAT 2:2,LIMIT,Bintang dalam ucapan Bileam tidak otomatis diidentifikasi dengan bintang yang dilihat pengunjung dari timur.
+R299,NUM 25:8,MRK 10:14,DISTINCT,Penghentian tulah dalam peristiwa Pinehas dan penerimaan anak-anak bukan dua tindakan atas kelompok yang sama.
+R300,NUM 27:14,PSA 106:32,PARALLEL,Perselisihan mengenai air dan akibatnya bagi Musa dikenang kembali. Penunjukan penerus adalah bagian lain.
+R301,NUM 30:4,LUK 13:16,LIMIT,Ikatan nazar dalam keluarga dibedakan dari belenggu penyakit yang dilepaskan pada hari Sabat.
+R302,NUM 31:16,MRK 6:26,LIMIT,Nasihat Bileam tidak sama dengan sumpah penguasa yang berujung pada kematian Yohanes.
+R303,NUM 31:9,PSA 68:5,LIMIT,Penawanan keluarga dalam perang tidak diperintahkan oleh gambaran Tuhan sebagai pelindung anak yatim.
+R304,NUM 33:2,PSA 125:2,LIMIT,Urutan perhentian perjalanan tidak memetakan gunung yang diumpamakan sebagai perlindungan sekitar Yerusalem.
+R305,NUM 34:12,MRK 10:1,THEME,Yordan hadir dalam penetapan batas tanah dan keterangan perjalanan. Kedua teks tidak menentukan rute identik.
+R306,DEU 2:7,LUK 21:27,DISTINCT,Penyertaan sepanjang pengembaraan merupakan konteks lain dari kedatangan dalam awan.
+R307,DEU 3:3,PSA 135:11,PARALLEL,Kekalahan Og raja Basan diceritakan dalam Ulangan dan dirangkum dalam pujian Mazmur.
+R308,DEU 4:19,LUK 21:25,LIMIT,Matahari bulan dan bintang dibahas sebagai objek yang tidak boleh disembah dan sebagai tanda. Tanda bukan perintah penyembahan.
+R309,DEU 4:2,JHN 8:17,THEME,"Keduanya merujuk hukum, tetapi kesaksian dua orang tidak ditetapkan oleh larangan menambah ketentuan itu sendiri."
+R310,DEU 4:34,PSA 136:11,PARALLEL,Pembebasan Israel dari Mesir dipakai sebagai pengingat dan sebagai alasan bersyukur.
+R311,DEU 5:12,JHN 5:10,THEME,Kewajiban memelihara Sabat dibandingkan dengan perselisihan tentang barang yang dibawa sesudah penyembuhan.
+R312,DEU 5:20,JHN 8:17,LIMIT,Larangan saksi dusta dan syarat dua saksi berbeda ketentuan meski sama bertema kesaksian.
+R313,DEU 6:7,LUK 1:17,THEME,Pengajaran anak dan pemulihan hubungan orang tua dengan anak tidak menamai pengajar yang sama.
+R314,DEU 7:9,JHN 15:10,THEME,Mengasihi serta menaati perintah menjadi tema bersama. Rumusan hubungan perjanjian tetap berbeda.
+R315,DEU 11:1,JHN 14:15,THEME,Mengasihi dan mematuhi perintah muncul dalam dua pengajaran dengan pihak yang disapa berbeda.
+R316,DEU 12:7,PSA 4:7,THEME,Sukacita atas berkat dan sukacita yang melebihi kelimpahan pangan menekankan hal berbeda.
+R317,DEU 17:18,MAT 5:17,THEME,Kewajiban raja memegang hukum dibedakan dari pernyataan mengenai penggenapan hukum.
+R318,DEU 18:18,MAT 12:41,LIMIT,Pembicaraan mengenai nabi yang akan datang tidak menetapkan Yunus sebagai tokoh yang dijanjikan.
+R319,DEU 18:18,PSA 78:5,THEME,Tugas menyampaikan firman dan penerusan pengajaran kepada anak merupakan dua bentuk komunikasi.
+R320,DEU 19:21,MAT 5:38,PARALLEL,Matius mengangkat kembali rumusan pembalasan setimpal lalu mengajarkan respons kepada pelaku kejahatan.
+R321,DEU 19:15,PSA 39:1,LIMIT,Aturan saksi di pengadilan berbeda dari pengendalian tutur pemazmur di hadapan orang jahat.
+R322,DEU 20:19,LUK 21:20,LIMIT,Pembatasan penebangan saat pengepungan bukan laporan pengepungan Yerusalem dalam peringatan Lukas.
+R323,DEU 23:15,MAT 5:44,THEME,Melindungi hamba yang melarikan diri dan mengasihi musuh tidak menggolongkan hamba sebagai musuh.
+R324,DEU 23:19,PSA 15:5,THEME,Keduanya membahas bunga pinjaman. Ulangan membedakan penerima menurut kelompok dan Mazmur melukiskan perilaku benar.
+R325,DEU 25:5,LUK 20:28,PARALLEL,Peraturan perkawinan terkait saudara yang meninggal dirujuk untuk mengajukan pertanyaan tentang kebangkitan.
+R326,DEU 26:7,PSA 43:1,THEME,Permohonan kelepasan dari penindas muncul dalam pengakuan sejarah dan dalam seruan pribadi.
+R327,DEU 26:10,PSA 117:1,THEME,Mengakui pemberian hasil bumi dan mengundang segala bangsa memuji memiliki jangkauan berbeda.
+R328,DEU 28:2,MAT 5:45,LIMIT,Berkat perjanjian yang bersyarat tidak sama dengan terbitnya matahari bagi orang baik dan jahat.
+R329,DEU 28:5,PSA 112:3,THEME,Kemakmuran dalam berkat umat dibandingkan dengan gambaran rumah seseorang. Keduanya bukan alat menilai iman dari kekayaan.
+R330,DEU 30:19,JHN 14:6,LIMIT,Pilihan hidup di hadapan umat dan sebutan jalan serta hidup tidak menunjuk satu percakapan.
+R331,DEU 30:16,JHN 15:10,THEME,"Hubungan kasih dan ketaatan hadir dalam konteks Musa dan pengajaran murid, tanpa menyamakan semua ketentuannya."
+R332,DEU 31:11,JHN 7:14,THEME,Pembacaan hukum saat perayaan dan pengajaran Jesus di Bait Allah berbeda pelaku serta kesempatan.
+R333,DEU 32:23,PSA 21:12,LIMIT,Anak panah dalam gambaran pembalasan tidak membuktikan bahwa kedua teks melukiskan pertempuran yang sama.
+R334,DEU 32:35,PSA 37:34,THEME,Pembalasan atas kejahatan dan nasihat menanti Tuhan dibedakan dari izin membalas secara pribadi.
+R335,DEU 32:13,PSA 95:8,LIMIT,Batu sebagai sumber madu tidak otomatis menunjuk peristiwa pencobaan di padang gurun.
+R336,DEU 33:4,LUK 12:13,LIMIT,Hukum sebagai warisan umat berbeda dari pembagian milik keluarga yang disengketakan.
+R337,DEU 33:27,PSA 36:7,THEME,Gambaran perlindungan memakai lengan kekal dan naungan sayap. Keduanya tidak dicatat sebagai anatomi.
+R338,DEU 33:27,PSA 121:5,THEME,Pertolongan dan penjagaan menjadi tema bersama tanpa menyamakan kelompok penerima berkat.
+R339,MAT 1:21,PSA 87:6,DISTINCT,Pemberian nama Jesus bukan pendataan penduduk kota yang dibicarakan dalam Mazmur.
+R340,MAT 2:14,PSA 126:1,LIMIT,Pengungsian keluarga ke Mesir bukan kepulangan tawanan Sion.
+R341,MAT 2:11,PSA 131:2,LIMIT,Anak yang ditemui pengunjung tidak diidentifikasi melalui anak yang disapih dalam kiasan ketenangan.
+R342,MAT 3:6,PSA 79:9,LIMIT,Pengakuan dosa saat pembaptisan dan permohonan pengampunan umat yang diserang merupakan dua tindakan.
+R343,MAT 5:44,PSA 31:15,THEME,Mendoakan penganiaya dan memohon dilepaskan dari pengejar berasal dari posisi tutur berbeda.
+R344,MAT 5:5,PSA 37:11,PARALLEL,Orang lemah lembut dan pewarisan bumi muncul dalam kedua teks dengan rumusan yang berdekatan.
+R345,MAT 5:6,PSA 40:8,THEME,Kerinduan terhadap kebenaran dan kesukaan melakukan kehendak Tuhan tidak menjelaskan kejadian fisik kelaparan.
+R346,MAT 5:5,PSA 76:9,THEME,Orang lemah lembut dikaitkan dengan pewarisan bumi dan penyelamatan dalam penghakiman. Predikatnya berbeda.
+R347,MAT 5:44,PSA 129:5,THEME,Mengasihi musuh adalah perintah kepada pendengar. Permohonan agar pembenci Sion mundur adalah suara pemazmur.
+R348,MAT 5:44,PSA 140:1,THEME,Mendoakan penganiaya dan memohon perlindungan dari kekerasan tidak memerlukan identifikasi musuh yang sama.
+R349,MAT 7:23,PSA 53:4,THEME,Pelaku kejahatan menjadi perhatian kedua bacaan. Tidak ada daftar individu bersama.
+R350,MAT 9:12,PSA 41:3,LIMIT,Dokter dipakai dalam jawaban tentang orang berdosa. Mazmur berbicara mengenai dukungan ketika sakit.
+R351,MAT 10:28,PSA 115:17,LIMIT,Ketidakmampuan membunuh jiwa dan diamnya orang mati dalam pujian adalah klaim berbeda tentang kematian.
+R352,MAT 11:5,PSA 86:1,THEME,Kabar baik bagi kaum miskin dan doa pemazmur yang membutuhkan tidak membuktikan perjumpaan kedua penutur.
+R353,MAT 12:36,PSA 94:7,LIMIT,Perkataan akan dipertanggungjawabkan. Ucapan bahwa Tuhan tidak melihat adalah ucapan yang dikritik pemazmur.
+R354,MAT 17:15,PSA 6:2,THEME,Permintaan belas kasih bagi anak dibedakan dari permohonan pemazmur bagi tubuhnya sendiri.
+R355,MAT 18:10,PSA 134:3,DISTINCT,Malaikat yang disebut mengenai anak kecil tidak sama dengan pemberi berkat yang disebut pencipta.
+R356,MAT 20:18,PSA 122:2,THEME,Perjalanan menuju Yerusalem untuk menghadapi penderitaan berbeda dari berdiri di gerbangnya dalam nyanyian.
+R357,MAT 22:32,PSA 105:9,PARALLEL,Abraham Ishak dan Yakub dirujuk kedua teks. Perdebatan kebangkitan dan ingatan perjanjian memiliki tujuan berbeda.
+R358,MAT 23:37,PSA 122:6,THEME,Ratapan terhadap Yerusalem dan doa bagi kedamaiannya menyangkut kota yang sama dengan sikap tutur berbeda.
+R359,MAT 25:35,PSA 19:7,DISTINCT,Tindakan memberi makan yang lapar bukan definisi pemulihan jiwa oleh hukum.
+R360,MAT 25:31,PSA 93:2,LIMIT,Takhta penghakiman Anak Manusia dan takhta Tuhan dalam pujian tidak otomatis diperlakukan sebagai satu objek fisik.
+R361,MAT 25:36,PSA 142:7,LIMIT,Kunjungan kepada tahanan bukan bukti pemazmur yang memohon keluar dari penjara adalah tahanan dalam perumpamaan.
+R362,MAT 28:4,PSA 48:5,LIMIT,Ketakutan penjaga makam dan para raja di hadapan kota melibatkan pihak berbeda.
+R363,MRK 1:4,PSA 106:6,THEME,Seruan pertobatan dan pengakuan dosa umat sejalan sebagai tema tanpa menyamakan upacaranya.
+R364,MRK 5:4,PSA 105:18,LIMIT,Rantai yang diputus dalam kisah orang yang kerasukan tidak sama dengan belenggu Yusuf dalam Mazmur.
+R365,MRK 5:4,PSA 149:8,LIMIT,Belenggu yang tidak mampu menahan seseorang dalam Markus bukan pengikatan para raja dalam Mazmur.
+R366,MRK 9:24,PSA 54:4,THEME,Permintaan pertolongan menyangkut iman dan pengakuan akan penolong berasal dari penutur berbeda.
+R367,MRK 9:29,PSA 118:5,THEME,Peran doa dalam kisah pelepasan dan seruan ketika terdesak tidak menyamakan sumber penderitaan.
+R368,MRK 11:23,PSA 125:2,LIMIT,Gunung dalam pengajaran iman tidak otomatis salah satu gunung yang mengelilingi Yerusalem.
+R369,MRK 12:35,PSA 132:11,THEME,Daud dan hubungan keturunan dengan takhta menjadi latar bersama. Pertanyaan Markus tidak dijawab lewat nama saja.
+R370,MRK 16:6,PSA 41:3,LIMIT,Kebangkitan yang diumumkan di makam dibedakan dari dukungan kepada orang sakit di tempat tidur.
+R371,LUK 1:32,PSA 21:3,THEME,Janji takhta Daud dalam Lukas tidak otomatis mengidentifikasi raja bermahkota dalam Mazmur.
+R372,LUK 1:33,PSA 45:6,LIMIT,Bahasa kerajaan yang bertahan tidak cukup untuk menyamakan semua pihak yang disapa dalam kedua teks.
+R373,LUK 1:32,PSA 48:2,THEME,Kota raja besar dan janji takhta Daud memakai bahasa kerajaan dengan objek berbeda.
+R374,LUK 1:69,PSA 78:70,PARALLEL,Daud disebut sebagai hamba dalam ingatan tentang keluarganya dan dalam uraian pemilihannya dari kandang domba.
+R375,LUK 1:71,PSA 79:9,THEME,"Keselamatan dari musuh hadir dalam pujian Zakharia dan permohonan umat, tidak harus mengenai satu serangan."
+R376,LUK 1:73,PSA 105:9,PARALLEL,"Sumpah kepada Abraham diingat dalam kedua teks, tanpa menghitung dua sumpah hanya karena dua penyebutan."
+R377,LUK 1:50,PSA 112:1,THEME,Takut akan Tuhan berkaitan dengan belas kasih dan keadaan orang yang disebut berbahagia.
+R378,LUK 1:32,PSA 132:11,PARALLEL,Janji mengenai takhta Daud menjadi penghubung. Identifikasi anak dalam Lukas tidak ditambahkan pada bunyi mazmur.
+R379,LUK 3:8,PSA 79:13,LIMIT,Seruan berbuah sesuai pertobatan dan gambaran kawanan umat tidak menentukan garis keturunan biologis.
+R380,LUK 4:27,PSA 46:1,THEME,Naaman sebagai contoh pemulihan khusus dibedakan dari pengakuan umum bahwa Allah tempat perlindungan.
+R381,LUK 4:4,PSA 78:24,THEME,Jawaban tentang hidup dari firman berbeda fungsi dari pengingatan turunnya manna.
+R382,LUK 5:6,PSA 4:7,THEME,Hasil tangkapan melimpah tidak sama dengan hasil gandum dan anggur yang dibandingkan dengan sukacita hati.
+R383,LUK 6:20,PSA 1:1,THEME,Pernyataan bahagia kepada orang miskin berbeda syarat dari pembukaan Mazmur tentang menjauhi nasihat fasik.
+R384,LUK 7:14,PSA 84:7,DISTINCT,Pemuda yang diusung dan dibangunkan tidak dikaitkan dengan rombongan yang berjalan ke Sion.
+R385,LUK 7:15,PSA 116:8,LIMIT,Pemuda dikembalikan kepada ibunya dalam Lukas. Pengakuan luput dari maut bukan bukti bahwa pemazmur adalah pemuda itu.
+R386,LUK 9:32,PSA 3:5,LIMIT,Murid mengantuk saat menyaksikan kemuliaan. Tidur dan terjaga pada Mazmur adalah pengalaman pemazmur.
+R387,LUK 9:38,PSA 6:2,THEME,Permohonan seorang ayah bagi anak dan permohonan kesembuhan bagi diri sendiri dibedakan.
+R388,LUK 11:35,PSA 139:12,LIMIT,Peringatan tentang terang dalam diri berbeda dari pernyataan bahwa kegelapan tidak menutupi apa pun bagi Tuhan.
+R389,LUK 14:13,PSA 113:7,THEME,Ajakan mengundang orang miskin dan gambaran Tuhan mengangkat yang miskin dibedakan menurut pelaku.
+R390,LUK 14:14,PSA 144:7,DISTINCT,Balasan pada kebangkitan bukan bentuk penyelamatan dari bahaya air yang diminta pemazmur.
+R391,LUK 16:31,PSA 12:6,LIMIT,Mendengar Musa dan para nabi tidak sama dengan gambaran perkataan murni seperti perak.
+R392,LUK 17:28,PSA 36:1,LIMIT,Membeli dan menjual pada masa Lot tidak otomatis disebut sebagai penyebab kefasikan.
+R393,LUK 17:27,PSA 73:3,THEME,Ketenteraman menjelang bencana dan kemakmuran yang membuat pemazmur iri merupakan dua pengamatan berlainan.
+R394,LUK 19:46,PSA 27:4,THEME,"Rumah doa dan kerinduan tinggal di rumah Tuhan berhubungan dengan ibadah, bukan satu kunjungan."
+R395,LUK 20:42,PSA 132:11,PARALLEL,Kedua teks melibatkan Daud dan bahasa kerajaan. Petikan dalam Lukas tidak boleh diberi alamat Mazmur 132 sebagai sumber kutipan langsung.
+R396,LUK 21:6,PSA 74:7,LIMIT,Peringatan tentang keruntuhan bangunan dan ratapan atas pembakaran tempat kudus tidak menetapkan satu tanggal.
+R397,LUK 21:25,PSA 148:3,LIMIT,Matahari bulan dan bintang sebagai tanda berbeda fungsi dari seruan agar benda langit memuji.
+R398,LUK 24:11,PSA 59:7,DISTINCT,Penilaian terhadap laporan para perempuan tidak menjadikan ucapan mereka perkataan jahat yang dikeluhkan pemazmur.
+R399,LUK 24:44,PSA 105:8,THEME,Pembahasan penggenapan kitab dibedakan dari ingatan perjanjian. Tidak semua Mazmur menjadi kutipan langsung.
+R400,JHN 1:23,PSA 142:3,LIMIT,Jalan sebagai gambaran persiapan dan jalan pemazmur yang dipasangi jerat tidak menunjukkan lokasi identik.
+R401,JHN 2:19,PSA 102:16,LIMIT,Pembicaraan mengenai bait dalam Yohanes tidak otomatis sama dengan pembangunan Sion dalam Mazmur.
+R402,JHN 4:34,PSA 78:25,LIMIT,Makanan sebagai kiasan melakukan kehendak pengutus tidak identik dengan makanan bagi umat di padang gurun.
+R403,JHN 5:29,PSA 4:8,LIMIT,Tidur dalam damai tidak disamakan dengan kebangkitan dari kubur.
+R404,JHN 5:29,PSA 15:2,THEME,Tindakan baik dibahas dalam konteks kebangkitan dan kelayakan berdiam di tempat kudus. Keduanya bukan daftar syarat identik.
+R405,JHN 6:31,PSA 106:15,THEME,Pemberian makanan di padang gurun dan teguran terhadap permintaan umat perlu dibaca tanpa menyamakan semua pemberian.
+R406,JHN 6:40,PSA 117:2,LIMIT,Kehidupan pada hari terakhir dan kesetiaan Tuhan yang kekal berbeda subjek.
+R407,JHN 6:31,PSA 136:25,THEME,Pemberian manna dikaitkan dengan pemeliharaan. Mazmur meluaskan pemberian makanan kepada semua makhluk.
+R408,JHN 7:38,PSA 119:105,LIMIT,Air hidup dan pelita bagi jalan adalah dua kiasan yang tidak menunjuk benda sama.
+R409,JHN 8:12,PSA 119:105,THEME,Bahasa cahaya menuntun perjalanan. Subjek yang menyebut dirinya terang dan firman yang disebut pelita dibedakan.
+R410,JHN 10:11,PSA 44:22,LIMIT,Pengorbanan gembala untuk domba berbeda dari umat yang mengibaratkan diri domba sembelihan.
+R411,JHN 10:3,PSA 95:7,THEME,"Hubungan gembala, kawanan dan suara dipakai sebagai gambaran relasional. Tidak ada penggabungan hewan secara literal."
+R412,JHN 11:25,PSA 90:3,THEME,Pernyataan tentang kebangkitan dan pengembalian manusia menjadi debu tidak harus menggambarkan saat yang sama.
+R413,JHN 12:10,PSA 83:5,LIMIT,Persekongkolan terhadap Lazarus tidak mengidentifikasi para imam sebagai koalisi bangsa dalam Mazmur.
+R414,JHN 12:48,PSA 119:160,THEME,Perkataan yang menghakimi pada hari terakhir dan ketetapan benar yang bertahan mempunyai fungsi berbeda.
+R415,JHN 14:2,PSA 91:1,LIMIT,Tempat yang dipersiapkan dan kiasan naungan perlindungan tidak menjadi satu alamat geografis.
+R416,JHN 15:10,PSA 119:47,THEME,Tindakan menaati perintah dan kegembiraan atas perintah memiliki penerapan berbeda pada kasih.
+R417,JHN 15:18,PSA 120:7,THEME,Kebencian dunia kepada murid dibedakan dari permusuhan yang dialami penutur Mazmur saat berbicara damai.
+R418,JHN 17:5,PSA 8:5,LIMIT,Kemuliaan yang dimohon dalam doa tidak dipakai untuk menetapkan kedudukan setiap manusia terhadap malaikat.
+R419,JHN 17:15,PSA 16:1,THEME,Permohonan perlindungan bagi murid dan bagi diri sendiri mengandung sasaran berbeda.
+R420,JHN 17:17,PSA 57:10,THEME,"Kebenaran firman dan kesetiaan yang dipuji berkaitan secara tema, tanpa menetapkan satu rujukan naskah."
+R421,JHN 19:24,PSA 22:18,PARALLEL,Pembagian pakaian dan undian menjadi rujukan tekstual kuat. Yohanes mengaitkan tindakan prajurit dengan tulisan terdahulu.
+R422,JHN 21:17,PSA 52:8,LIMIT,Domba dalam tanggung jawab Petrus dan pohon zaitun sebagai kiasan diri pemazmur tidak didaftarkan sebagai individu biologis.

@@ -86,3 +86,28 @@ with sqlite3.connect(':memory:') as restored:
     restored.executescript((base/'atlas.sql').read_text(encoding='utf8'))
     validate_semantics(restored)
 print('PASS • all 540 focus notes, 106607 pairs, 1620 links and 130 unique evidence pairs')
+
+def validate_routes(db):
+    def count(sql,expected):
+        got=db.execute(sql).fetchone()[0]
+        if got!=expected:raise ValueError((sql,expected,got))
+    count("select count(*) from route_decision",422)
+    count("select count(*) from reviewed_route",426)
+    count("select count(*) from (select review_id from reviewed_route group by review_id having count(*)=2)",4)
+    count("select count(*) from (select distinct unit from review_context)",380)
+    count("select count(distinct ref) from reviewed_context_verse",13351)
+    count("select count(*) from (select review_id,side,count(*) n,sum(is_anchor) marks,unit from reviewed_context_verse group by review_id,side) a join qorpus q using(unit) where a.n<>q.total or a.marks<>1",0)
+    count("select count(*) from reviewed_route where substr(source_ref,1,instr(source_ref,':')-1)<>unit or substr(target_ref,1,instr(target_ref,':')-1)<>candidate",0)
+    count("select count(*) from reviewed_route r join passage a on a.ref=r.source_ref join passage b on b.ref=r.target_ref where a.book=b.book or r.other_book<>b.book",0)
+    count("select count(*) from route_decision d join evidence_units e on e.unit_a=d.unit_a and e.unit_b=d.unit_b",0)
+    count("select count(*) from (select unit,candidate from cross_review where evidenced=0 and same_topic=0 except select unit,candidate from reviewed_route)",0)
+    count("select count(*) from route_decision where review_id='R256' and relation='PARALLEL'",1)
+    count("select count(*) from route_decision where review_id='R162' and relation='LIMIT'",1)
+
+for name in ['atlas.sqlite','reader.sqlite']:
+    with sqlite3.connect(base/name) as db:
+        validate_routes(db)
+with sqlite3.connect(':memory:') as db:
+    db.executescript((base/'atlas.sql').read_text(encoding='utf8'))
+    validate_routes(db)
+print('PASS • 426 routes, 422 pairs, 380 full contexts, 13351 verses')

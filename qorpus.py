@@ -31,6 +31,8 @@ def install(db, root, src, uth, translations, manifest, payload):
         raise ValueError('Chapter index mismatch')
     from semantics import install_semantics
     install_semantics(db,root,src,payload)
+    from route_review import install as install_routes
+    install_routes(db,root,payload)
     payload['sources'] = [manifest[i] for i in (0,2,4)]
     payload['inventory'] = {k:len(v) for k,v in chapters.items()}
     page = Path('ui.txt').read_text(encoding='utf8')

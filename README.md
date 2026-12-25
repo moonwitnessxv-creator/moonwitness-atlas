@@ -2,6 +2,16 @@
 
 Indeks perbandingan empat kelompok teks untuk mempelajari 25 tokoh Anbiya, makhluk dan akhirat. RID menjadi kunci individu. Satu ayat dapat memiliki banyak tag, satu rentang dapat memuat banyak tokoh, dan kesamaan tema tidak menyatukan dua kejadian.
 
+## Versi 5 · Telaah 426 jalur
+
+Buka tab **426 jalur**. Cari nomor seperti R256, topik seperti manna, atau nama tokoh. Kedua alamat membuka unit bacaan utuh dengan ayat fokus ditandai. Pada tab **Audit makna**, jalur terkait memakai catatan yang sama.
+
+- [422 keputusan per pasangan](data/decisions.csv)
+- [426 rute asli versi 4](data/routes_v4.csv)
+- [Database SQLite](data/atlas.sqlite.gz)
+
+Empat jalur balik memakai keputusan yang sama. Jumlah pasangan unik terdiri dari 33 paralel tekstual, 177 tema bersama, 131 batas bukti dan 81 konteks berbeda. Semua keputusan adalah catatan analitis AI mengenai rujukan yang disebutkan. Tidak ada penyamaan RID otomatis atau validasi oleh penelaah manusia. Seluruh 380 unit diproses lengkap secara komputasional. Pemeriksaan editorial menyoroti konteks dan ayat terpilih. Ini tidak menyatakan bahwa setiap klaim lain dalam 13.351 ayat sudah diperiksa atau bahwa konsistensi doktrin sudah terbukti.
+
 ## Versi 4 · Audit makna
 
 Buka **Audit makna** untuk memilih satu dari 540 surah atau pasal. Klik alamat untuk membaca unit lengkap. Setiap unit punya satu pernyataan fokus dengan alamat ayat, satu acuan dari kelompok lain dan batas penarikan kesimpulan. Catatan ini memilih satu pokok bahasan. Satu pasal bisa memuat banyak pokok lain.
@@ -11,7 +21,7 @@ Buka **Audit makna** untuk memilih satu dari 540 surah atau pasal. Klik alamat u
 - [Database siap pakai](data/atlas.sqlite.gz)
 - [Metode, pemeriksaan dan batas interpretasi](AUDIT.md)
 
-Pemindaian membandingkan 106.607 pasangan lintas kelompok unik. Sebanyak 98 catatan khusus mencakup 125 unit dan 198 ayat unik. Ada 1.620 jalur yang menyarankan satu pembanding dari tiap kelompok lain. Sebanyak 179 jalur sudah memiliki catatan pasangan, 1.015 hanya memiliki topik fokus yang sama, dan 426 mengandalkan kemiripan otomatis. Jangan menggunakan saran tersebut sebagai putusan kesetaraan. Pengulangan tema tetap dapat terjadi secara sah.
+Pemindaian membandingkan 106.607 pasangan lintas kelompok unik. Sebanyak 98 catatan khusus mencakup 125 unit dan 198 ayat unik. Ada 1.620 jalur yang menyarankan satu pembanding dari tiap kelompok lain. Sebanyak 179 jalur sudah memiliki catatan pasangan, 1.015 hanya memiliki topik fokus yang sama, dan 426 awalnya mengandalkan kemiripan otomatis dan kini memiliki telaah tersendiri di versi 5. Jangan menggunakan saran tersebut sebagai putusan kesetaraan. Pengulangan tema tetap dapat terjadi secara sah.
 
 ## Mulai
 

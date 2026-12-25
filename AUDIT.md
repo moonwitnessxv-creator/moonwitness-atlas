@@ -81,3 +81,29 @@ WHERE left_ref='GEN 22:2' OR right_ref='GEN 22:2';
 SELECT * FROM cross_review
 WHERE same_topic=0 AND evidenced=0;
 ```
+
+## Versi 5 · Jalur yang semula hanya berbasis skor
+
+Data awal dibekukan dalam data/routes_v4.csv. Build memeriksa himpunan itu terhadap cross_review. Skor versi 4 tetap dapat direproduksi dan tidak diubah menjadi label bukti. View reviewed_route mengambil keputusan terpisah untuk 426 arah. Tabel route_decision hanya menyimpan satu baris untuk setiap pasangan tanpa arah. Rujukan disimpan dalam urutan unit kanonis. Kolom source_ref dan target_ref di reviewed_route mengikuti arah pengguna.
+
+Keempat pasangan balik adalah QS 69 dengan Keluaran 24, QS 99 dengan Imamat 15, Lukas 21 dengan Mazmur 74, serta Yohanes 6 dengan Mazmur 106. Keduanya dapat dibuka tanpa menghitung ulang satu keputusan sebagai dua kesaksian. Hubungan tidak transitif. Matius 5:38 yang sejajar dengan Keluaran 21:24 dan Ulangan 19:21 tidak menetapkan bahwa semua isi ketiga pasal identik.
+
+| Kode | Pasangan | Jalur | Lingkup |
+|---|---:|---:|---|
+| PARALLEL | 33 | 33 | Rincian, rumusan atau rujukan yang berdekatan |
+| THEME | 177 | 178 | Pokok sejenis dengan penerapan atau konteks berbeda |
+| LIMIT | 131 | 132 | Bukti tidak cukup untuk memindahkan identitas atau atribut |
+| DISTINCT | 81 | 83 | Rujukan terpilih membahas objek atau tindakan berbeda |
+
+Setiap keputusan berisi dua titik rujukan dan alasan tersendiri. Kategori berlaku pada klaim yang dibandingkan. DISTINCT tidak menyatakan bahwa kedua unit sama sekali tidak memiliki irisan tema. PARALLEL tidak membuktikan kesamaan seluruh tokoh atau rangkaian kejadian. Ejaan dan bahasa terjemahan dapat menimbulkan padanan semu. Bahan pembanding tetap empat kelompok teks yang sama tanpa sumber doktrinal tambahan.
+
+Pemeriksaan ayat memakai teks Arab dan terjemahan pendamping untuk Al-Qur’an serta KJV untuk sepuluh kitab lain dalam indeks. Pengambilan seluruh unit dan pembandingan kata secara komputasional dipisahkan dari telaah editorial AI. Tidak ada sertifikasi atau telaah oleh manusia. Untuk mengambil kedua unit utuh dari database lokal gunakan kueri ini.
+
+```sql
+SELECT r.review_id, r.side, r.unit, r.verse, r.is_anchor, t.body, t.translation_id
+FROM reviewed_context_verse r JOIN local_text t USING(ref)
+WHERE r.review_id='R256' ORDER BY r.side,r.verse;
+
+SELECT relation,COUNT(DISTINCT review_id) AS pairs,COUNT(*) AS directions
+FROM reviewed_route GROUP BY relation;
+```
